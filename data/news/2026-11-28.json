@@ -1,0 +1,526 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T18:57:59+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Opposition protests as DMK backs Centre's Delimitation Bill proposal",
+        "summary": "Rahul Gandhi alleged the Delimitation Bill damages democracy as the DMK backed the Centre's proposal after key demands were included in the draft text.",
+        "outlets": 4,
+        "published": "2026-11-28T17:46:53+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/think-about-the-country-rahul-gandhi-on-dmks-support-for-delimitation-12389716#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/blank-cheque-to-redraw-electoral-map-to-bjps-advantage-rahul-gandhi-on-delimitation-bill-top-quotes/articleshow/136247216.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/backing-delimitation-doesnt-mean-tie-up-with-bjp-says-dmks-kanimozhi-101795887241218.html"
+          }
+        ],
+        "why": "Reshapes India's electoral map and political representation across states."
+      },
+      {
+        "headline": "Hackers breach US Air Force Cloud One computing platform",
+        "summary": "Cloud One, a U.S. Air Force computing platform, was breached in a cyberattack, potentially exposing sensitive military information.",
+        "outlets": 3,
+        "published": "2026-11-28T16:25:38+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/us-military-says-systems-safe-secure-after-hackers-breach-air-force-cloud-platform-101795843959839.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnhNTjh0Z3RySDVSMFg1OEFIZkhGdnpRVmRCUEFLUUM1dEh0SHFacjZHeXZJVXFqdjRLd0Ryd2FGc2FqX0dKWmpOSzBtSEN5cmlWN3NMcnJhZG84R2RQY0wtaUdnQVZmSkxvUnp0SXlLRWd5SmZOSDZqa2dscGQtai1LTXY5VnNJdk85aDhJN0pZM3AtRlc2YS1R?oc=5"
+          }
+        ],
+        "why": "Exposes potential vulnerabilities in critical defense cloud systems handling sensitive military data."
+      },
+      {
+        "headline": "U.S. forces disable commercial ship that allegedly tried to breach Iran blockade",
+        "summary": "A U.S. military aircraft struck a Palau-flagged ship with precision munitions after giving multiple warnings, U.S. Central Command said.",
+        "outlets": 2,
+        "published": "2026-11-28T17:33:42+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/us-targets-ship-for-violating-iran-port-blockade/articleshow/136252649.cms"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          }
+        ]
+      },
+      {
+        "headline": "Canada Supreme Court upholds Quebec ban on religious symbols",
+        "summary": "The Supreme Court of Canada backed Quebec's use of a constitutional override to keep its religious symbols ban while permitting future legal scrutiny.",
+        "outlets": 4,
+        "published": "2026-11-27T21:17:12+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
+          }
+        ],
+        "why": "Sets a major legal precedent affecting religious minority rights, including turbans and hijabs."
+      },
+      {
+        "headline": "Myanmar military airstrikes kill over 35 civilians at religious ceremony",
+        "summary": "A Myanmar military airstrike killed at least 35 civilians, including schoolchildren, during a religious ceremony in a rebel-controlled village and struck a wedding venue.",
+        "outlets": 3,
+        "published": "2026-11-28T17:23:58+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+          }
+        ],
+        "why": "Marks a dramatic escalation in civilian casualties from Myanmar's ongoing conflict."
+      }
+    ],
+    "us": [
+      {
+        "headline": "ACLU sues federal government over ICE subpoenas targeting online critics",
+        "summary": "An ACLU federal lawsuit challenges subpoenas from immigration authorities seeking to unmask anonymous social media critics, alleging First Amendment speech violations.",
+        "outlets": 2,
+        "published": "2026-11-28T18:27:22+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
+          }
+        ]
+      },
+      {
+        "headline": "Magnitude 5.0 earthquake strikes Southern California",
+        "summary": "A 5.0 magnitude earthquake rattled Southern California on Saturday morning, with the Los Angeles Fire Department reporting no injuries or significant damage.",
+        "outlets": 6,
+        "published": "2026-11-28T18:49:34+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/47-magnitude-earthquake-hits-california-smoke-spotted-from-chevron-s-el-segundo-refinery-watch-11795890921525.html"
+          }
+        ]
+      },
+      {
+        "headline": "EPA finds no lead contamination following Iowa munitions plant detonation",
+        "summary": "Preliminary testing by the EPA showed no elevated lead contamination in drinking water after the Army conducted a controlled explosion in Iowa.",
+        "outlets": 5,
+        "published": "2026-11-28T18:27:06+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Andrea Stewart-Cousins, New York’s First Female Senate Majority Leader, Dies",
+        "summary": "Ms. Stewart-Cousins, 76, served in the State Senate for 20 years. Her sudden death leaves a leadership void among top state Democrats.",
+        "outlets": 2,
+        "published": "2026-11-28T03:28:49+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/wireStory/ny-senate-leader-andrea-stewart-cousins-woman-role-138488279"
+          }
+        ]
+      },
+      {
+        "headline": "Two American Airlines planes clip wings at Reagan National Airport",
+        "summary": "Two Boeing 737 aircraft made contact while taxiing at Reagan National Airport outside Washington during holiday travel, with no injuries reported.",
+        "outlets": 2,
+        "published": "2026-11-28T02:55:37+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/27/us/wings-clipped-american-reagan-airport.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Macy's Thanksgiving Day Parade takes place after rare postponement",
+        "summary": "The Macy's Thanksgiving Day Parade took place in New York City on Saturday after being postponed for the first time in its 100-year history.",
+        "outlets": 6,
+        "published": "2026-11-28T17:35:02+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India and Denmark agree on five-year green partnership roadmap",
+        "summary": "External Affairs Minister S. Jaishankar and Danish Foreign Minister Lars Lkke agreed on a five-year green partnership roadmap at a joint meeting in New Delhi.",
+        "outlets": 3,
+        "published": "2026-11-28T17:19:20+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/india-denmark-agree-on-5-year-green-partnership-roadmap-12390274#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-denmark-adopt-five-year-action-plan-agree-to-deepen-green-strategic-partnership-101795866250858.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/india-is-a-great-power-whose-rise-we-will-continue-to-witness-danish-fm-as-5-year-action-plan-adopted/article71754760.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Karthigai Deepam lit at Madurai hillock following Supreme Court order",
+        "summary": "The Karthigai Deepam was lit at the disputed Deepathoon in Madurai under CRPF security in compliance with a Supreme Court directive.",
+        "outlets": 4,
+        "published": "2026-11-28T15:59:14+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/newsmo/short-videos/karthigai-deepam-lit-at-deepathoon-as-devotees-throng-to-witness-ceremony-3049255-2026-11-28?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/karthigai-deepam-row-ceremonial-lamp-lit-atop-tirupparankundram-hill-101795868531296.html"
+          },
+          {
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "D Gukesh and Javokhir Sindarov draw Game 4 of World Championship",
+        "summary": "Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 4 after 34 moves, leaving the World Chess Championship tied at 2-2.",
+        "outlets": 3,
+        "published": "2026-11-28T18:21:19+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/chess/fourth-draw-in-a-row-gukesh-sindarov-remain-locked-at-2-2-after-game-4-of-world-chess-championship/articleshow/136253857.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-sindarov-draw-game-4-world-chess-championship-geneva-3049382-2026-11-28?utm_source=rss"
+          },
+          {
+            "source": "Chess.com",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Delhi government reprimands official skipping pollution review meetings",
+        "summary": "Municipal authorities reprimanded an officer in Chandni Chowk for repeatedly skipping review meetings and failing to submit action reports as Delhi faces severe air pollution.",
+        "outlets": 2,
+        "published": "2026-11-28T18:10:13+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/as-delhi-chokes-government-raps-officers-skipping-pollution-review-meetings-12390406#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delhi-pwd-pulls-up-13-nodal-officers-over-absence-from-air-pollution-review-meetings-101795875312008.html"
+          }
+        ]
+      },
+      {
+        "headline": "Vehicle plunges into gorge in Uttarakhand, killing eight people",
+        "summary": "Eight people, including seven women and the driver, were killed when their vehicle fell into a 300-metre gorge in Uttarakhand's Pauri district.",
+        "outlets": 2,
+        "published": "2026-11-28T17:09:53+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-accident-death-toll-updates/article71755407.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/seven-killed-after-vehicle-falls-into-gorge-in-uttarakhands-pauri-district/articleshow/136244466.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Suspected Jaish terrorist arrested for filming Vadodara Air Force base",
+        "summary": "Police arrested Mohammad Saharul Islam for posing as a tourist to film the Vadodara Indian Air Force Station and transmitting footage to Pakistan's ISI.",
+        "outlets": 1,
+        "published": "2026-11-28T18:23:18+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/arrested-jaish-terrorist-sent-vadodara-airbase-visuals-to-isi-wanted-to-go-to-pakistan-12390438#publisher=newsstand"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "10 Killed, 110 Injured In Explosion At School In Afghanistan",
+        "summary": "Initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, occurred due to negligence at the depot storing explosives belonging to mining companies, an official said.",
+        "outlets": 9,
+        "published": "2026-11-28T17:34:08+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/7-killed-over-90-injured-in-explosion-at-school-in-afghanistan-12388797#publisher=newsstand"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/afghanistan-school-blast-several-students-feared-dead-after-explosion-at-middle-school-in-eastern-kunar-province/articleshow/136241854.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Taiwan opposition keeps Taipei mayoral seat as ruling party wins elsewhere",
+        "summary": "The opposition Kuomintang retained control of Taipei and New Taipei City, while Taiwan's ruling Democratic Progressive Party conceded the capital but made gains elsewhere.",
+        "outlets": 6,
+        "published": "2026-11-28T18:47:18+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwans-ruling-dpp-loses-taipei-mayoral-race-as-kmt-retains-capital-and-new-taipei/articleshow/136251227.cms"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+          }
+        ]
+      },
+      {
+        "headline": "Israeli strike kills two Doctors Without Borders staff members in Gaza",
+        "summary": "Doctors Without Borders condemned an Israeli strike on a Gaza City medical clinic that killed two staff members, whom Israel claimed were Hamas operatives.",
+        "outlets": 5,
+        "published": "2026-11-28T17:58:42+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+        "outlets": 5,
+        "published": "2026-11-28T18:01:05+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
+        "summary": "US federal regulators closed down Indiana-based United Fidelity Bank on Friday after finding the lender was likely unable to pay its obligations, the country’s largest bank failure in two years.",
+        "outlets": 2,
+        "published": "2026-11-28T17:30:00+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/united-fidelity-shut-in-biggest-us-bank-failure-in-two-years-11795867548511.html"
+          },
+          {
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI countersues Apple over alleged theft of trade secrets",
+        "summary": "ChatGPT maker OpenAI has filed a countersuit against Apple, alleging that the technology company stole trade secrets through a former employee.",
+        "outlets": 1,
+        "published": "2026-11-28T11:35:34+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Belgian authorities order Google to halt data center construction",
+        "summary": "Belgian officials ordered Google to stop building a large data center after reports revealed construction proceeded without a resolved planning permit appeal.",
+        "outlets": 1,
+        "published": "2026-11-28T17:09:41+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+          }
+        ]
+      },
+      {
+        "headline": "Artificial intelligence firms drive surge in Manhattan office leasing",
+        "summary": "A surge in artificial intelligence companies seeking commercial space is putting Manhattan's office market on track for its strongest leasing year since 2000.",
+        "outlets": 1,
+        "published": "2026-11-28T15:43:34+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
+          }
+        ]
+      }
+    ]
+  }
+}
