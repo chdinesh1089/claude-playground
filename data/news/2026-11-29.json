@@ -1,0 +1,487 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T19:14:59+00:00",
+  "status": "ok",
+  "model": "gemini-3.8-flash",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Indian government prepares to introduce delimitation bills in Parliament",
+        "summary": "The Indian government will introduce the Constitution (132nd Amendment) Bill and Delimitation Bill to expand Lok Sabha seats and enable women's reservations, amid intense political debate.",
+        "outlets": 6,
+        "published": "2026-11-29T17:53:22+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delimitation-bill-returns-to-parliament-on-monday-government-eyes-371-votes-opposition-makes-last-ditch-push-to-stall-bills-101795971370995.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/pm-modi-meets-top-bjp-ministers-ahead-of-parliament-session-on-delimitation-12393424#publisher=newsstand"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/pm-modi-naraz-fufa-jibe-bhupen-hazarika-delimitation-bills-vote-3049836-2026-11-29?utm_source=rss"
+          }
+        ],
+        "why": "Redefines Indian parliamentary representation and alters seat distributions across Indian states."
+      },
+      {
+        "headline": "Spain votes in snap election amid potential far-right breakthrough",
+        "summary": "Millions of Spaniards voted in a snap general election that could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government.",
+        "outlets": 6,
+        "published": "2026-11-29T18:00:48+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/articleshow/136259976.cms"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+          }
+        ],
+        "why": "A shift could alter European Union politics and empower the far right."
+      },
+      {
+        "headline": "Israeli unity government talks stall between Netanyahu and Eisenkot",
+        "summary": "Talks between caretaker Prime Minister Benjamin Netanyahu and rival Gadi Eisenkot over a proposed power-sharing and rotating premiership ended without any agreement or further meetings scheduled.",
+        "outlets": 8,
+        "published": "2026-11-29T18:03:31+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/netanyahu-eisenkot-unity-government-talks-fail-as-rotation-offer-cannot-break-coalition-deadlock-3049829-2026-11-29?utm_source=rss"
+          }
+        ],
+        "why": "Key to the political direction of Israel amid ongoing Middle East conflicts."
+      },
+      {
+        "headline": "Pakistan to deploy troops to Saudi Arabia following Houthi attacks",
+        "summary": "Pakistan will send troops to Saudi Arabia under a joint defense agreement signed with Islamabad and Turkey, marking its first known deployment after recent Houthi attacks.",
+        "outlets": 5,
+        "published": "2026-11-29T18:37:52+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/pakistan-deploys-troops-in-saudi-arabia-army-says/articleshow/136274430.cms"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/pakistan-deploys-troops-to-saudi-arabia-under-mecca-pact-to-defend-against-houthis-3049871-2026-11-29?utm_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+          }
+        ],
+        "why": "Critical security shift with significant strategic implications for South Asia and the Gulf."
+      },
+      {
+        "headline": "Magnitude 5.0 earthquake and aftershocks strike Los Angeles",
+        "summary": "Magnitude 5.0 and 4.6 earthquakes rattled Manhattan Beach in California on Saturday, generating over 90 aftershocks across the Los Angeles area.",
+        "outlets": 6,
+        "published": "2026-11-29T15:17:32+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/video/138512097/"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/newsmo/short-videos/aircraft-aborted-landing-sequence-as-major-earthquake-hit-los-angeles-3049579-2026-11-29?utm_source=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/50magnitude-earthquake-shakes-los-angeles-delta-flight-aborts-landing-at-lax-watch-video-11795923390670.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html"
+          }
+        ],
+        "why": "Directly impacts major population centers and the large Indian diaspora in Southern California."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Stormy weather threatens travel as millions return from Thanksgiving",
+        "summary": "Millions of Americans faced weather alerts and stormy conditions across the country as the Transportation Security Administration expected to screen three million holiday travelers on Sunday.",
+        "outlets": 5,
+        "published": "2026-11-29T16:53:47+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather"
+          }
+        ]
+      },
+      {
+        "headline": "House lawmakers seek to question Nvidia CEO Jensen Huang",
+        "summary": "Nvidia chief executive Jensen Huang faces questioning from the House Intelligence Committee amid congressional concerns over whether China gained access to advanced American microchips.",
+        "outlets": 2,
+        "published": "2026-11-29T17:48:30+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
+          }
+        ]
+      },
+      {
+        "headline": "Chris Van Hollen mounts challenge against Chuck Schumer for Senate leadership",
+        "summary": "Maryland Senator Chris Van Hollen said he has over 15 votes ahead of Tuesday's election to replace Chuck Schumer as Senate Democratic leader.",
+        "outlets": 2,
+        "published": "2026-11-29T18:33:17+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/"
+          }
+        ]
+      },
+      {
+        "headline": "US food banks report demand surpassing pandemic levels",
+        "summary": "Feeding America chief executive Denis McDonough reported that food banks are experiencing higher demand than during the pandemic due to rising living costs and reduced federal benefit eligibility.",
+        "outlets": 1,
+        "published": "2026-11-29T18:52:37+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/feeding-america-ceo-says-demand-at-food-banks-is-even-greater-than-during-the-pandemic/"
+          }
+        ]
+      },
+      {
+        "headline": "United States loses measles elimination status, warns former CDC director",
+        "summary": "Former CDC director Dr. Mandy Cohen warned the United States has taken a giant step backward after losing its official measles elimination status.",
+        "outlets": 1,
+        "published": "2026-11-29T18:29:45+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/former-cdc-director-mandy-cohen-says-weve-taken-a-giant-step-backwards-with-measles-status/"
+          }
+        ]
+      },
+      {
+        "headline": "College Board investigates student account breach involving artificial intelligence",
+        "summary": "The College Board reported that hackers likely used artificial intelligence tools to access systems used for student accounts and financial aid, exposing user names and emails.",
+        "outlets": 1,
+        "published": "2026-11-29T16:32:50+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Foreign investors inject record 1.54 lakh crore rupees into Indian equities",
+        "summary": "Foreign portfolio investors pumped a record ₹1.54 lakh crore into Indian equities in November, reversing two months of outflows amid robust earnings growth.",
+        "outlets": 2,
+        "published": "2026-11-29T17:09:23+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+          },
+          {
+            "source": "Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEY1WDdSU21ia2cyTkpZVE1JSnVxS3p0aHY1Yl9VYlR1OHdpckdqOWI2V0F6NmhVSGlqUVRrZHdWWUh2Sm5lOWtlQm4wdXUwZkV4LS1sUk5zWGtmQ1ZIak1wYXBJNGVMODVlWnhZR25FaWh0LUtRM2xVWUh2WHN3eXRZUTFEMHZSTDQ0UE1OUGxLMkZsN3pUdGRIQWN4blU2b3IwcDFXZlpOb3FPd3ZnZ09GM1JLTGhIWVhubGFpN1AzSFpoak1DNnpYZnE1Y2fSAdQBQVVfeXFMTnBvbmFsTXhYUXBGaHdDcVI0STN6Z1RqR20xYnF5RzNUcEgwMmx3bG1IMDV0Q1ZqNjVZNmdQcEVVMEdwRWswcEtpSm1Rcl9LRGR5Nzg2UHViOTY1QVZHbzVaTW5FZUxyZy1hYVBvalNVYmNBeGlXdk5oSlBQYUQycXFRMGZwTUJjTmMzUzFLMHZWZnY2aTRpTUN4Wk55VnRLeHo4TGllb1o1V3dvZWZyZ2t0ZEJvTGg1NVlqam80OFhBY3ZTS05RZnJTcDFQUV8zblhnZjY?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Javokhir Sindarov takes lead against D Gukesh in chess championship",
+        "summary": "Javokhir Sindarov defeated D Gukesh in Game 5 of the World Chess Championship, gaining a 3-2 lead in their 14-game title match.",
+        "outlets": 3,
+        "published": "2026-11-29T18:33:11+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-loses-game-5-sindarov-world-chess-championship-geneva-3049938-2026-11-29?utm_source=rss"
+          },
+          {
+            "source": "ESPN India",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh seeks renewal of Ganga water-sharing treaty with India",
+        "summary": "Bangladesh announced it is seeking the renewal of the Ganga water treaty governing dry-season water division at the Farakka Barrage through bilateral talks.",
+        "outlets": 1,
+        "published": "2026-11-29T17:55:36+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-seeks-renewal-of-existinhg-ganga-water-treaty-issues-will-be-resolved-at-appropriate-time-101795969937435.html"
+          }
+        ]
+      },
+      {
+        "headline": "SP Group requests Rs 25,000-crore share buyback from Tata Sons",
+        "summary": "SP Group Chairman Shapoorji P Mistry asked Tata Sons Chairman N Chandrasekaran to present a Rs 25,000-crore share buyback request to the board.",
+        "outlets": 2,
+        "published": "2026-11-29T18:42:50+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/sp-group-writes-to-tata-sons-seeks-rs-25-000-crore-share-buyback-12393791#publisher=newsstand"
+          },
+          {
+            "source": "Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMENJZ2JINjl3eUVyaGxsajVBR2htN1pYTGxEeUF5SE9TaEpnM0xKV2otZWYtaHpCajhhWmdtS1JRNHBzdlEwcHFQNzl4cHl3a0t4ZUVZV0k1OHFDUlhRWVl0ajFTTW9IdkY5NmNpcXMtcVA1S2ExSE85dVU2YzdDUVlUZUhobUhLSWl1d2xoUHg0WThnaFNRRnBYaC1pa01jVW9pSlFBMFFMbTJsREZObXdZRkh0empSTzdQZzc2aFgwUm9pT2RmdEtEZlF1SXZHcUF6SlVQenlVbEY4Q1dxcnJMcEJCQnh2?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Indian manufacturers expand capacity to reduce phosphatic fertilizer imports",
+        "summary": "Coromandel International and Hindustan Zinc are adding over 1.25 million tonnes of domestic phosphatic fertilizer capacity to curtail India's dependence on fertilizer imports.",
+        "outlets": 1,
+        "published": "2026-11-29T13:07:25+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india-bets-on-new-capacity-to-cut-phosphatic-fertilizer-imports-11795937224347.html"
+          }
+        ]
+      },
+      {
+        "headline": "Punjab distributes over five lakh property cards under state scheme",
+        "summary": "The Punjab government has issued legal property ownership certificates to more than 5.15 lakh people in 50 days using drone surveys under the Mera Ghar Mere Naam scheme.",
+        "outlets": 1,
+        "published": "2026-11-29T17:38:59+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/what-is-mera-ghar-mere-naam-scheme-punjab-minister-reveals-property-cards-made-for-5-15-lakh-people-and-given-to-them-11795971289832.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Myanmar military airstrikes kill over 70 civilians across two days",
+        "summary": "Myanmar military air raids struck a wedding venue, a market, and residential areas, killing at least 70 civilians during weekend bombardments.",
+        "outlets": 3,
+        "published": "2026-11-29T18:24:39+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/aistrikes-kill-more-than-70-in-myanmar-in-2-days-12393749#publisher=newsstand"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Israeli airstrike on Gaza clinic kills two staff members",
+        "summary": "Médecins Sans Frontières reported that an Israeli airstrike on a Gaza City clinic killed two staff members, while Israel alleged the victims were Hamas operatives.",
+        "outlets": 4,
+        "published": "2026-11-28T12:14:49+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+          }
+        ]
+      },
+      {
+        "headline": "Swiss voters approve easing of strict arms export restrictions",
+        "summary": "Swiss voters approved a measure easing neutrality laws to permit weapons sales to 36 Western countries even if they are involved in armed conflicts.",
+        "outlets": 2,
+        "published": "2026-11-29T18:02:14+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+        "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
+        "outlets": 1,
+        "published": "2026-11-29T15:22:30+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "OPEC+ defers 2027 oil output targets amid internal disagreements",
+        "summary": "OPEC+ ministers decided to keep current oil output unchanged and postponed capacity reviews and 2027 quota decisions to June amid disputes involving Iraq and Kazakhstan.",
+        "outlets": 6,
+        "published": "2026-11-29T17:05:51+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/opec-to-keep-oil-output-unchanged-for-first-3-months-of-2027-amid-iran-war-12393570#publisher=newsstand"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136271728.cms"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/why-is-opec-keeping-oil-production-unchanged-despite-the-iran-war-and-what-does-it-mean-for-global-crude-prices-11795967654766.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms"
+          }
+        ]
+      },
+      {
+        "headline": "US Black Friday retail spending rises nearly six percent",
+        "summary": "U.S. retail sales on Black Friday climbed 5.8% compared to last year, driven by strong consumer demand for technology and wide-ranging discounts.",
+        "outlets": 2,
+        "published": "2026-11-29T16:25:33+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
+          },
+          {
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "SBI Research projects 50 basis point RBI repo rate hike",
+        "summary": "SBI Research expects the Reserve Bank of India to raise the repo rate to 6% in December before pausing rate adjustments through FY28 as inflation cools.",
+        "outlets": 2,
+        "published": "2026-11-29T15:18:14+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/rbi-may-hike-repo-rate-by-50-bps-to-6-percent-in-december-then-pause-through-fy28-sbi-research-101795962706286.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms"
+          }
+        ]
+      },
+      {
+        "headline": "BAT to exit ITC Hotels in a $246 mn deal",
+        "summary": "",
+        "outlets": 1,
+        "published": "2026-11-29T11:12:44+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/cons-products/tobacco/bat-to-exit-itc-hotels-in-a-246-mn-deal/articleshow/136265277.cms"
+          }
+        ]
+      }
+    ]
+  }
+}
