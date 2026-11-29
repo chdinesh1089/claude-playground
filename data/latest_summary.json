@@ -1,15 +1,11 @@
 {
-  "checked_at": "2026-11-28T20:40:17Z",
+  "checked_at": "2026-11-29T21:03:25Z",
   "weekend_start": "2026-12-04",
   "weekend_end": "2026-12-06",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
-  "status": "ok",
-  "price": 329,
-  "airlines": [
-    "Contour Airlines"
-  ],
-  "outbound_stops": 1,
-  "trend": "down $74 from $403"
+  "status": "error",
+  "error": "AttributeError: 'NoneType' object has no attribute 'text'",
+  "trend": null
 }

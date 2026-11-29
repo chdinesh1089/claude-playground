@@ -1020,5 +1020,15 @@
       "Contour Airlines"
     ],
     "outbound_stops": 1
+  },
+  {
+    "checked_at": "2026-11-29T21:03:25Z",
+    "weekend_start": "2026-12-04",
+    "weekend_end": "2026-12-06",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "error",
+    "error": "AttributeError: 'NoneType' object has no attribute 'text'"
   }
 ]
