@@ -1,0 +1,527 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T00:05:12+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US and India launch trade negotiations amid tariff threats",
+        "summary": "Indian and American officials opened trade talks in India after Washington proposed a 25 percent tariff on Indian imports that could be capped at 17 percent.",
+        "outlets": 3,
+        "published": "2026-11-30T18:00:35+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-trade-team-in-india-for-talks-are-trump-s-fresh-tariffs-raising-pressure-on-new-delhi-to-seal-a-deal-explained-11796059689716.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-talks-resume-as-tariff-threat-looms/articleshow/136307293.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/first-phase-of-india-us-trade-talks-with-kicks-off-in-new-delhi-3050788-2026-12-01?utm_source=rss"
+          }
+        ],
+        "why": "Direct tariffs impact bilateral trade, import costs, and Indian export industries significantly."
+      },
+      {
+        "headline": "Indian Parliament takes up bill to expand lower house seats",
+        "summary": "India's Parliament began debating a bill to expand the Lok Sabha from 543 to 850 seats and guarantee one-third of the seats to women.",
+        "outlets": 6,
+        "published": "2026-11-30T22:30:14+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/what-modis-plan-for-a-bigger-parliament-could-mean-for-india"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/government-tables-delimitation-bill-amid-protests-in-lok-sabha/article71762245.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/lok-sabha-seats-to-rise-to-850-under-delimitation-bill-will-rajya-sabha-strength-also-increase-11796040662777.html"
+          }
+        ],
+        "why": "A historic legislative move that could reshape parliamentary representation and Indian federal politics."
+      },
+      {
+        "headline": "Spanish Prime Minister Pedro Sánchez loses election as conservatives lead",
+        "summary": "Prime Minister Pedro Sánchez resigned as Socialist Party leader following an election defeat that cleared the way for the People's Party to pursue a coalition with Vox.",
+        "outlets": 5,
+        "published": "2026-11-30T00:35:26+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGhfVHJfRWVQamF4RWQ2MHJLd0FpMmdvUEpKRk9zNUtlSEVQNlYxeUJsWnBnYW41WlF1NEkyUUN2YTVweVNFOG5CZDJxYmluNTY4U2VXLUw4dERHNXJLVVBkYk10NWVha01rZlYtU1MyMlhnT04td1l0V2FhTUNPRzl0UlFNNjZtbEFScGVHbTh2UDM3WUJscnJzUTVNWGFMQTVwbjBRZzk4Zl9SZHZyekEyVmZXbENSbWdrX0NZaHQ1cERCNDctSWFlaFhlbFhmYzdGMVVEbzJGaVNORDVsNUpDS0hvYk9jZ1E?oc=5"
+          }
+        ],
+        "why": "Shifts Spain's leadership rightward and could bring a far-right party into government."
+      },
+      {
+        "headline": "North Korean leader Kim Jong Un departs for China visit",
+        "summary": "Kim Jong Un departed for China on a private train for a state visit with Xi Jinping after rejecting offers to meet with President Trump.",
+        "outlets": 6,
+        "published": "2026-11-30T23:12:00+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+          }
+        ],
+        "why": "Crucial summit between key Asian powers amid stalled nuclear talks with Washington."
+      },
+      {
+        "headline": "Trump presses Netanyahu on Gaza truce amid frustration over delays",
+        "summary": "President Trump convened a Board of Peace as his aides pressed Israeli Prime Minister Benjamin Netanyahu to advance a Gaza truce following delays.",
+        "outlets": 4,
+        "published": "2026-11-30T23:28:16+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/israel-iran-conflict-trump-discourages-netanyahu-fresh-strikes-3050801-2026-12-01?utm_source=rss"
+          },
+          {
+            "source": "Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHdSbjlfVEVCbUdEcnotV3QyZE1XaXRweWUzVVhWcHJBYzNtOVFFWWJqZzE0aHkwci0tUlVzcTlscXlZMXRiZHZrVThOZ0lWY0VNc3pIeVAtdzhXX1Uwbm1SZzY3RTRkZk83RDZ4NGV4SHBSbnhCWlRsa3hLWEZ2RXl3TjZUQnpXU2VuRFpHYi1tcGJTRTNOWWRQcnFiNlZFeGtpdWQwNnBnQUpwemd0T2tHc19qTGlaQWVLeC1rdnZ0blVJ0gHXAUFVX3lxTFBUSUF1eDBWbE9tOVp1cjdwanJkY29SUHNBNmdHdFFhQUVmWnlVQndQaEt3QzRnbHIzZVdwalFRNW5TcUJ4am5iN1pnUWhpUVdPVllRQmQxWHJLVHlkVWsyZ0lzajl1ZTEyaFpwRUhNaGdpU0VqLUxQdThYWmJybkVRU1JiUjNoLWkxUnJFU0RSeWhaUGw4VFBjNHh5RlJZZHR2WXR3TXRRazItQ09SQWVYT1djSmN2MTlvZFRjdVluV2ZzTDU0N3F0ZGMwREN3QTkxSHl6Umd3?oc=5"
+          }
+        ],
+        "why": "Significant US diplomatic push to break the deadlock and secure a Gaza ceasefire."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Severe storm prompts evacuation warnings and remote work in Los Angeles",
+        "summary": "Los Angeles Mayor Karen Bass urged residents to work from home as a powerful storm threatened flash flooding, mudslides, and high winds across Southern California.",
+        "outlets": 4,
+        "published": "2026-11-30T20:44:12+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/los-angeles-on-alert-for-life-threatening-flooding-mudslides-11796065629682.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Judge delays firing squad execution of Fort Hood shooter Nidal Hasan",
+        "summary": "A judge halted the scheduled execution of former Major Nidal Malik Hasan for the 2009 Fort Hood murders, setting a June 1 deadline for a full challenge.",
+        "outlets": 7,
+        "published": "2026-11-30T23:41:03+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court to hear arguments over AR-15 bans",
+        "summary": "The Supreme Court is set to hear arguments this week on whether state bans on AR-15 rifles violate the Second Amendment.",
+        "outlets": 1,
+        "published": "2026-11-30T23:52:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/supreme-court-to-hear-arguments-over-ar-15-bans/"
+          }
+        ]
+      },
+      {
+        "headline": "Hackers breach Air Force cloud computing platform",
+        "summary": "Hackers breached the U.S. Air Force's flagship cloud computing platform, potentially exposing sensitive military information.",
+        "outlets": 1,
+        "published": "2026-11-30T23:32:36+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/hackers-breached-an-air-force-cloud-computing-platform-reuters-reports/"
+          }
+        ]
+      },
+      {
+        "headline": "Alabama settles Justice Department lawsuit over prison abuse",
+        "summary": "Alabama reached a settlement with the Justice Department over allegations of unconstitutional violence and sexual abuse in its prison system.",
+        "outlets": 3,
+        "published": "2026-11-30T23:21:42+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/alabama-settles-federal-case-prison-system-abuses/"
+          },
+          {
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcndkTUR1VUV1S0Rrcm5aaHVDMk1MaWtOLVZoZ0MtX3pFdlB5TXV0WG1vS1ZfdmhhQ2Nic1BBMzhlNVRXcEJGMTZTcXdLMWNnSjBqOVN2UkNObmlIa3F3UlBiV0RjbTZ5ejJtQUk3R1FtVEY1OGF0RWNab0s3RXBRZGpKb1pKYXk4SVJYQmFNUklGZ2wyUnlKdG55OHlIc1ZuVGcxOU9fM2JEQUlHYU40LXZhZ3NSOHp4aVJfVmNtVUNGRjJR?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "California immigration arrest video sparks criticism of ICE enforcement",
+        "summary": "An agent used spray to deter bystanders while dragging a man from a California market during an immigration raid, renewing criticism of ICE enforcement tactics.",
+        "outlets": 2,
+        "published": "2026-11-30T23:41:03+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/footage-of-arrest-reignites-criticism-of-ice-tactics/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India's GDP growth beats forecasts on strong consumer spending",
+        "summary": "India's gross domestic product growth exceeded economic forecasts as domestic consumer spending remained robust.",
+        "outlets": 2,
+        "published": "2026-11-30T12:14:19+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Tata Sons board clears public listing in five-to-one vote",
+        "summary": "The board of Tata Sons approved a public listing by a 5-1 vote, with Noel Tata standing as the lone dissenter.",
+        "outlets": 2,
+        "published": "2026-11-30T23:29:30+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-clears-public-listing-5-1-noel-lone-dissenter/articleshow/136310046.cms"
+          },
+          {
+            "source": "Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0Y3VXhKRk1Cc1pCVDdDTjUxOU0wQkxYelZhRG9fYm04MkJzU1I4XzlELXkzWFR1dlZXSnJ2czc3ZWtXVC1RMVFMMDAyLWQ3RmJlX2FfUUdVTG81ZC0yQkQyUFNtY0l6eGhnbkZ2TTJudTVPV0lrVHd4VF96TFR3dnZjY0pUdE55VFdwQWlNbmJqYzNYdG90c2dBQkNEd29WYUhxTmdyNU5aYVh4aWg3aloxV2hHY25ROGI1VlFSWUlYeFJkT0UzWFdoakJTUdIB0wFBVV95cUxNN1hTSFcxMklqS0lzY0hVQ0lSNUxiZzJLc2tKSFhtSEVBaUVuR0dKbWpZdzhQZUZrVnZBa2RXZzZDRURqREpBSTVkUGg3TVJ4Y3RXU2dqU0VWYjIwZXlkYS01NWpna08tYTZ0bGxiZjBEeFRreXpRSGVTZHgyeDF6QUwtdjRyTG5oX1FEMzZoSUFJcWhMVGRzdERVdDA3RHZRR252UFFhS0VMYlpZLTI3OG8tZUFIVFJ2TmxWS3MyVHFUalg2QWJiSWFXbm9LZ2NuUjhB?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "India and Philippines explore joint defence research and production",
+        "summary": "India and the Philippines are exploring opportunities for joint defence research, development, and production initiatives.",
+        "outlets": 1,
+        "published": "2026-11-30T20:46:43+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/defence/news/india-philippines-explore-joint-defence-research-development-and-production/articleshow/136307484.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Union Minister BL Verma resigns ahead of Uttar Pradesh elections",
+        "summary": "Union Minister of State BL Verma resigned from the council of ministers months before the Uttar Pradesh assembly polls, with no reason cited.",
+        "outlets": 2,
+        "published": "2026-11-30T15:51:59+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/union-minister-of-state-bl-verma-resigns-from-council-of-ministers-101796053539574.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/bjps-bl-verma-resigns-from-union-council-of-ministers-president-accepts-resignation-3050664-2026-11-30?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Government cuts windfall tax on diesel and aviation fuel exports",
+        "summary": "The Indian government announced reductions in the windfall tax on diesel and aviation turbine fuel exports effective December 1.",
+        "outlets": 3,
+        "published": "2026-11-30T17:46:05+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/government-cuts-windfall-tax-diesel-atf-exports-december-1-petrol-levy-zero-3050749-2026-11-30?utm_source=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/centre-cuts-windfall-tax-diesel-jet-fuel-exports-1-december-export-duty-petrol-11796053262708.html"
+          },
+          {
+            "source": "Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0J6VmZqbHZJQkNNbnV2a2Nqam5sdGtfX2JmaWpEZWEyQUkzM0x5VXVLenlGdW5EcGxYNEVoYXRPUHBEVHQxSjdELUpDLUgxNHpNbjNxU0RXYXZnbDIwV2VLYWJOMVR0NzZWLTdDM2ZOMmtXSGd2QUN3akFSYjFjbXZ1TTdIRXpkMTdsSm9LRU1ETTJSZl82d19Cb1JyQkdPTXV2bTFCU19KR1Fha1o0SVhB0gG3AUFVX3lxTFBqdzVONzl6QUlwcDJGTVF4NXQtcGtZNGZmMzc1UWtUdzBuYUpGWEhuaDJZLWM0a3g3WVJDbzlSUGRpNS1fVWNUUGxucnVjaGVmZEs5U09RNjgxM3lMRWYxM1kxdkJPbUdlTG51bmk4VEVwN2o5WlNQd0F4eHBGTXpCckxrWk8zaFhqdFZyRHJLV2l1RkhGNnd1Qkg2YzZuakRWeGZhcXVORmFuTDZLXy1GaGdKZmx5WQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
+        "summary": "In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy…",
+        "outlets": 3,
+        "published": "2026-11-30T17:47:31+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-loses-game-6-world-chess-championship-javokhir-sindarov-3050744-2026-11-30?utm_source=rss"
+          },
+          {
+            "source": "ESPN India",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUlpeDFJNm5MWEFvdUJzb0liZUZtRGxMaFVBZE91QWhBT3lld19uXzhEU0ZhaDAwMW9hckVJa0JhaUNwcW9BT0kzeFdVb2pTTThBb1NXMW5LZzJYN29WQ0tLWDVkcmF4UExXMlZIVFpjNDN6YkxkR1BfNTFma2tqOGMtdDI0WWpCSmF3RF9sNXF1VDU5M2pVVGtIcUFrcjJjcEQxU0ZRQ0ZsRWMzVG5QdWlQSXhpQlI1eWNYUmlwdnU?oc=5"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Lebanon arrests former Syrian general accused of chemical attacks",
+        "summary": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian general accused of chemical weapons attacks and tied to the disappearance of American journalist Austin Tice.",
+        "outlets": 4,
+        "published": "2026-11-30T21:00:58+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+          }
+        ]
+      },
+      {
+        "headline": "Former Philippine President Duterte enters not guilty plea at ICC",
+        "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty at the International Criminal Court during his trial for a deadly drug crackdown.",
+        "outlets": 2,
+        "published": "2026-11-30T17:42:57+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+        "outlets": 3,
+        "published": "2026-11-30T22:03:24+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763#publisher=newsstand"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Magnitude 6.8 earthquake shakes southern Mexico",
+        "summary": "A magnitude 6.8 earthquake centered in Chiapas shook large areas of southern Mexico, following seismic activity in Alaska and California.",
+        "outlets": 2,
+        "published": "2026-11-30T20:20:14+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUldQZ05SUVU4WWhSYVA0R195eWtOMDFMVy1rQUZwejkxQTU2NC1SQk5pdF9JZmFWeUZlVWNFR0dfZkZncG5pdkJEWEhzekkyRk5VNEp4MFlvSnAzemNEMmdwcjNjN1BrbjlzRVlpa3plUDRJQklndVhiaTFwS2E2RjdiS1JCeTVuYzdtOHNMbmV6NktuQ09CZVNHV0lhTHFxQ1J0MlFtLWl1TGU4WGcyeUhHY0FxOHJjRUE?oc=5"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Nvidia CEO Jensen Huang to appear before congressional committees",
+        "summary": "Reinstated Nvidia CEO Jensen Huang is scheduled to testify before House committees regarding export controls and how advanced microchips reached China.",
+        "outlets": 7,
+        "published": "2026-11-30T21:50:49+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/nvidia-ai-chip-tracking-tightened-before-jensen-huang-us-congress-grilling-3050779-2026-12-01?utm_source=rss"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic delays AI model training over safety concerns",
+        "summary": "Artificial intelligence company Anthropic delayed the training of its newest model by at least six weeks to ensure it complies with safety standards.",
+        "outlets": 6,
+        "published": "2026-11-30T23:52:43+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/anthropic-delays-next-ai-model-for-safety-reasons/"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI countersues Apple over alleged trade secret theft",
+        "summary": "OpenAI filed a countersuit claiming Apple stole confidential information through a former employee, responding to an earlier lawsuit from Apple.",
+        "outlets": 1,
+        "published": "2026-11-30T19:14:07+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          }
+        ]
+      },
+      {
+        "headline": "College Board investigates student data breach involving AI tool",
+        "summary": "The College Board reported that hackers used an artificial intelligence tool to breach student accounts used for SAT and Advanced Placement test registrations.",
+        "outlets": 3,
+        "published": "2026-11-30T22:12:39+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack"
+          }
+        ]
+      }
+    ]
+  }
+}
