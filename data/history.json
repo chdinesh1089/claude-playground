@@ -1030,5 +1030,19 @@
     "currency": "USD",
     "status": "error",
     "error": "AttributeError: 'NoneType' object has no attribute 'text'"
+  },
+  {
+    "checked_at": "2026-12-01T03:23:25Z",
+    "weekend_start": "2026-12-04",
+    "weekend_end": "2026-12-06",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "ok",
+    "price": 369,
+    "airlines": [
+      "Contour Airlines"
+    ],
+    "outbound_stops": 1
   }
 ]
