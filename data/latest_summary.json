@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-01T03:23:25Z",
+  "checked_at": "2026-12-02T11:28:56Z",
   "weekend_start": "2026-12-04",
   "weekend_end": "2026-12-06",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
   "status": "ok",
-  "price": 369,
+  "price": 424,
   "airlines": [
     "Contour Airlines"
   ],
   "outbound_stops": 1,
-  "trend": "up $40 from $329"
+  "trend": "up $55 from $369"
 }
