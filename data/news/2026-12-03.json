@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T13:27:48+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over alleged Chinese spy affair",
+        "summary": "Nvidia CEO Jensen Huang will testify publicly before a Senate committee following closed-door questioning regarding his relationship with alleged Chinese spy Alice Huang and national security risks.",
+        "outlets": 9,
+        "published": "2026-12-03T13:03:36+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+          }
+        ],
+        "why": "As a central figure in the global AI boom, Huang's congressional scrutiny impacts major tech markets."
+      },
+      {
+        "headline": "Parliament passes Constitution Amendment Bill to implement women's quota and delimitation",
+        "summary": "The Rajya Sabha passed the Constitution Amendment Bill with a two-thirds majority to implement a women's quota and redraw parliamentary seats.",
+        "outlets": 7,
+        "published": "2026-12-03T12:40:56+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/day-to-be-remembered-pm-narendra-modi-after-parliament-clears-delimitation-bill-12412710#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/a-day-thatll-be-remembered-forever-pm-modi-after-parliament-clears-delimitation-bills/articleshow/136415617.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delimitation-bill-passed-rajya-sabha-womens-reservation-constitutional-amendment-parliament-pm-modi-mallikarjun-kharge-amit-shah-rahul-gandhi-101796289371731.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/delimitation-bill-breezes-through-rajya-sabha-177-mps-vote-in-favour-65-vote-against-3052881-2026-12-03?utm_source=rss"
+          }
+        ],
+        "why": "A monumental shift in India's legislative representation and women's empowerment."
+      },
+      {
+        "headline": "US Supreme Court divided over bans on assault-style rifles",
+        "summary": "The nine U.S. Supreme Court justices are hearing arguments on whether state and local bans on semi-automatic, assault-style rifles are constitutional.",
+        "outlets": 5,
+        "published": "2026-12-03T11:04:20+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+          }
+        ],
+        "why": "Could radically alter gun control legislation nationwide."
+      },
+      {
+        "headline": "Fort Hood shooter Nidal Hasan's execution cleared for Saturday",
+        "summary": "An appeals court overturned a delay, clearing the way for the U.S. Army to execute Fort Hood shooter Nidal Hasan by firing squad on Saturday.",
+        "outlets": 5,
+        "published": "2026-12-03T11:42:09+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+          },
+          {
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUlKb2dsakNyaUY3Q0p1VXRIUEIyOEx3Q2NjWDVJaEtqRFBlY2FuZW9uNVRTNmI4UXU4SGVjWURnNHhwYUU4R19UdUlBVms0eG1PVUdLZ0J1dVJNWFZWcW0yY2FyakxKOS1hRG96TzRwTnhINDFvTVBnclBFSXd2OWxtLVFURDh4N080b0l5WGNqdWN0cjFwdW9QT1NqQkxNUTBRaE52WHB2ZnN1eGJkZ1VERDMycjNlRE9Rd0t3?oc=5"
+          }
+        ],
+        "why": "Brings closure to one of the most high-profile military mass shooting cases in U.S. history."
+      },
+      {
+        "headline": "Russian strikes on Kyiv's opera house and shopping center kill civilians",
+        "summary": "A wave of heavy Russian drone and missile strikes hit central Kyiv, damaging an opera house and a shopping center and causing multiple civilian casualties.",
+        "outlets": 3,
+        "published": "2026-12-03T08:18:49+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3hVRGtLX1dWbkVuWkoxRkxUYUtzSzRLa05yTnR2ZzRMUFdJTE5jRi11WVpHSVdrOUJCNEZpMTJReC1jM1NEeElUQUJNZ0stbzY0N0JUSWU1YmdJcUs4Y2p1aHQ2MTlPX1JYci1vWlFIZ2JuMzBrQjV6aXNYbU03Z3dEeHFlaXFWTDZ0MnNDal80YWRxLWpXYWV6XzNXUXZyaHRERnBhNERNS2R0THpWNUo2cGVraU1tUk52b0EwSTlJMXJ6cGlrYUxUbkNrNjdveVJUc3JJLTNmNDVYM2pvckxnNA?oc=5"
+          }
+        ],
+        "why": "Highlights the escalating intensity of the war in Ukraine."
+      }
+    ],
+    "us": [
+      {
+        "headline": "ICE weakened training protocols during rapid hiring surge, report finds",
+        "summary": "A federal watchdog report revealed that ICE slashed training for thousands of newly hired deportation officers as it rapidly expanded its workforce.",
+        "outlets": 3,
+        "published": "2026-12-03T09:08:31+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSmVKU3M1ZHgyaDFBRXdGRTIya1h6bnF6R1F0am5mYjh0RTRsQUE2bVg3bHZQdk9BcFpfRDg0SllHWF9DMWxiZ2EzV1V5Q3QtbmFvSHY4SGtqQXhjVjZTRnNHWnNXNkdZeDlXUW1jZE1nY1Y1Ri1JYTBaV2p4b0FuWXFzZlNac01HWWRZLUZUcjZiSVRvX1pxcFQ0cHJaYUozR0ctRWFuUjZocGRyTERtNXJR?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Senate passes second Epstein files transparency bill and sends it to Trump",
+        "summary": "The Senate passed the Epstein Files Transparency Act II and sent the legislation to President Trump following a 419-4 House vote.",
+        "outlets": 3,
+        "published": "2026-12-02T23:34:30+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/epstein-files-trump-faces-fresh-challenge-as-republican-led-us-congress-passes-bill-allowing-victims-to-sue-doj-11796268601429.html"
+          }
+        ]
+      },
+      {
+        "headline": "New Covid variant PJ.2.1 spreads across the US and 18 countries",
+        "summary": "A new Covid variant, PJ.2.1, has been detected across the United States and in at least 18 other countries.",
+        "outlets": 2,
+        "published": "2026-12-03T12:30:40+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/health/story/new-covid-variant-pj21-spreads-across-the-us-detected-in-at-least-18-countries-3053098-2026-12-03?utm_source=rss"
+          },
+          {
+            "source": "Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVl0N1JmTm92dDY0UlVZYzhFclFhRTdrT0FtcVJGdlZfSXdkRUo2YjNkWkYwblF4ajY3SjJOOW51R182dlpPTDZRQjk1di1ncUtfanR6WHY5R1BtSlFEWU9lSnZMelFuLUliQ3VacjA1eC11RWhaQUx6dFdURm4zTVZ5YU5Va3VqMVBMeXVGN0traDdKckVfMlY4Y1cybHByWEN6cFZYalptYmgzSmtFUjlNOEUzbWw5aVBsRmRZVVBFam5aOWhFRFgtZm9zUdIB0wFBVV95cUxPdGxmMDNhckhTbDBBRzNUVnVIbWRyNDNfVW52d0ZRWl9vaFZJS2diUXdrZ1luM01oTkxDT25sUUxRVzU5bmhKOGdXX0RwNHZ3RXVDZEJ1YWVSMlA5QjRhOXItV1pmMlo4NXRzWFNXeDJUVVc5OGlDT3BTRTB4UUVpQ1dCMHYwTHNJWVpzWnNBQnIxU1NmMmRpWndoSlZXLUM2YXlBa2I3Qncyc2pJTGJGLWlDMkJ5M1hrZmhkY0NJV1VoQ3MwelpFU0laTUFPTGpod2tr?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Longtime NPR host Diane Rehm plans medically assisted death",
+        "summary": "Diane Rehm, who spent nearly 40 years interviewing world leaders and presidents on public radio, announced plans for a medically assisted death.",
+        "outlets": 2,
+        "published": "2026-12-03T11:22:07+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/diane-rehm-plans-medically-assisted-death-cancer-diagnosis/"
+          },
+          {
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnYyQW9ZTFhLdVhVR1ZoZl9kWVR4LXBQZUpKSTVRYTkwS3VwRm10XzByQ3VmOWtOOUJCUjZOeTNyemRCM3ZMazg1ZmN2Q1QzbkQ5NU0zaTV0SHh2cm5ZVGQ3NVBxR2c3bFlpZnZ2aS1oNFhzZmxySVBOLTFfUEZxLUYyX0pfQUtDanRHTTZ3?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Trump administration proposes new school lunch rules and ultraprocessed food limits",
+        "summary": "The Trump administration proposed new school meal regulations aimed at cutting sugar levels and boosting protein content for students.",
+        "outlets": 2,
+        "published": "2026-12-03T04:32:36+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
+          }
+        ]
+      },
+      {
+        "headline": "Southern California digs out from record-breaking storm and heavy floods",
+        "summary": "Residents in Southern California began cleaning up after a powerful storm brought severe flooding and record-breaking rainfall to the region.",
+        "outlets": 2,
+        "published": "2026-12-03T03:51:32+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Suspended AAP MP Malvinder Singh Kang challenges cross-voting allegations",
+        "summary": "Suspended AAP MP Malvinder Singh Kang challenged critics to show evidence after being accused of defying the party whip on the delimitation bill.",
+        "outlets": 2,
+        "published": "2026-12-03T11:57:51+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/show-1-evidence-i-ll-quit-politics-suspended-aap-mp-malvinder-singh-kang-over-delimitation-bill-cross-voting-row-101796294613647.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/videos/shows/how-the-delimitation-bill-could-transform-indian-politics-talking-politics/article71772794.ece"
+          }
+        ]
+      },
+      {
+        "headline": "RJD chief Lalu Prasad seeks details from Lok Sabha Speaker over cross-voting",
+        "summary": "RJD chief Lalu Prasad wrote to Lok Sabha Speaker Om Birla seeking details on party MPs' voting behavior regarding the delimitation bill.",
+        "outlets": 2,
+        "published": "2026-12-03T10:42:52+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/bihar/rashtriya-janata-dal-cross-voting-in-lok-sabha-lalu-prasad-tejashwi-yadav/article71772180.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/lalu-prasad-upset-over-cross-voting-by-3-rjd-mps-including-daughter-misha-bharti-on-delimitation-party-leaders-101796274738631.html"
+          }
+        ]
+      },
+      {
+        "headline": "Congress boycotts Speaker's tea party after Parliament adjournment",
+        "summary": "No MPs from the INDIA bloc attended the Speaker's formal gathering after the Lok Sabha was adjourned sine die.",
+        "outlets": 2,
+        "published": "2026-12-03T12:33:26+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/delimitation-lok-sabha-rajya-sabha-rahul-gandhi-not-allowed-to-speak-congress-boycotts-speakers-tea-party-12412809#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html"
+          }
+        ]
+      },
+      {
+        "headline": "Yogi government hikes sugarcane prices and announces Rs 4,500 crore payout",
+        "summary": "The Uttar Pradesh government increased sugarcane prices and announced a major payout ahead of the upcoming state polls.",
+        "outlets": 2,
+        "published": "2026-12-03T10:50:48+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/up-sugarcane-price-hike-rs-50-per-quintal-4500-crore-payment-2027-assembly-elections-3052939-2026-12-03?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/agriculture/up-government-hikes-sugarcane-price-by-up-to-rs-50-per-quintal/articleshow/136410420.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Actor Yogi Babu's wife arrested in car accident death case",
+        "summary": "Police arrested Manju Bhargavi after an investigation revealed she was driving the car that knocked down a woman, contradicting initial claims.",
+        "outlets": 2,
+        "published": "2026-12-03T10:10:41+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/cities/chennai/yogi-babus-wife-manju-bhargavi-arrested-in-car-accident-death-case-released-on-station-bail/article71772369.ece"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-actor-yogi-babus-wife-arrested-after-woman-dies-in-car-accident-cctv-footage-reveals-she-was-driving-later-released-on-station-bail/articleshow/136407022.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Former GP president shot dead at wedding in Karnataka",
+        "summary": "A former gram panchayat president was shot dead at a wedding venue in Karnataka, prompting allegations against a local BJP MLA's son.",
+        "outlets": 1,
+        "published": "2026-12-03T12:25:59+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Norway ousts Nobel Peace Prize chair in a rare move",
+        "summary": "Norway's removal of Jørgen Watne Frydnes as Nobel Peace Prize chair has raised questions about the committee's independence.",
+        "outlets": 2,
+        "published": "2026-12-03T10:37:57+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal declares 3,915 missing people dead following August floods",
+        "summary": "Nepali authorities declared thousands of missing persons dead, bringing the official death toll from the August flood disaster to 5,366.",
+        "outlets": 4,
+        "published": "2026-12-03T10:29:57+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/south-asia/nepal-declares-3915-missing-people-dead-after-august-floods-official-toll-now-5366/articleshow/136412585.cms"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Xi and Kim agree to deepen cooperation between China and North Korea",
+        "summary": "The leaders of China and North Korea agreed to strengthen bilateral ties following a period of shifting diplomatic alignments.",
+        "outlets": 2,
+        "published": "2026-12-03T00:22:27+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Rubio warns Ukraine war risks spreading into neighboring countries",
+        "summary": "U.S. Secretary of State Marco Rubio warned at a NATO summit in Brussels that the conflict in Ukraine risks expanding into alliance territory.",
+        "outlets": 2,
+        "published": "2026-12-02T23:41:16+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Kalshi blocks sports betting for users under 21 in New York",
+        "summary": "Prediction market Kalshi agreed to limit sports betting for users aged 18 to 20 in New York amid an escalating legal battle.",
+        "outlets": 2,
+        "published": "2026-12-03T11:20:50+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/california-sues-kalshi-over-illegal-sports-betting-prediction-market-firm-defends-operations/articleshow/136415575.cms"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic to set up India lab for AI citizen services and research",
+        "summary": "Anthropic announced plans to establish an India laboratory focused on applying artificial intelligence to government portals and scientific research.",
+        "outlets": 1,
+        "published": "2026-12-03T10:31:33+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/anthropic-to-set-up-india-lab-to-apply-ai-to-citizen-services-scientific-research-101796292835220.html"
+          }
+        ]
+      },
+      {
+        "headline": "Meta ordered by EU to protect users from AI scams on platforms",
+        "summary": "European Union officials ordered Meta to properly address deceptive artificial intelligence ads used for financial scams on Facebook and Instagram.",
+        "outlets": 1,
+        "published": "2026-12-03T13:01:02+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+          }
+        ]
+      },
+      {
+        "headline": "Bitcoin crashes over 10% after US agencies warn of AI cryptographic threats",
+        "summary": "Bitcoin plunged over 10% to trade near $53,017 after U.S. agencies warned that artificial intelligence advancements pose a threat to cryptography.",
+        "outlets": 1,
+        "published": "2026-12-03T12:39:45+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/bitcoin-drops-over-10-after-us-agencies-warn-of-ai-threat-to-cryptocurrency-12412524#publisher=newsstand"
+          }
+        ]
+      }
+    ]
+  }
+}
