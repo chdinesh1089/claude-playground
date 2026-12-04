@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T19:43:26+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "U.S. labor market unexpectedly sheds 6,000 jobs in November",
+        "summary": "The U.S. economy lost 6,000 jobs in November as employers slowed hiring amid high interest rates and inflation ahead of an upcoming Federal Reserve rate decision.",
+        "outlets": 4,
+        "published": "2026-12-04T18:47:54+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Signals potential economic softening and recession risks that directly affect U.S. employment and interest rates."
+      },
+      {
+        "headline": "Narendra Modi to visit Canada to seal trade and energy agreements",
+        "summary": "Prime Minister Narendra Modi will visit Canada on December 11-12 to seal a bilateral economic partnership agreement and attend an Indian diaspora rally in Toronto.",
+        "outlets": 5,
+        "published": "2026-12-04T18:35:47+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-3054310-2026-12-04?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/pm-modi-to-visit-canada-on-dec-11-12-first-bilateral-trip-since-2015-12419196#publisher=newsstand"
+          }
+        ],
+        "why": "Resets bilateral relations and advances trade and energy pacts affecting the Indian diaspora."
+      },
+      {
+        "headline": "Former national security adviser John Bolton sentenced to six months in prison",
+        "summary": "John Bolton was ordered to serve six months in prison after pleading guilty to illegally retaining classified national defense information.",
+        "outlets": 12,
+        "published": "2026-12-04T19:33:51+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
+          }
+        ],
+        "why": "Represents a rare criminal sentence for a former top White House national security adviser."
+      },
+      {
+        "headline": "Congress pushes for more hearings with Nvidia chief over chip smuggling",
+        "summary": "Lawmakers from both parties want further hearings with Nvidia chief Jensen Huang following testimony on whether the company's chips were diverted to China.",
+        "outlets": 9,
+        "published": "2026-12-04T18:00:44+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/technology/video/nvidia-ceo-jensen-huang-questioned-over-ai-chip-smuggling-allegations-ytvd-3054149-2026-12-04?utm_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          }
+        ]
+      },
+      {
+        "headline": "Explosion at Russian nuclear weapons research centre kills five",
+        "summary": "Officials said five people were killed in an explosion at a nuclear weapons development and research facility in the closed Russian city of Sarov.",
+        "outlets": 4,
+        "published": "2026-12-04T18:19:52+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss"
+          }
+        ],
+        "why": "Involves fatal damage inside a core research facility of Russia's strategic nuclear weapons program."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Democrat Jake Johnson flips Minnesota seat, giving Democrats 260 House seats",
+        "summary": "Democrat Jake Johnson defeated Republican Representative Brad Finstad following a recount in Minnesota, securing 260 House seats for Democrats, their most in over 30 years.",
+        "outlets": 5,
+        "published": "2026-12-04T16:59:10+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652833"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Princeton student released from ICE custody after judge's order",
+        "summary": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference.",
+        "outlets": 4,
+        "published": "2026-12-04T19:26:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan",
+        "summary": "The Supreme Court refused to stop the scheduled Saturday execution of Fort Hood shooter Nidal Hasan by the Army.",
+        "outlets": 5,
+        "published": "2026-12-04T19:34:46+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday"
+          }
+        ]
+      },
+      {
+        "headline": "Donald Trump signs 63 pardons and commutations",
+        "summary": "President Donald Trump signed 63 pardons and commutations on Thursday, including relief for individuals convicted of drug charges and Clean Air Act violations.",
+        "outlets": 3,
+        "published": "2026-12-04T16:19:39+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331"
+          }
+        ]
+      },
+      {
+        "headline": "Second federal judge blocks Donald Trump's proposed memorial arch",
+        "summary": "A second federal judge blocked President Donald Trump's proposed memorial arch, creating an additional legal hurdle for the administration's contentious project.",
+        "outlets": 3,
+        "published": "2026-12-04T17:31:26+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/wireStory/federal-judge-blocks-trumps-proposed-arch-adding-barrier-138657549"
+          }
+        ]
+      },
+      {
+        "headline": "Judge blocks Washington state ban on transgender girls in sports",
+        "summary": "A judge stopped a voter-approved ballot measure from taking effect that would have barred transgender girls from participating in high school sports in Washington state.",
+        "outlets": 2,
+        "published": "2026-12-04T19:16:45+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India seeks answers from Moscow over missing citizens recruited into Russian military",
+        "summary": "India has asked Moscow for answers regarding nine missing nationals among 122 still serving in the Russian Army, after 51 died fighting in Ukraine.",
+        "outlets": 2,
+        "published": "2026-12-04T14:13:00+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/nine-indians-missing-among-122-still-serving-in-russian-army-india-seeks-answers-from-moscow-101796393581302.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/nri/latest-updates/122-indians-remain-with-russian-army-9-confirmed-missing-india-seeks-clarity-from-moscow/articleshow/136454426.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Parliament passes delimitation and women's reservation measures before prorogation",
+        "summary": "President Droupadi Murmu prorogued Parliament after the passage of bills raising the maximum strength of the Lok Sabha to 850 and advancing women's political representation.",
+        "outlets": 4,
+        "published": "2026-12-04T11:16:44+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/president-murmu-prorogues-both-houses-of-parliament-formally-ending-monsoon-session-jairam-ramesh-calls-it-murder-of-democracy/articleshow/136450996.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/president-murmu-prorogues-parliament-session-day-after-passage-of-delimitation-linked-bills-101796380617991.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1pCNllPR3N4X0cxdkpZTGV1cW01d3g4TVJiMjdiZjlBVFczY3Z1cXpKZWg1RVZVZm4tQV9nR2hXUTZCU2tnYkdWYU1xdjNTenlJa1o5MWFlVFRtRG9lUDg5WUd3SVZLXzFvTEdmeGhQUUQzVUs5alljRlNMUjFPel9GMEptcUJHNXRwbDN5V3UxaVd5WUpnTFVNaEZlNTFud3hWVlJWZldUYnRhdTg5c3lIb21ZZFFHVTVqV1huUTd1MnNYMDYya9IB0AFBVV95cUxPU3ZIcFdqSzFIUzRydkR4ZE9ybUVWZW5kT3hxUkJIczNqRklqR2cwZUtGSzJIUXpfR3pISUs2MmI2QThnS1RFbjM2YVJ6SHRuYUpjM2V5RDYxbmdEZ1RtWm1pLUI4ZWNKTmNIU3l4MWtkNUpEMV9vazYtWVhvVURRX0MxUHRrMFZKdmJld09kVmI0Zl9JVmluVXNOcldSMm0xQzc4aTZhSHpneTY3MDFRM1R0MHFUV240dE8zY21PUUp1dEM1a1A1bVdOYUpnOW1q?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Reserve Bank of India raises repo rate to 6.00% to fight inflation",
+        "summary": "The Reserve Bank of India monetary policy committee, chaired by Sanjay Malhotra, raised the benchmark repo rate from 5.50% to 6.00% to combat inflation.",
+        "outlets": 1,
+        "published": "2026-12-04T15:40:43+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court forms five-judge bench to examine election commissioner appointment law",
+        "summary": "The Supreme Court has constituted a five-judge bench to hear petitions challenging the 2023 law governing the appointment mechanism for Election Commission of India officials.",
+        "outlets": 1,
+        "published": "2026-12-04T19:06:02+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/sc-forms-5-judge-bench-to-examine-law-governing-appointment-of-election-commissioners-101796410593920.html"
+          }
+        ]
+      },
+      {
+        "headline": "India rejects allegations by Bangladesh government functionaries",
+        "summary": "‘Unrest’ in Bangladesh is linked to developments that are “internal” to that country, says MEA spokesperson Randhir Jaiswal",
+        "outlets": 2,
+        "published": "2026-12-04T18:12:48+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/india-rejects-allegations-by-bangladesh-government-functionaries/article71777835.ece"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/unrest-is-rooted-in-internal-developments-india-rejects-bangladeshs-interference-claims/articleshow/136457575.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Captain Amarinder Singh rejoins Congress ahead of Punjab assembly elections",
+        "summary": "Former chief minister Captain Amarinder Singh has returned to the Congress party five years after leaving, ahead of the 2027 Punjab assembly elections.",
+        "outlets": 4,
+        "published": "2026-12-04T11:50:59+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/pilot-brings-captain-home-congress-gets-its-old-warhorse-back-why-amarinder-singh-matters-in-punjabs-2027-battle/articleshow/136451664.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/captain-amarinder-singh-congress-return-brings-back-focus-on-his-bitter-showdown-with-navjot-singh-sidhu-punjab-101796371374103.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/elections/assembly/story/captain-amarinder-singh-on-joining-bjp-realised-it-was-a-mistake-3053736-2026-12-04?utm_source=rss"
+          },
+          {
+            "source": "The Indian Express",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaktmam5aSlgxbkdxTUc0WnRTYnl6N0RuN2JVUjB6TjJ1S0EtLTBsV2tiLThwcEtEN2hfNmtBeUxneHp1ODRMaVdJYnZyci1Pd1V2X1gtNGZLYTJrWFlXU2dmY2xXNjFxNWZ4ak1WeXNzUlJTZXQ1YUo3SHJqTk9ZOGlsZmEyQVV0ZXp5blA0cURPZWpXQUhNYmVtNkxhekxtWlluU3ZodVF2WXhTT2xaOXFZb9IBugFBVV95cUxNaU9fdUtKTGNya0FOblBodGM4NnBoOVFkbWRzZlBaV1F1b3BYLWNMd0txQWRmWlgwZVZlaE9naVpQOURwLXAxdjVPak00LWozeUJLOEpnQ3lFSjNJVHJ5OG9FeUNyR2c3c0tNUDVBcV91MVEtWlFfenBtOXlScXd1QTZiU1lyMTFORXJfRWlEZFVGSFlkcUlzam9FMExVTFB4NWowajJhS0x5cmp5Mll0a3ZHLWp3RmNqVkE?oc=5"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Gadi Eisenkot races to finalize coalition to replace Benjamin Netanyahu",
+        "summary": "Former military chief Gadi Eisenkot is negotiating deals with ultra-Orthodox and Arab parties to assemble a governing coalition before Sunday to unseat Israeli Prime Minister Benjamin Netanyahu.",
+        "outlets": 4,
+        "published": "2026-12-04T15:04:53+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+          },
+          {
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTVPZUIxbk5tX1pBcGZDei1mOHVzeEc4MmxnOHgyNEhVcUtnQUJFb1h0dFBMMUNURFpQb2l3NmVfRndwcGVkSHBWSC04b1I5Njg0OWg5bUpzeTNSUmtLNlAtNnZveFE5SXFNMnJpMnJUVHZZTjJNcVMyUlZpWmtJdEdVdkdneTVEalo2TjhvSC1xQ1lwYkNTdS1TWDAzYXJKLUc3UFduRUpVWkx1NkJTekxfXzBfY3M?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Britain and France condemn Russia over fabricated leader call transcript",
+        "summary": "The British and French governments jointly condemned Moscow for fabricating a leaked phone call between Andy Burnham and Emmanuel Macron, calling the Kremlin's action a new low.",
+        "outlets": 6,
+        "published": "2026-12-04T18:34:47+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/new-low-france-and-britain-slam-russia-for-fake-ukraine-war-transcript-12419571#publisher=newsstand"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Deadly riots in Indonesia's Papua region leave at least 62 dead",
+        "summary": "Police in Indonesia reported that at least 62 people, including more than 50 civilians, were killed during violent riots in the Papua region.",
+        "outlets": 2,
+        "published": "2026-12-04T16:00:32+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuelan opposition figure Edmundo González returns from exile",
+        "summary": "Edmundo González, the recognized winner of Venezuela's last presidential election, has returned to the country after spending two years in exile following a crackdown by Nicolás Maduro.",
+        "outlets": 2,
+        "published": "2026-12-04T14:14:50+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Five Wall Street exchanges to introduce 24-hour share trading",
+        "summary": "Round-the-clock trading will launch on Sunday across five U.S. stock exchanges, including the Nasdaq.",
+        "outlets": 1,
+        "published": "2026-12-04T13:26:00+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "NSA urges companies to upgrade encryption against quantum computing threats",
+        "summary": "The National Security Agency issued an urgent cybersecurity alert warning national security-linked firms to adopt post-quantum encryption to counter advances in AI and quantum computing.",
+        "outlets": 2,
+        "published": "2026-12-04T16:44:09+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/understanding-the-nsas-quantum-computing-security-warning/"
+          }
+        ]
+      },
+      {
+        "headline": "SpiceJet ordered to pay $100 million to lessors and pauses flights",
+        "summary": "A London court ordered SpiceJet to pay over $100 million in overdue aircraft rental obligations as the airline temporarily pauses scheduled flights.",
+        "outlets": 3,
+        "published": "2026-12-04T14:59:53+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/crisis-hit-spicejet-to-pause-scheduled-operations-from-saturday-regular-services-to-resume-on-dec-11-3054251-2026-12-04?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-suspends-scheduled-flights-for-some-days-to-operate-only-charters-amid-cash-crunch/articleshow/136459454.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Starlink claims compliance with all Indian security regulations",
+        "summary": "Starlink announced it has accepted all of India's security conditions and completed an audit as it awaits final government approval to operate.",
+        "outlets": 2,
+        "published": "2026-12-04T13:15:04+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/starlink-claims-acceptance-of-all-indias-security-conditions-says-no-queries-remain/articleshow/136455124.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/starlink-pushes-back-on-india-myths-says-it-met-all-security-conditions-101796382658374.html"
+          }
+        ]
+      }
+    ]
+  }
+}
