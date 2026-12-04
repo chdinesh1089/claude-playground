@@ -1,11 +1,15 @@
 {
-  "checked_at": "2026-12-03T15:26:15Z",
+  "checked_at": "2026-12-04T21:17:13Z",
   "weekend_start": "2026-12-04",
   "weekend_end": "2026-12-06",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
-  "status": "error",
-  "error": "FlightsNotFound: no flights found; received error",
-  "trend": null
+  "status": "ok",
+  "price": 449,
+  "airlines": [
+    "American"
+  ],
+  "outbound_stops": 0,
+  "trend": "up $25 from $424"
 }

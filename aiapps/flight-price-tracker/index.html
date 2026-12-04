@@ -106,12 +106,11 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <p class="sub">Cheapest round-trip economy fare for one adult, flying out Friday and back Sunday. Checked daily on Google Flights.</p>
 
 <section class="card">
-<p class="status status-critical"><span aria-hidden="true">&#9888;</span> Latest check failed (Dec 3, 9:26 AM CT): FlightsNotFound: no flights found; received error</p>
 <div class="tile">
   <div class="tile-label">Cheapest round trip &middot; Fri Dec 4 → Sun Dec 6</div>
-  <div class="tile-value">$424</div>
-  <span class="delta delta-up">&#9650; $55 since previous check</span>
-  <div class="tile-meta">Contour Airlines &middot; 1 stop outbound &middot; checked Dec 2, 5:28 AM CT</div>
+  <div class="tile-value">$449</div>
+  <span class="delta delta-up">&#9650; $25 since previous check</span>
+  <div class="tile-meta">American &middot; Nonstop outbound &middot; checked Dec 4, 3:17 PM CT</div>
 </div>
 </section>
 
@@ -130,6 +129,7 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <table>
 <thead><tr><th>Checked</th><th class="num">Price</th><th>Weekend</th><th>Airline</th><th>Outbound</th></tr></thead>
 <tbody>
+<tr><td>Dec 4, 3:17 PM CT</td><td class="num">$449</td><td>Fri Dec 4 → Sun Dec 6</td><td>American</td><td>Nonstop</td></tr>
 <tr><td>Dec 3, 9:26 AM CT</td><td class="num">—</td><td>Fri Dec 4 → Sun Dec 6</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> FlightsNotFound: no flights found; received error</td></tr>
 <tr><td>Dec 2, 5:28 AM CT</td><td class="num">$424</td><td>Fri Dec 4 → Sun Dec 6</td><td>Contour Airlines</td><td>1 stop</td></tr>
 <tr><td>Nov 30, 9:23 PM CT</td><td class="num">$369</td><td>Fri Dec 4 → Sun Dec 6</td><td>Contour Airlines</td><td>1 stop</td></tr>
@@ -213,10 +213,10 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 </div>
 </section>
 
-<footer>Last check Dec 3, 9:26 AM CT. Prices are spot checks, not guaranteed fares.</footer>
+<footer>Last check Dec 4, 3:17 PM CT. Prices are spot checks, not guaranteed fares.</footer>
 </main>
 
-<script type="application/json" id="points">[{"t": "2026-11-28T20:40:17Z", "label": "Nov 28, 2:40 PM CT", "price": 329, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-01T03:23:25Z", "label": "Nov 30, 9:23 PM CT", "price": 369, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-02T11:28:56Z", "label": "Dec 2, 5:28 AM CT", "price": 424, "airline": "Contour Airlines", "stops": "1 stop"}]</script>
+<script type="application/json" id="points">[{"t": "2026-11-28T20:40:17Z", "label": "Nov 28, 2:40 PM CT", "price": 329, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-01T03:23:25Z", "label": "Nov 30, 9:23 PM CT", "price": 369, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-02T11:28:56Z", "label": "Dec 2, 5:28 AM CT", "price": 424, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-04T21:17:13Z", "label": "Dec 4, 3:17 PM CT", "price": 449, "airline": "American", "stops": "Nonstop"}]</script>
 <script>
 (function () {
   const points = JSON.parse(document.getElementById("points").textContent);
