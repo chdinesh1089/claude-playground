@@ -1082,5 +1082,19 @@
       "American"
     ],
     "outbound_stops": 0
+  },
+  {
+    "checked_at": "2026-12-05T21:03:05Z",
+    "weekend_start": "2026-12-11",
+    "weekend_end": "2026-12-13",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "ok",
+    "price": 293,
+    "airlines": [
+      "Frontier"
+    ],
+    "outbound_stops": 1
   }
 ]

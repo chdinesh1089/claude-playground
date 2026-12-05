@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-04T21:17:13Z",
-  "weekend_start": "2026-12-04",
-  "weekend_end": "2026-12-06",
+  "checked_at": "2026-12-05T21:03:05Z",
+  "weekend_start": "2026-12-11",
+  "weekend_end": "2026-12-13",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
   "status": "ok",
-  "price": 449,
+  "price": 293,
   "airlines": [
-    "American"
+    "Frontier"
   ],
-  "outbound_stops": 0,
-  "trend": "up $25 from $424"
+  "outbound_stops": 1,
+  "trend": "down $156 from $449"
 }
