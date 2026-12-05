@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T19:15:51+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US fighter jet crashes in Strait of Hormuz, pilot rescued",
+        "summary": "An American F-16 fighter jet crashed in the Middle East, and the pilot was rescued and is in great shape, according to President Donald Trump.",
+        "outlets": 7,
+        "published": "2026-12-05T19:04:15+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/f16-fighter-jet-crashes-near-strait-of-hormuz-trump-says-pilot-is-fine-after-drone-boat-rescued-him-what-we-know-11796433356131.html"
+          }
+        ],
+        "why": "Direct military friction near Iran escalates risks for global energy supply and regional stability."
+      },
+      {
+        "headline": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+        "summary": "Sonowal, in a post on X on Saturday, confirmed that all 33 Indian crew members are safe and accounted for, with no injuries reported.",
+        "outlets": 2,
+        "published": "2026-12-05T10:09:56+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html"
+          },
+          {
+            "source": "The New Indian Express",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRTBIcmpFeWlJenFLSzF5U2EzUUNlZjJYNVpOeUt1UEdPZ1YtbDMxWm0xR1AycTZiXzJqalR1VFRLdFdyVTgtOHk4Qjd2ellYNnRkQ0I3V0tZY3BJZko2WXFOZ3YxSWU5WHp1NFhESjlZMzFOSmxqSmZpZURuLXJOc3h4cWlYXzRWV0wySXkyZkJYQlRsUTc0a1JEeXNFa3huNW9pQVg4REowZjBlV3F2ZDJIeFFEMVdzWnNtemZ1R01MaTRMamd0UFBwWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Militants kill eight hostages at mining project in Pakistan",
+        "summary": "Insurgents killed eight people, including three foreigners, after taking dozens hostage at the Reko Diq mining project in Balochistan before security forces killed seven attackers.",
+        "outlets": 10,
+        "published": "2026-12-05T18:50:40+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms"
+          }
+        ]
+      },
+      {
+        "headline": "PM Modi to visit Ottawa, Toronto next week: Why India and Canada want to seal CEPA and what the trade pact could mean",
+        "summary": "India and Canada are seeking to deepen economic ties as PM Narendra Modi visits Ottawa and Toronto on December 11-12. Both countries are pushing to conclude CEPA to boost trade, diversify markets and expand cooperation in energy, critical minerals, agriculture.",
+        "outlets": 2,
+        "published": "2026-12-05T17:14:50+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/pm-modi-to-visit-ottawa-toronto-next-week-why-india-and-canada-want-to-seal-cepa-and-what-the-trade-pact-could-mean-11796484515272.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court clears execution of Fort Hood shooter Nidal Hasan",
+        "summary": "The Supreme Court declined to intercede on behalf of Fort Hood shooter Nidal Hasan, setting his execution by firing squad at Fort Hood, Texas.",
+        "outlets": 8,
+        "published": "2026-12-05T19:05:28+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+          }
+        ],
+        "why": "Marks the rare military execution of the perpetrator of the 2009 base massacre."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Trump names Mike Waltz as next White House press secretary",
+        "summary": "President Donald Trump announced that United States Ambassador to the United Nations Mike Waltz will serve as his White House press secretary starting in January.",
+        "outlets": 8,
+        "published": "2026-12-05T17:43:35+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Former Trump national security adviser John Bolton sentenced to six months",
+        "summary": "Trump's former national security adviser John Bolton was sentenced to six months in jail for sharing classified diary entries covering high-level briefings with his family.",
+        "outlets": 4,
+        "published": "2026-12-05T03:48:08+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/bolton-gets-six-months-for-mishandling-classified-material-11796412848239.html"
+          }
+        ]
+      },
+      {
+        "headline": "Federal ICE agent shoots man in San Antonio",
+        "summary": "A federal immigration enforcement officer shot and critically injured a man in San Antonio, Texas, amid ongoing scrutiny of immigration enforcement.",
+        "outlets": 5,
+        "published": "2026-12-05T18:46:59+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Judge strikes down Trump policy allowing detention of refugees",
+        "summary": "A federal district judge struck down a Trump administration policy that permitted the detention of refugees who are legally present in the United States.",
+        "outlets": 1,
+        "published": "2026-12-05T16:49:09+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
+          }
+        ]
+      },
+      {
+        "headline": "Luigi Mangione apologizes for killing healthcare CEO, seeks 25-year sentence",
+        "summary": "Luigi Mangione declared he is not a hero and apologized for killing the UnitedHealthcare CEO, while his defense lawyers requested a prison sentence of 25 years.",
+        "outlets": 5,
+        "published": "2026-12-05T17:58:33+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/im-no-hero-says-luigi-mangione-apologises-seeks-25-year-sentence-brian-thompson-killing-3054929-2026-12-05?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Trump pardons jazz singer Billie Holiday and boxer Joe Louis",
+        "summary": "President Donald Trump issued a batch of more than 60 pardons, including posthumous pardons for jazz singer Billie Holiday and boxer Joe Louis.",
+        "outlets": 5,
+        "published": "2026-12-05T13:24:16+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Toxic liquor kills 37 and hospitalizes 95 in Odisha",
+        "summary": "At least 37 people have died and 95 remain hospitalized after consuming poisonous liquor across multiple medical centres and hospitals in Odisha.",
+        "outlets": 1,
+        "published": "2026-12-05T17:43:00+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/37-killed-95-hospitalised-after-consuming-poisonous-liquor-in-odisha-12421914#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Massive search launched after tiger escapes Chennai rescue centre",
+        "summary": "Authorities sounded a red alert and deployed drones and armed police after a tiger escaped from a rescue centre at Chennai's Vandalur Zoo.",
+        "outlets": 4,
+        "published": "2026-12-05T16:07:13+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/tiger-t37-man-eater-escapes-vandalur-zoo-chennai-10-drones-deployed-in-massive-hunt-3054671-2026-12-05?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/cities/others/maneater-tiger-escapes-from-chennai-zoo-high-alert-sounded-drones-armed-cops-deployed-101796467924891.html"
+          },
+          {
+            "source": "The News Minute",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ19YeGktTjNJUGVPRDlHT0lIbmFRT01Jb0JIelRMMnRYbzZaZVRvZzJWVVpkNXdqMlNoOVphU045R3ZydzFOcUxYZXVCbHlEdW40U2JTelZscXlMRmhzVDh5MjZKQkw1NkVSTFJ2LWFtcGVtMWFPQ1VhR1AwTUNTQmVMMXhpNUhxcENESkF5YmF0SGwza2swVUZucUVpV2lndWRJ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court five-judge bench to hear Election Commission selection pleas",
+        "summary": "A five-judge Supreme Court bench will hear petitions challenging a law that excludes the Chief Justice of India from the selection panel for election commissioners.",
+        "outlets": 2,
+        "published": "2026-12-05T08:42:44+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-cji-exclusion-election-commission-selection-panel-challenge-ptag-3054477-2026-12-05?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/sc-constitution-bench-to-hear-pleas-against-cec-ec-appointment-law-on-december-8/articleshow/136473049.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court declines fresh probe into Vantara, refers wildlife import law to larger bench: What is the case?",
+        "summary": "The Supreme Court has refused to order a fresh investigation into allegations surrounding the acquisition and import of wild animals by Anant Ambani-led Vantara, holding that the issues had already been examined by a court-appointed Special Investigation Team (SIT).",
+        "outlets": 2,
+        "published": "2026-12-05T18:34:07+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/supreme-court-declines-fresh-probe-into-vantara-refers-wildlife-import-law-to-larger-bench-what-is-the-case-11796492405949.html"
+          },
+          {
+            "source": "Live Law",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlNVVTdpSDVKdm9HT3RTblVMMV9DdEloY3F2QTRNQ3J4Q1NUd1c4X3NURy0yQzVsQmFQaFNtVEsxSHJRQm1iX2ViN0doaVd1M1UxUjFVcmNDMmhqWkNNYTFZNE1sbUs4X0NmZFRHbW9XRkladjlMX2NtYVJWR0NKQldydlphbmRySDhkYmZ1UTJLRGJhdmxMdVJ0cUp2VXJ0UzFRdVlueU14Z0Q0UWJQV3QtMEhrcUJmTEJuRjZwWmhBRzTSAcgBQVVfeXFMTmtJTkRDNkRfZ1NtRjZDYW5ocnNrdWtlZkttUlcxOC1yeEhxLVRWWEtnTkZzQ0FHYlBPV0hoTzl2QlFDMERvdnctUDItRmtyanVpZGJxNWlEXy1oc2Z1WHpDLUl0RExrMUlQNURXWkVjUGFSWWJmTXZRbThheTdmaUZBZVhyYmhxalEydmUzR3JVekZ6LU9NR3F5b056ektJUTRtalNFa09JREdDYVJyQ2NZYnlBR1dOU1dtdTVSQ3ZWdGxPeHEwYjQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Parliament Winter Session scheduled from December 21 to 30",
+        "summary": "Parliament's Winter Session will run from December 21 to 30, with the government expected to seek approval for supplementary demands for grants.",
+        "outlets": 3,
+        "published": "2026-12-05T17:36:32+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/winter-session-of-parliament-likely-from-december-18-or-21-after-monsoon-session-prorogued-101796389021796.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/dont-table-foreign-funding-bill-in-winter-session-kc-venugopal-to-om-birla-12422843#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Assam Assembly to hold special session to ratify Delimitation Bill",
+        "summary": "Chief Minister Himanta Biswa Sarma announced a special Assam Assembly session on Monday to facilitate the passage of the Delimitation and Women's reservation Bills.",
+        "outlets": 6,
+        "published": "2026-12-05T15:23:35+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/special-assam-assembly-session-on-monday-to-ratify-delimitation-bill-12422738#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bihar-to-ratify-delimitation-womens-quota-bills-in-special-session-on-dec-7-says-cm-samrat-choudhary-101796452496808.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-cm-omar-abdullah-says-rashids-vote-ruhullahs-exit-helped-bjp-in-delimitation-vote/articleshow/136487735.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/south/story/udhayanidhi-stalin-rules-out-bjp-congress-alliance-dmk-delimitation-vote-3054943-2026-12-05?utm_source=rss"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Expressway tunnel fire in China kills 26 people",
+        "summary": "Twenty-six people died after being trapped in a burning road tunnel on an expressway in Fujian province, China, when a truck tire caught fire.",
+        "outlets": 4,
+        "published": "2026-12-05T13:22:35+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+          },
+          {
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuelan opposition presidential winner Edmundo González returns home",
+        "summary": "Edmundo González, the winner of Venezuela's 2024 presidential election, returned home following the return of popular opposition leader María Corina Machado.",
+        "outlets": 3,
+        "published": "2026-12-05T03:03:13+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Hezbollah launches political movement amid tensions with Lebanese government",
+        "summary": "Hezbollah announced a political movement to defend its existence following escalating protests in Beirut over the Lebanese government's efforts to disarm the militia.",
+        "outlets": 3,
+        "published": "2026-12-05T18:55:01+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+          }
+        ]
+      },
+      {
+        "headline": "Armed men kill at least 30 in central Nigeria attacks",
+        "summary": "Armed men killed at least 30 people in village attacks across Plateau State in central Nigeria, displacing thousands ahead of upcoming elections.",
+        "outlets": 1,
+        "published": "2026-12-05T16:51:11+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Bitcoin plunges after NSA warns artificial intelligence threatens encryption",
+        "summary": "Bitcoin fell to its lowest level in over two years after the National Security Agency warned that advancements in artificial intelligence could threaten current digital encryption standards.",
+        "outlets": 3,
+        "published": "2026-12-05T15:23:35+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/cryptocurrency-prices-tumble-after-nsa-warns-of-ai-cryptography-threat/"
+          },
+          {
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "House releases transcript of Nvidia CEO Jensen Huang's testimony",
+        "summary": "The United States House released a transcript of the nearly 11-hour congressional testimony given by Nvidia chief executive Jensen Huang regarding chip export controls.",
+        "outlets": 6,
+        "published": "2026-12-05T08:22:37+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+          }
+        ]
+      },
+      {
+        "headline": "US employers shed 6,000 jobs in November labor market slump",
+        "summary": "A November jobs report showed the United States lost 6,000 jobs, falling far short of forecasted gains of 90,000 positions.",
+        "outlets": 1,
+        "published": "2026-12-05T16:15:30+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/november-jobs-report-shows-concerning-labor-market-slump/"
+          }
+        ]
+      },
+      {
+        "headline": "IIT Kharagpur student receives record ₹9 crore placement offer",
+        "summary": "An IIT Kharagpur student received India's highest-ever placement offer of ₹9 crore from a United States firm during the final placement season.",
+        "outlets": 3,
+        "published": "2026-12-05T12:05:54+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/trends/iit-kharagpur-student-gets-indias-highest-ever-placement-offer-of-9-crore-from-us-firm-find-out-which-company-11796464416832.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/education-today/news/story/iit-kharagpur-placements-2026-record-rs-9-crore-package-hudson-river-trading-us-firm-3054417-2026-12-05?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/9-cr-payday-at-iit-kharagpur-student-bags-record-annual-package-from-us-quant-firm/articleshow/136464687.cms"
+          }
+        ]
+      }
+    ]
+  }
+}
