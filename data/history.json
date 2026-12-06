@@ -1096,5 +1096,15 @@
       "Frontier"
     ],
     "outbound_stops": 1
+  },
+  {
+    "checked_at": "2026-12-06T21:01:19Z",
+    "weekend_start": "2026-12-11",
+    "weekend_end": "2026-12-13",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "error",
+    "error": "FlightsNotFound: no flights found; received error"
   }
 ]
