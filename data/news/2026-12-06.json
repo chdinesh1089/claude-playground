@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T19:16:52+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US launches audit into H-1B visa and PERM programmes",
+        "summary": "The Department of Labour Office of the Inspector General launched an audit of H-1B and PERM programmes under the Trump administration's crackdown on fraud.",
+        "outlets": 1,
+        "published": "2026-12-06T09:18:07+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/why-has-us-launched-audit-of-h-1b-visa-perm-programmes-what-indian-job-seekers-green-card-aspirants-should-know-11796546853067.html"
+          }
+        ],
+        "why": "Directly affects immigration procedures and green card prospects for Indian professionals in the United States."
+      },
+      {
+        "headline": "Goyal sees early first tranche of India-US trade deal",
+        "summary": "The commerce minister said discussions with the US advanced during a recent visit by an American delegation to New Delhi, and that negotiations with Canada on a proposed trade pact are also progressing.",
+        "outlets": 4,
+        "published": "2026-12-06T15:29:25+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/piyush-goyal-optimistic-as-india-us-move-closer-to-first-tranche-of-bilateral-trade-agreement-101796565865482.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.aajtak.in/business/news/story/india-us-trade-deal-first-tranche-soon-piyush-goyal-says-tutd-dskc-2715860-2026-12-06?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Senate Democratic leader Chuck Schumer announces he will retire in 2028",
+        "summary": "Senator Chuck Schumer announced he will not seek reelection in 2028, concluding nearly five decades in elected office after securing the majority leader post.",
+        "outlets": 10,
+        "published": "2026-12-06T19:03:10+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/us-news/story/democratic-leader-chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-us-congress-3055493-2026-12-06?utm_source=rss"
+          }
+        ],
+        "why": "Major leadership transition in the US Senate with significant consequences for federal policy."
+      },
+      {
+        "headline": "Israeli airstrike in Gaza kills Hamas military chief and senior commanders",
+        "summary": "An Israeli strike killed Hamas military wing leader Nafiz Sobaih and three senior commanders in Gaza.",
+        "outlets": 5,
+        "published": "2026-12-06T15:45:29+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+          }
+        ],
+        "why": "Significant escalation in Middle East hostilities with widespread international security implications."
+      },
+      {
+        "headline": "India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack",
+        "summary": "The statement came after Pakistani security forces concluded a hostage rescue operation at the Canadian-operated mining project, where nine people, including three foreign nationals, were killed in an attack that lasted more than 24 hours.",
+        "outlets": 9,
+        "published": "2026-12-06T16:45:16+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/india-rejects-pakistans-claims-of-r-aw-behind-deadly-balochistan-mine-attack-12426091#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-pakistans-claims-over-balochistan-mine-attack/articleshow/136503995.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-rejects-pakistan-s-allegations-over-reko-diq-mine-attack-in-balochistan-slams-gimmick-to-point-fingers-101796570928200.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/india-rejects-pakistans-allegations-over-balochistan-attack-calls-them-baseless/articleshow/136503608.cms"
+          }
+        ]
+      }
+    ],
+    "us": [
+      {
+        "headline": "Military executes Fort Hood mass shooter Nidal Malik Hasan",
+        "summary": "Former Maj. Nidal Malik Hasan was put to death by firing squad at Fort Hood in the military's first execution since 1961.",
+        "outlets": 5,
+        "published": "2026-12-06T13:51:35+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/nidal-hasan-firing-squad-executes-former-army-major-who-killed-13-injured-30-at-fort-hood-in-2009-trump-reacts-11796520119222.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+          }
+        ]
+      },
+      {
+        "headline": "Severe storms and tornadoes strike southern US, threatening millions",
+        "summary": "A severe weather outbreak brought tornadoes to the southern United States, knocking out power to thousands and prompting a state of emergency in Arkansas.",
+        "outlets": 3,
+        "published": "2026-12-06T16:42:22+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHhpQUU2Zmh4UmNjX2VyWkdjczJaTV9OXzJINExMQm1JWVN5YWVhdnRKMDFROWdqakpiSmdGVmhralhCMFAwazZLXzZFUmtkZlhTZ2FfR3dSd182R0o5TjAtb2VjUzZ4dnd4STBuemtfZE9kUGJoek9OMzNDUm1maFRjZE5HNGt0NEE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Downing of US fighter jet near Strait of Hormuz investigated",
+        "summary": "An American F-16 fighter jet went down near the Strait of Hormuz, and the incident is being investigated as potential friendly fire.",
+        "outlets": 3,
+        "published": "2026-12-05T22:49:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Mike Waltz vows to be fighter for Trump as press secretary",
+        "summary": "Speaking at the Reagan National Defense Forum, Mike Waltz said his background in Congress and the United Nations prepared him to serve as press secretary.",
+        "outlets": 2,
+        "published": "2026-12-06T17:08:54+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Trump administration waives pollution rules for Texas chemical plant",
+        "summary": "The chemical industry pushed the Trump administration to exempt a Texas plant spewing carcinogens from new regulations.",
+        "outlets": 1,
+        "published": "2026-12-06T14:39:40+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
+          }
+        ]
+      },
+      {
+        "headline": "RFK Jr. faces scrutiny over mixed messages on measles outbreak",
+        "summary": "HHS Secretary RFK Jr. recommended the measles vaccine during an outbreak while continuing to suggest a link between vaccines and autism.",
+        "outlets": 1,
+        "published": "2026-12-06T15:25:27+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/rfk-jr-s-rhetoric-and-the-expanding-measles-outbreak/"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Odisha hooch tragedy claims 41 lives as police arrest 500",
+        "summary": "A probe into an illicit liquor tragedy in Odisha that killed 41 people led to 500 arrests and the seizure of illegal liquor.",
+        "outlets": 2,
+        "published": "2026-12-06T16:43:40+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/41-dead-in-odisha-hooch-tragedy-probe-points-to-organised-illicit-liquor-syndicate-101796574760509.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/odisha-hooch-tragedy-41-dead-500-arrested-illicit-liquor-worth-rs-5-35-cr-seized/articleshow/136497490.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Congress secures major victory in Ladakh hill council elections",
+        "summary": "The Congress won 50 of 100 seats in the Ladakh Autonomous Hill Development Council elections while the BJP secured 20 seats.",
+        "outlets": 6,
+        "published": "2026-12-06T16:41:18+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-sweeps-ladakh-hill-council-polls-wins-50-of-97-seats-bjp-gets-20/articleshow/136504572.cms"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/ht-evening-brief-december-6-congress-wins-ladakh-hill-council-polls-india-bloc-rjd-ncp-sp-kirti-azad-eetha-top-news-101796559805139.html"
+          }
+        ]
+      },
+      {
+        "headline": "Vantara case: SC bars fresh probe into SIT-cleared matters, refers animal import law to larger bench; what did it say?",
+        "summary": "The Supreme Court ruled that allegations against Vantara already examined by its court-appointed SIT cannot trigger a fresh inquiry. It rejected requests to limit the earlier findings to India or bar their use abroad, while referring a broader legal question about animal…",
+        "outlets": 2,
+        "published": "2026-12-06T13:51:59+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/vantara-case-sc-bars-fresh-probe-into-sit-cleared-matters-refers-animal-import-law-to-larger-bench-what-did-it-say-11796561026433.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/supreme-court-bars-fresh-probe-into-vantara-warns-of-contempt-101796524561487.html"
+          }
+        ]
+      },
+      {
+        "headline": "Mamata Banerjee challenges election commission appointment law in Supreme Court",
+        "summary": "Mamata Banerjee moved the Supreme Court to challenge the CEC appointment law, highlighting the necessity of an independent Election Commission ahead of delimitation.",
+        "outlets": 1,
+        "published": "2026-12-06T18:37:00+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece"
+          }
+        ]
+      },
+      {
+        "headline": "PM Modi visits Madurai temple amid Karthigai Deepam dispute",
+        "summary": "Prime Minister Modi offered prayers at the Thirupparankundram temple in Tamil Nadu, promising a lasting solution to the Karthigai Deepam dispute.",
+        "outlets": 4,
+        "published": "2026-12-06T18:52:52+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/cities/Madurai/pm-offers-prayers-at-thirupparankundram-temple-vows-to-protect-tamil-nadus-traditions/article71784384.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/ayodhya-of-the-south-what-pms-visit-to-madurai-temple-means-amid-the-deepam-row-12423170#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sunday-special/story/karthigai-deepam-modi-madurai-visit-bjp-ayodhya-movement-of-south-tamil-nadu-itspc-3054469-2026-12-06?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/pm-modi-madurai-visit-thiruparankundram-temple-live-updates-lord-murugan-lamp-lighting-row-tvk-bjp-tamil-nadu-101796547538625.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ayushman Bharat surpasses 50 crore cards milestone across India",
+        "summary": "Government data revealed that the Ayushman Bharat health scheme has issued over 50 crore cards, with women accounting for nearly 49.4 percent.",
+        "outlets": 1,
+        "published": "2026-12-06T09:34:16+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/ayushman-bharat-crosses-50-crore-cards-milestone-women-account-for-49-what-govt-data-reveal-11796549131971.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+        "summary": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+        "outlets": 5,
+        "published": "2026-12-06T18:34:55+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/saudi-arabia-iconic-faisaliah-tower-hit-by-houthi-drone-video-shows-aftermath-3055506-2026-12-07?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Gadi Eisenkot races to form coalition government in Israel",
+        "summary": "Opposition rival Gadi Eisenkot raced against a deadline to secure ultra-Orthodox support and assemble a new governing coalition to unseat Benjamin Netanyahu.",
+        "outlets": 5,
+        "published": "2026-12-06T13:47:28+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/clock-ticking-for-eisenkot-to-unseat-netanyahu-form-new-israeli-government-12425692#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/gadi-eisenkot-races-against-midnight-deadline-to-form-israeli-govt-bring-down-netanyahu-3055289-2026-12-06?utm_source=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+          }
+        ]
+      },
+      {
+        "headline": "Deadly attacks in Nigeria's plateau claim 80 lives",
+        "summary": "The death toll climbed to 80 after violent attacks across at least 11 villages in Nigeria's plateau destroyed hundreds of homes and displaced residents.",
+        "outlets": 2,
+        "published": "2026-12-06T15:31:57+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/nigerias-plateau-attacks-death-toll-climbs-to-80-hundreds-of-homes-destroyed/articleshow/136503566.cms"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+        "outlets": 1,
+        "published": "2026-12-06T14:08:35+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "US stock exchanges introduce 23-hour round-the-clock weekday trading",
+        "summary": "The New York Stock Exchange and Nasdaq will permit continuous trading for 23 hours a day, five days a week.",
+        "outlets": 3,
+        "published": "2026-12-06T14:05:22+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories"
+          },
+          {
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "GOP lawmakers pressure Lutnick over Nvidia chip exports to China",
+        "summary": "Republican lawmakers intensified pressure on Commerce Secretary Howard Lutnick regarding Nvidia chip exports to China as scrutiny grew over CEO Jensen Huang.",
+        "outlets": 3,
+        "published": "2026-12-06T16:41:43+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI and Anthropic accelerate encryption overhaul after AI model flaws",
+        "summary": "OpenAI and Anthropic accelerated an encryption security overhaul to 2027 after artificial intelligence models uncovered system vulnerabilities.",
+        "outlets": 1,
+        "published": "2026-12-06T14:29:00+00:00",
+        "links": [
+          {
+            "source": "Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "SpiceJet reports ₹1,843 crore loss as auditor flags funding uncertainty",
+        "summary": "SpiceJet posted a ₹1,843 crore loss for FY26 as its auditor highlighted a negative net worth and liabilities exceeding current assets by ₹5,007 crore.",
+        "outlets": 2,
+        "published": "2026-12-06T09:34:44+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/spicejet-posts-rs-1-843-cr-fy26-loss-auditor-flags-funding-uncertainty-101796543559704.html"
+          }
+        ]
+      }
+    ]
+  }
+}
