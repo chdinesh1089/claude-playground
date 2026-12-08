@@ -106,12 +106,11 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <p class="sub">Cheapest round-trip economy fare for one adult, flying out Friday and back Sunday. Checked daily on Google Flights.</p>
 
 <section class="card">
-<p class="status status-critical"><span aria-hidden="true">&#9888;</span> Latest check failed (Dec 6, 3:01 PM CT): FlightsNotFound: no flights found; received error</p>
 <div class="tile">
   <div class="tile-label">Cheapest round trip &middot; Fri Dec 11 → Sun Dec 13</div>
-  <div class="tile-value">$293</div>
-  <span class="delta delta-down">&#9660; $156 since previous check</span>
-  <div class="tile-meta">Frontier &middot; 1 stop outbound &middot; checked Dec 5, 3:03 PM CT</div>
+  <div class="tile-value">$308</div>
+  <span class="delta delta-up">&#9650; $15 since previous check</span>
+  <div class="tile-meta">Frontier &middot; 1 stop outbound &middot; checked Dec 7, 8:42 PM CT</div>
 </div>
 </section>
 
@@ -130,6 +129,7 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <table>
 <thead><tr><th>Checked</th><th class="num">Price</th><th>Weekend</th><th>Airline</th><th>Outbound</th></tr></thead>
 <tbody>
+<tr><td>Dec 7, 8:42 PM CT</td><td class="num">$308</td><td>Fri Dec 11 → Sun Dec 13</td><td>Frontier</td><td>1 stop</td></tr>
 <tr><td>Dec 6, 3:01 PM CT</td><td class="num">—</td><td>Fri Dec 11 → Sun Dec 13</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> FlightsNotFound: no flights found; received error</td></tr>
 <tr><td>Dec 5, 3:03 PM CT</td><td class="num">$293</td><td>Fri Dec 11 → Sun Dec 13</td><td>Frontier</td><td>1 stop</td></tr>
 <tr><td>Dec 4, 3:17 PM CT</td><td class="num">$449</td><td>Fri Dec 4 → Sun Dec 6</td><td>American</td><td>Nonstop</td></tr>
@@ -216,10 +216,10 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 </div>
 </section>
 
-<footer>Last check Dec 6, 3:01 PM CT. Prices are spot checks, not guaranteed fares.</footer>
+<footer>Last check Dec 7, 8:42 PM CT. Prices are spot checks, not guaranteed fares.</footer>
 </main>
 
-<script type="application/json" id="points">[{"t": "2026-12-05T21:03:05Z", "label": "Dec 5, 3:03 PM CT", "price": 293, "airline": "Frontier", "stops": "1 stop"}]</script>
+<script type="application/json" id="points">[{"t": "2026-12-05T21:03:05Z", "label": "Dec 5, 3:03 PM CT", "price": 293, "airline": "Frontier", "stops": "1 stop"}, {"t": "2026-12-08T02:42:40Z", "label": "Dec 7, 8:42 PM CT", "price": 308, "airline": "Frontier", "stops": "1 stop"}]</script>
 <script>
 (function () {
   const points = JSON.parse(document.getElementById("points").textContent);
