@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T22:25:08+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "India-US trade deal likely to be concluded in coming days: Goyal",
+        "summary": "Goyal said discussions on the finer details of the agreement are nearing completion, adding that it would protect sensitive farm sectors and improve the competitiveness of Indian exporters in the US market.",
+        "outlets": 2,
+        "published": "2026-12-08T17:15:06+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/indiaus-trade-deal-likely-to-be-concluded-in-coming-days-goyal-11796749078660.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-seek-to-wrap-up-trade-talks-in-days-says-foreign-secretary-vikram-misri/articleshow/136566756.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court considers third-country deportations under Trump",
+        "summary": "The Supreme Court is set to hear arguments on deporting migrants to countries other than their own, following roughly 30,000 such deportations under President Donald Trump.",
+        "outlets": 5,
+        "published": "2026-12-08T20:38:29+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html"
+          }
+        ],
+        "why": "Sets a major legal precedent on US immigration policy and deportations to third countries."
+      },
+      {
+        "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+        "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+        "outlets": 8,
+        "published": "2026-12-08T20:22:01+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan launches retaliatory airstrikes on Pakistan",
+        "summary": "Afghanistan's Ministry of Defence reported conducting airstrikes targeting an ISI-linked site in Balochistan, Pakistan, following a prior military strike in Nimroz.",
+        "outlets": 2,
+        "published": "2026-12-08T20:55:41+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/afghanistan-says-it-launched-retaliatory-airstrikes-in-pakistan-killing-or-wounding-24-personnel-3057286-2026-12-09?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms"
+          }
+        ],
+        "why": "Represents a sharp military escalation between Afghanistan and Pakistan along India's western periphery."
+      },
+      {
+        "headline": "US charges Chinese executive with diverting Nvidia AI chips to China",
+        "summary": "The US Department of Justice charged three individuals, including Chinese executive Shuwei Shao working with Megaspeed, with conspiring to illegally divert servers containing Nvidia chips to China.",
+        "outlets": 10,
+        "published": "2026-12-08T20:29:03+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/us-news/story/chinese-ceo-linked-to-megaspeed-charged-over-plot-to-divert-nvidia-chips-to-china-3057280-2026-12-09?utm_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+          }
+        ],
+        "why": "Highlights aggressive US enforcement of export controls on advanced artificial intelligence technology to China."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+        "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on…",
+        "outlets": 9,
+        "published": "2026-12-08T21:53:22+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/take-on-oligarchy-alexandria-ocasio-cortez-to-contest-us-senate-in-2028-12436534#publisher=newsstand"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court hears arguments on Arizona voter citizenship proof law",
+        "summary": "The Supreme Court heard arguments on an Arizona law requiring proof of citizenship for voter registration and allowing voter-roll purges close to elections.",
+        "outlets": 4,
+        "published": "2026-12-08T20:04:59+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens/"
+          }
+        ]
+      },
+      {
+        "headline": "House leaders unveil short-term measure to avert government shutdown",
+        "summary": "House leaders unveiled a short-term bill to avoid a government shutdown beyond Friday's deadline, backed by Johnson as bipartisan negotiations continue.",
+        "outlets": 4,
+        "published": "2026-12-08T20:17:41+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/trump-says-he-will-respond-unhappily-if-fed-raises-rates-warns-troop-ukraine-aid-cuts-if-us-government-shuts-down-11796696020258.html"
+          }
+        ]
+      },
+      {
+        "headline": "New York increases subway patrols after fatal attack on chef",
+        "summary": "New York officials deployed 100 additional police officers and National Guard troops to the subway system following the fatal beating of chef Liang Jie Cai.",
+        "outlets": 6,
+        "published": "2026-12-08T21:29:54+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+          }
+        ]
+      },
+      {
+        "headline": "Labor Department rule allows crypto and private credit in 401(k) plans",
+        "summary": "The Labor Department finalized a rule allowing workplace retirement plan administrators to include private credit, cryptocurrency, and alternative investments in 401(k) portfolios.",
+        "outlets": 1,
+        "published": "2026-12-08T22:13:36+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"
+          }
+        ]
+      },
+      {
+        "headline": "Nancy Pelosi delivers farewell speech on House floor",
+        "summary": "Speaker Emerita Nancy Pelosi announced she will deliver her farewell speech on the House floor on Tuesday.",
+        "outlets": 2,
+        "published": "2026-12-08T21:37:57+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/watch-live-speaker-emerita-nancy-pelosi-gives-farewell-speech-on-the-house-floor"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/nancy-pelosi-1st-woman-house-speaker-deliver-farewell/story?id=138726286"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "NIA court issues proclamation against Hafiz Saeed in 26/11 case",
+        "summary": "An NIA court issued a public proclamation against 26/11 Mumbai terror attacks mastermind Hafiz Saeed and others after non-bailable warrants were not executed in Pakistan.",
+        "outlets": 4,
+        "published": "2026-12-08T21:09:52+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/nia-court-orders-let-chief-hafiz-saeeds-appearance-in-26/11-case/articleshow/136573690.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/nia-court-issues-proclamation-against-hafiz-saeed-lakhvi-and-five-others-in-headley-case/article71793052.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/nia-court-declared-2611-mastermind-hafiz-saeed-6-others-fugitive-after-pak-authorities-failed-to-respond-3057180-2026-12-08?utm_source=rss"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/pak-based-terrorist-hafiz-saeed-six-others-accused-in-26-11-mumbai-terror-case-declared-fugitive-12435917#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "India signals Ganga Water Treaty must be renegotiated with Bangladesh",
+        "summary": "The Union government signaled that the Ganga Water Treaty must be renegotiated with Bangladesh to account for basin states' requirements, infrastructure projects, and power stations.",
+        "outlets": 2,
+        "published": "2026-12-08T17:48:45+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-bangladesh-water-pact-set-to-expire-on-december-12-what-the-1996-ganga-water-sharing-treaty-says-and-how-it-works-101796711176382.html"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court rules child born of rape entitled to compensation",
+        "summary": "The Supreme Court held that a child born out of rape is also a victim and entitled to separate compensation under the law.",
+        "outlets": 2,
+        "published": "2026-12-08T16:51:12+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-child-born-of-rape-entitled-to-separate-compensation-3057173-2026-12-08?utm_source=rss"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/child-born-out-of-rape-also-a-victim-entitled-to-compensation-supreme-court-12435997#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Nine killed after boat capsizes in Bihar's Sone river",
+        "summary": "Nine people, including five children, died after a boat capsized in Bihar's Sone river, while seven passengers either swam to safety or were rescued.",
+        "outlets": 3,
+        "published": "2026-12-08T14:07:17+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/nine-dead-five-missing-after-boat-capsizes-in-bihar-s-sone-river-101796738838277.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/patna/at-least-6-people-drown-as-boat-capsizes-in-bihars-sone-river/articleshow/136561020.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzdJSVNGRmRKMzIwdFdId2EtSVVWUVJ3dVNmb2FJTmtCWXFGbm9yd3FLY1AyXzZtajVkalo3NTEwOGpwTmpZY1k1UFlkS2ZYdDBKSUZibHctZzROUVdCRTU4NW9QSUVaWDBtaG9KbDNTRmREa1JfOGJVZkN6RnNJQmpnTDBNbFlmVGtXVDAxdTNfM0x4RHBKcUEyR3VDZ9IBpAFBVV95cUxOUkpTOGdpbEx0QVpyX0dhUzNJamwyY0tkRGF2d1lyQVNXRW12TmZsc1lGV05FWUdhSjFtRzNqdVFCdjZNVkNlX3VzUmpMUk9WaFZuLW5lUjlueEV5UmNZbVRKel9fR0JZMXJ6QVUyZk9weXBfMURxWVNlYlFTbWdBeUNiemNtalJzeEJ2MUNvdkJELThrdGhncm5PRUZ0dTJtRklOaQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Foreign Secretary Misri clarifies India had no role in G20 invitees",
+        "summary": "Foreign Secretary Misri clarified that India played no role in determining guest invitees following Pakistan's exclusion from the G20 Summit in the United States.",
+        "outlets": 3,
+        "published": "2026-12-08T17:45:45+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/khisiyani-billi-khamba-noche-foreign-secretary-vikram-misri-sharp-retort-to-ex-pak-envoy-over-g20-exclusion-video-101796750896640.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/khisiyani-billi-khamba-noche-misris-dig-at-ex-pak-envoy-over-g20-remarks/articleshow/136565706.cms"
+          },
+          {
+            "source": "News18",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQenJaVWY2X2Znc3FZVDBYZk8xS055d0JPeDB1Z0d2TmJtazRPUllyRmJjUHRPX2ZnNzhxZjVDWlNjbWpYblRENlRDUy1DTFY1VXJxYU1wcDhyREVZQTVTTnNSRmotX3VGYmxoeUJxSzNkY0RwRkhkLTNlY0NQWFFsQ25HVUJwZ1FwTHdIMVBXZXZlOUtjSk1UV0ZEVllQaWdrVHpfUTdDMk1kbUJNbncyRExQQnhhNUowdjRXQ2d1OGlXVVNzRjRj0gHMAUFVX3lxTE1DN19MTnRyNm9kVjVaeFpYYl8tTS1EcDRvbm14TndHVzNCRldKeHZZeHdNQ3VPRm9xU3dNc0FqTGF6elVHMWRHWkZFUnhIaGJEeVRVZ1VZdDFKekZJeGhjTTZGZmg5TzlTUzFoeUdCZGh6bEVNS0JFaXMtdExtQ1N6dFpKSlNnUkQ4Q1JyRXV4VW83Qk5NVy1Fa0otVGdSZjNnRUd1MWpTTnRHUFUxR3g5aTRYN1NiaUdya0FzdTBRTlVZVFBTT1c0ZmRqMw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Karnataka passes bills to establish AI university and innovation authority",
+        "summary": "The Karnataka Legislative Council passed two bills to create the Karnataka Artificial Intelligence University and amend the Karnataka Innovation Authority.",
+        "outlets": 1,
+        "published": "2026-12-08T20:33:58+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Gadi Eisenkot reaches coalition agreement to form Israeli government",
+        "summary": "Gadi Eisenkot reportedly reached a coalition deal with a key ultra-Orthodox party over military draft exemptions, positioning him to replace Prime Minister Benjamin Netanyahu.",
+        "outlets": 3,
+        "published": "2026-12-08T19:04:59+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "United Kingdom announces social media ban for children under 16",
+        "summary": "The British government announced a ban taking effect in May that prohibits children under 16 from holding accounts on social media platforms like Instagram and TikTok.",
+        "outlets": 2,
+        "published": "2026-12-08T18:39:06+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/uk-announces-ban-on-social-media-for-children-under-16"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kenyan High Court voids health and data deal with US",
+        "summary": "Kenya's High Court ruled that an agreement to share citizens' health data with the United States was unconstitutional, voiding the deal.",
+        "outlets": 3,
+        "published": "2026-12-08T22:09:15+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "French government faces no-confidence vote over budget dispute",
+        "summary": "The French government led by Prime Minister Lecornu faces a no-confidence vote after moving to force through budget provisions before the year ends.",
+        "outlets": 1,
+        "published": "2026-12-08T21:03:36+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Federal Reserve prepares interest rate decision amid persistent inflation",
+        "summary": "The Federal Reserve is anticipated to lift its key interest rate to combat inflation, with markets awaiting a news conference from Fed chair Warsh.",
+        "outlets": 5,
+        "published": "2026-12-08T20:47:32+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-fed-meeting-date-and-time-in-india-ist-fomc-rate-hike-decision-outcome-announcement-schedule-of-chair-kevin-warsh-11796718324903.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/wealth/invest/federal-bank-hikes-fd-interest-rates-senior-citizens-can-earn-7-65-check-latest-rates/articleshow/136560661.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic restricts Claude AI from cybersecurity research targeting encryption",
+        "summary": "Anthropic updated its usage policy to block its Claude AI model from conducting cybersecurity research that could break cryptography and internet security protocols.",
+        "outlets": 4,
+        "published": "2026-12-08T21:31:00+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "New York Times sues SpaceX over Grok AI training",
+        "summary": "The New York Times filed a lawsuit against SpaceX seeking to prevent Grok from accessing its articles in real time and demanding model destruction.",
+        "outlets": 2,
+        "published": "2026-12-08T19:22:29+00:00",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+          }
+        ]
+      },
+      {
+        "headline": "Microsoft warns of urgent risks from uncontrolled artificial intelligence",
+        "summary": "Microsoft President Brad Smith warned that humanity has lost control of artificial intelligence, advocating pre-release safety testing and halts on dangerous models.",
+        "outlets": 4,
+        "published": "2026-12-08T18:21:20+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Forbes",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5"
+          }
+        ]
+      }
+    ]
+  }
+}
