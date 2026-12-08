@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-08T00:31:56+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Gadi Eisenkot claims he is ready to form new Israeli government",
+        "summary": "Israeli opposition leader Gadi Eisenkot announced he has formed a new government, setting up a critical confidence vote in parliament to oust Prime Minister Benjamin Netanyahu.",
+        "outlets": 6,
+        "published": "2026-12-07T23:53:49+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/why-eisenkot-faces-hurdles-despite-announcing-he-can-form-israeli-government-12431402#publisher=newsstand"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/who-is-gadi-eisenkot-meet-former-idf-chief-of-staff-who-is-set-to-form-the-government-oust-netanyahu-11796606488813.html"
+          }
+        ],
+        "why": "Ousting Netanyahu marks a monumental political shift in Israel with major Middle East stability implications."
+      },
+      {
+        "headline": "Trump administration plans to use $300m TikTok settlement for DC arch",
+        "summary": "The Trump administration is planning to use funds from a $300 million settlement with TikTok to build a triumphal arch and fund other Washington, D.C., projects.",
+        "outlets": 5,
+        "published": "2026-12-07T23:46:04+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/government-using-300-million-tiktok-settlement-for-trumps-dc-makeover/"
+          }
+        ],
+        "why": "Involves major tech regulatory settlements and federal fund diversion directed by the White House."
+      },
+      {
+        "headline": "Sen. Chuck Schumer announces he will not seek reelection in 2028",
+        "summary": "Senate Democratic Leader Chuck Schumer announced over the weekend that he will not seek reelection to his Senate seat in 2028.",
+        "outlets": 2,
+        "published": "2026-12-08T00:06:31+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/why-sen-chuck-schumer-wont-seek-reelection-in-2028/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
+          }
+        ]
+      },
+      {
+        "headline": "Nvidia CEO Jensen Huang testifies before Congress amid scrutiny over affair and ties",
+        "summary": "Nvidia Chief Executive Officer Jensen Huang faced tough questioning during a public hearing before the Senate Banking Committee regarding extramarital relationships and export controls.",
+        "outlets": 5,
+        "published": "2026-12-07T02:44:32+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/very-dangerous-jensen-huang-certainly-didn-t-tell-us-the-whole-truth-says-moolenaar-on-links-with-chinese-spy-11796611019400.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-not-under-investigation-jd-vance-chip-export-controls-3056403-2026-12-08?utm_source=rss"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/jensen-huang-not-under-investigation-says-jd-vance-amid-senate-hearings-12431510#publisher=newsstand"
+          }
+        ],
+        "why": "Directly impacts the leader of the world's most critical AI chipmaker, heavily watched by tech investors."
+      },
+      {
+        "headline": "Bharat Forge-led group wins race to develop India’s fifth-gen stealth fighter jet",
+        "summary": "Bharat Forge Ltd, along with BEML Ltd and Data Patterns, will develop five prototypes of the AMCA. The first prototype is expected to roll out in 2029, powered by a GE F414 engine. The Indian Air Force plans to induct seven squadrons of AMCA beginning around 2035 with series…",
+        "outlets": 2,
+        "published": "2026-12-07T21:58:39+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bharat-forge-led-consortium-selected-to-develop-india-s-stealth-fighter-101796658509068.html"
+          }
+        ]
+      }
+    ],
+    "us": [
+      {
+        "headline": "Cleveland Guardians pitchers convicted in MLB spot-fixing trial",
+        "summary": "Cleveland Guardians reliever Emmanuel Clase and another pitcher were found guilty by a jury on all charges related to a betting and pitch-rigging scheme.",
+        "outlets": 3,
+        "published": "2026-12-07T23:54:09+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Friendly fire brings down US fighter jet near Strait of Hormuz",
+        "summary": "An F-16 fighter pilot was rescued after his jet was mistakenly shot down by another U.S. aircraft over the Persian Gulf.",
+        "outlets": 3,
+        "published": "2026-12-07T23:55:49+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/how-friendly-fire-brought-down-a-u-s-fighter-jet-near-strait-of-hormuz"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+          }
+        ]
+      },
+      {
+        "headline": "Federal court blocks Trump administration's posting of unredacted USAID files",
+        "summary": "A federal court blocked the Trump administration from posting unredacted emails and communications that included the names of USAID employees and partners.",
+        "outlets": 1,
+        "published": "2026-12-07T22:59:54+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
+          }
+        ]
+      },
+      {
+        "headline": "Scores of Arkansas lawyers with altered bar results will lose licenses",
+        "summary": "Following revelations that a state court employee adjusted bar exam results over a five-year period, the state's Supreme Court plans to suspend affected licenses.",
+        "outlets": 2,
+        "published": "2026-12-07T20:07:47+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
+          }
+        ]
+      },
+      {
+        "headline": "In-N-Out ordered to pay over $21 million in disability lawsuit",
+        "summary": "A jury found the fast food chain illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.",
+        "outlets": 1,
+        "published": "2026-12-07T22:15:03+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html"
+          }
+        ]
+      },
+      {
+        "headline": "DOJ orders antitrust lawyers to help with ICE detention lawsuits",
+        "summary": "Nearly all DOJ Antitrust Division lawyers have been ordered to help defend the Trump administration against lawsuits by immigrants challenging their detention.",
+        "outlets": 1,
+        "published": "2026-12-07T21:25:16+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Bihar edges out Assam to become first state to ratify delimitation bill",
+        "summary": "Bihar became the first state to ratify the women's reservation and delimitation bill on Monday, followed closely by Assam to expand legislative seats.",
+        "outlets": 4,
+        "published": "2026-12-07T20:08:52+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bihar-edges-out-assam-to-be-first-state-to-ratify-delimitation-bill/articleshow/136541305.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/prashant-kishor-calls-proposed-ratification-of-delimitation-bill-by-bihar-house-black-day-for-state-101796627631657.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/special-session-of-delhi-assembly-to-be-convened-on-dec-11-to-ratify-delimitation-bill/articleshow/136525768.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Top court allows Bilkis Bano to join as party in convicts' appeal",
+        "summary": "The Supreme Court allowed Bilkis Bano to join as a party in the appeals of two convicts challenging their life sentences.",
+        "outlets": 2,
+        "published": "2026-12-07T21:53:14+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/top-court-allows-bilkis-bano-to-join-as-party-in-convicts-appeal/articleshow/136542069.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYVh0THdta0gzLVRFY19SemE4andOVVMwSnhIM0JhZ19peDJaRXZKSmNBQVB2QW5iQXZ6aE5PX2k0d0tueS1aM0hjTzhORHMwbDZGMnh4VjlHVW9WeTh6RmZreGNfY0hBZFVJMUZfdV9aSTR3M05ZRUhJQjZQcEdHMDE1N29tRUw3R1pBZElZVzVWTFVXYXY2T1NMX2ZIX3hDVDdLZ3V0SEYxWGRPZDBZR1FoQkNvU18wRXhabzYzY2xFN0E2bnJQMEhZNllBOURrSTNlaFNEY9IB3gFBVV95cUxPLW5BODdkQVVqRDFWb3JmRDRmS1pJQVlnd1BfdzRMN0w5VnFYbkllV0xWYXNWdHRla2doZkFVVWlOU09pMVhUNVV3dGVSWXF0akxhQm9pRUV5Q2tWOGtZU2h6YWhQMnJ1OUtBdmJnU2ZZLU5jSU5qVTNqeDBDbnZ0NGlkb1ZHeWFHNkdUdkt5NFFxQVRLUGpsYk5fZm1TVElneHM4WXFuWjgwYjhlMWNZaWtHSDVGS1EtRU9lQVV1cFg3U0xvaUdzbVlObXV2LUhPdXlUQ09McnQ5dHJFWXc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Two dead amid suspected Nipah outbreak in Telangana",
+        "summary": "Two people have died amid a suspected Nipah outbreak in Telangana, with health authorities tracing 50 contacts.",
+        "outlets": 2,
+        "published": "2026-12-08T00:25:58+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/telangana/story/telangana-nipah-scare-jagtial-deaths-toddy-sales-suspended-3056406-2026-12-08?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/telangana-issues-alert-over-suspected-nipah-cases-in-two-villages-101796618395872.html"
+          }
+        ]
+      },
+      {
+        "headline": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational unit",
+        "summary": "Commissioned into the IAF's helicopter stream in June 2007, Khushboo Gupta has officially taken command of an operational flying unit after logging over 4,200 flying hours.",
+        "outlets": 2,
+        "published": "2026-12-07T17:59:19+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/wing-commander-khushboo-gupta-becomes-first-woman-in-iafs-history-to-lead-operational-flying-unit-101796660867001.html"
+          }
+        ]
+      },
+      {
+        "headline": "Renukaswamy murder case: HC grants 5-day interim bail to actress Pavithra Gowda",
+        "summary": "The Karnataka High Court granted actress Pavithra Gowda interim bail for five days on a personal bond to attend her brother's wedding.",
+        "outlets": 2,
+        "published": "2026-12-07T20:24:09+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-grants-interim-bail-to-pavithra-gowda-to-attend-brothers-wedding/article71787676.ece"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/bengaluru/renukaswamy-murder-case-karnataka-high-court-grants-actress-pavithra-gowda-5-day-interim-bail-to-attend-younger-brothers-wedding/articleshow/136535802.cms"
+          }
+        ]
+      },
+      {
+        "headline": "West Bengal Assembly passes bill allowing shops to operate for 24 hours",
+        "summary": "The West Bengal Assembly passed legislation enabling shops to operate round the clock, permitting women to work night shifts with written consent.",
+        "outlets": 2,
+        "published": "2026-12-07T16:12:01+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-bill-seeking-to-allow-shops-to-operate-for-24-hours-101796648693989.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bengal-assembly-passes-bills-to-simplify-investment-clearances-decriminalise-minor-offences/articleshow/136525133.cms"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Malaysia resumes search for MH370 airliner missing for 12 years",
+        "summary": "Malaysia has resumed its search for the missing MH370 airliner, using a deep-sea search vessel in the southern Indian Ocean for an intermittent 60-day operation.",
+        "outlets": 3,
+        "published": "2026-12-07T21:01:43+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Woman escapes prison by swapping clothes with her teen daughter",
+        "summary": "Convicted murderer Jessica Lancini escaped a Belgian prison after a private visit by swapping clothes with her 15-year-old daughter, who stayed behind.",
+        "outlets": 5,
+        "published": "2026-12-07T21:10:20+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Houthis strike Riyadh's Al Faisaliah Tower and power plant in Saudi Arabia",
+        "summary": "Yemen's Houthis launched missile strikes hitting a landmark skyscraper in Riyadh and a power plant on a Saudi resort island, killing nine people in subsequent attacks.",
+        "outlets": 2,
+        "published": "2026-12-07T22:06:31+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+          }
+        ]
+      },
+      {
+        "headline": "Far-right AfD on verge of governing first German state as vote for premier looms",
+        "summary": "The far-right Alternative für Deutschland is on the brink of taking power in a German state as mainstream parties scramble to stop candidate Ulrich Siegmund.",
+        "outlets": 2,
+        "published": "2026-12-07T16:30:23+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Tesla and SpaceX end merger talks as companies disagree on valuation",
+        "summary": "Tesla and SpaceX called off merger discussions after failing to agree on terms and valuation to consolidate Elon Musk's business empire.",
+        "outlets": 7,
+        "published": "2026-12-07T23:33:13+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/business/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529025.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Accenture fires Americas CEO over undisclosed employee relationship",
+        "summary": "Accenture dismissed Americas CEO Walsh following the discovery of an undisclosed personal relationship with an employee.",
+        "outlets": 3,
+        "published": "2026-12-07T18:31:56+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/john-walsh-spent-40-years-at-accenture-now-he-is-leaving-without-severance-or-equity-over-undisclosed-relationship-with-employee/articleshow/136532566.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/accenture-sacks-americas-ceo-john-walsh-undisclosed-employee-relationship-3056048-2026-12-07?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "New York Times Co. to buy Letterboxd for $330 million",
+        "summary": "The New York Times Co. agreed to acquire social film-review platform Letterboxd for $330 million while keeping it free for users.",
+        "outlets": 2,
+        "published": "2026-12-07T14:35:25+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+          },
+          {
+            "source": "TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGJRZkRlV2tvZXBwNzhFQzIxVktvSk5oOXBCdERfSEdHdUQ2NGZxbXI3cUlIRDlIM2VrVksxekg2ZUp3bVNUSEMzLVg3MVRHVTRtN2FlQkVEMDFoZDNNZ3JmR0RpY1o1WnZ2b1BZZzRzTTdSVno3dWpiS0VuZjRVMEc5bnRoU29LV0FqbGUwaw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "NASA releases first photos from newly launched Roman Space Telescope",
+        "summary": "NASA published the first seven images captured by the Nancy Grace Roman Space Telescope, including a massive 10-gigapixel image of the galactic center.",
+        "outlets": 7,
+        "published": "2026-12-07T23:46:01+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos"
+          }
+        ]
+      }
+    ]
+  }
+}
