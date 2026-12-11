@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-11T04:25:24+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Gadi Eisenkot chairs first cabinet meeting after ousting Israeli Prime Minister Netanyahu",
+        "summary": "Former military chief Gadi Eisenkot has taken office as Israel's prime minister after replacing Benjamin Netanyahu, drawing congratulations from Donald Trump and Narendra Modi.",
+        "outlets": 12,
+        "published": "2026-12-11T04:22:31+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/israel-prime-minister-gadi-eisenkot-approved-as-israels-new-prime-minister-ousting-netanyahu-12447463#publisher=newsstand"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+          }
+        ],
+        "why": "Major shift in Middle East leadership impacts global diplomacy and India's strategic ties."
+      },
+      {
+        "headline": "US House passes war powers resolution directing troop withdrawal from Iran",
+        "summary": "The US House of Representatives passed a war powers resolution directing Donald Trump to withdraw US forces from the conflict with Iran, driving down crude oil prices.",
+        "outlets": 4,
+        "published": "2026-12-11T02:59:20+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/international-business/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/articleshow/136641070.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612192.cms"
+          }
+        ],
+        "why": "Curbs US military engagement in the Middle East and impacts global energy markets."
+      },
+      {
+        "headline": "US and India close to trade deal ahead of G20 summit",
+        "summary": "Washington and New Delhi have made significant progress toward a trade deal, though differences may take several weeks to resolve, according to Marco Rubio.",
+        "outlets": 2,
+        "published": "2026-12-10T19:37:48+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/us-india-trade-deal-unlikely-at-miami-g20-summit-marco-rubio/articleshow/136635595.cms"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/indiaus-trade-deal-very-close-but-no-g20-announcement-scheduled-rubio-11796882838907.html"
+          }
+        ],
+        "why": "Directly impacts bilateral commerce, tariffs, and economic cooperation between India and the US."
+      },
+      {
+        "headline": "India and US launch comprehensive bilateral energy partnership",
+        "summary": "India and the United States established an energy partnership aimed at boosting trade and investment across oil, gas, power, nuclear energy, and emerging fuels.",
+        "outlets": 2,
+        "published": "2026-12-11T00:23:58+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-launch-energy-security-pact-from-oil-and-gas-to-nuclear-power-heres-what-the-deal-covers/articleshow/136639316.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3Q3dnV6VUNFZTlTQy1HODBiYWpndnJFN2ZVdm9zb1hsdG9rV2c3dlNYeWp0cWlyQ2hVSkhVOW4wRGt0TV80WDJfdm94UlRvYktjcE5iaW9BWE8wdG1jVjNfZ0hLMzlTWkd1cy1VbklqSzNRei1WbENIaVVQQzdCRFNDSTkzQ3l4Yy1QeXk4NW04YUY0ZEJZckZoZzB0cVJ5RHFvdk41TmJmRkhEb1pFTjJSNWNweGZ10gG_AUFVX3lxTE1sN0pMUDRZVWx2cXozMkY4NVFsX1hITEpsSG84YnB0dEVKdjNhcVA2ZDhFVVFoQ2h0cWRKeEtvbk9IZE5BNW1GUHpTajBKTzBLVFlaVW9QM3VsemdyMWQ2cXZRel9QZFFvWjl5WE4yZ1djOHpIOXVlOEZfQk1iTGhFcXNnUGFhWl9nNThkZHNfZ1A0ZHNOMVhJY2VKQ1lvaUdJVVZWaGVVdzlYUjBjVS0wMVFablFiQlRMSlUyMG9V?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "50% of states ratify delimitation bill, over to President Murmu now for final assent",
+        "summary": "With this, half of India’s 28 states have ratified the bill, clearing a key hurdle in implementing the landmark plan that will reshape India’s democracy.",
+        "outlets": 2,
+        "published": "2026-12-11T01:03:33+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/50-of-states-ratify-delimitation-bill-over-to-president-murmu-now-for-final-assent-101796950629514.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/14-states-ratify-delimitation-bill-presidential-assent-likely-by-december-16/articleshow/136635687.cms"
+          }
+        ]
+      }
+    ],
+    "us": [
+      {
+        "headline": "Trump administration tightens visa screening and immigration procedures",
+        "summary": "Donald Trump has moved to toughen the visa screening and immigration process for travelers and immigrants entering the United States.",
+        "outlets": 1,
+        "published": "2026-12-11T04:00:43+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/nri/migrate/trump-signs-order-to-strengthen-visa-screening-immigration-vetting-and-security-reviews/articleshow/136642059.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+        "summary": "Senate Majority Leader John Thune told reporters the Senate plans to move forward with a House-passed funding measure to avoid a government shutdown. CBS News' Taurean Small reports.",
+        "outlets": 2,
+        "published": "2026-12-11T00:51:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/progress-made-in-avoiding-government-shutdown-as-senate-to-vote-on-house-passed-funding-bill/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+          }
+        ]
+      },
+      {
+        "headline": "Cyberattacks hit unemployment claims and government payroll systems in multiple states",
+        "summary": "Officials say the attacks on unemployment insurance portals began on Friday, with different issues in different states.",
+        "outlets": 4,
+        "published": "2026-12-11T00:53:00+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+          },
+          {
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "US terminates Temporary Protected Status for Lebanese citizens",
+        "summary": "The Trump administration has terminated Temporary Protected Status for Lebanon, ending legal protections allowing Lebanese citizens to remain in the United States.",
+        "outlets": 2,
+        "published": "2026-12-10T21:23:28+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+          }
+        ]
+      },
+      {
+        "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+        "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+        "outlets": 4,
+        "published": "2026-12-11T02:29:24+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/salman-rushdie-attacker-gets-30-year-federal-sentence-judge-flags-lack-of-remorse/articleshow/136639827.cms"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/salman-rushdies-attacker-gets-10-more-years-in-federal-prison-added-to-sentence"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRGJvNlptMlM1Ty1TTFJnOHhUWExOWnRtOTg2OWlSbXBZNHFjRUpPdXF5SDU4SGVjTTRtZWx6QzExWF8tb3lJQ20yX3NhazR1eVl3VEZLcXE4cjl4eVJEamNiN0NBTXJUTm5yYndZdThvaEVWaXRVVDNRVzIxN3Zhdk9qMFl0Q1BTZFNz?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "US confirms FBI Director Kash Patel made unannounced Moscow visit",
+        "summary": "Attorney General Todd Blanche confirmed FBI Director Kash Patel traveled to Russia on an unannounced visit after a US plane was sighted in Moscow.",
+        "outlets": 2,
+        "published": "2026-12-10T11:20:41+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/fbi-director-kash-patel-made-rare-visit-russia/story?id=138800441"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India and Czech Republic elevate relations to strategic partnership",
+        "summary": "Prime Minister Narendra Modi and his Czech counterpart elevated ties to a strategic partnership, agreeing to triple trade in five years and signing nuclear and security pacts.",
+        "outlets": 4,
+        "published": "2026-12-11T03:53:41+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-czech-republic-elevate-ties-to-strategic-partnership-aim-to-triple-trade-in-5-years-101796956476456.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/india-czech-republic-trade-more-than-doubled-in-5-years-pm-modi-12447919#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/video/prime-minister-narendra-modi-begins-canada-visit-after-czech-republic-tour-ytvd-3058877-2026-12-11?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Centre deploys emergency teams to Telangana following Nipah virus infections",
+        "summary": "The central government dispatched a multidisciplinary team and mobile testing unit to Telangana and directed states to increase surveillance against Nipah virus outbreaks.",
+        "outlets": 1,
+        "published": "2026-12-11T00:45:19+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html"
+          }
+        ]
+      },
+      {
+        "headline": "Karnataka repeals anti-conversion law as Christian and Muslim leaders welcome move",
+        "summary": "Religious leaders in Karnataka welcomed the state's repeal of its anti-conversion law, calling it a reaffirmation of minority faith in constitutional institutions.",
+        "outlets": 3,
+        "published": "2026-12-11T04:12:07+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/karnataka/christian-muslim-leaders-in-karnataka-welcome-repeal-of-anti-conversion-law/article71800501.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/ktaka-closer-to-repeal-of-anti-conversion-law-101796930032829.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/karnataka-passes-bill-to-repeal-bjp-era-anti-conversion-law-amid-protest-12447845#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "India and US bust five international drug syndicates across four states",
+        "summary": "The Narcotics Control Bureau and the US Drug Enforcement Administration arrested 16 individuals in joint operations targeting five international drug networks across India.",
+        "outlets": 1,
+        "published": "2026-12-11T02:16:20+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/5-international-drug-networks-busted-16-arrested-shah-101796930765598.html"
+          }
+        ]
+      },
+      {
+        "headline": "France to integrate Indian weapons on Rafale jets under proposed deal",
+        "summary": "Dassault Aviation and an Indian partner are set to manufacture Rafale fighter jets in India, integrating domestic weapons under a proposed 3.25 lakh crore rupee agreement.",
+        "outlets": 2,
+        "published": "2026-12-11T03:59:25+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/france-likely-to-integrate-indian-weapons-on-rafale-jets-in-rs-3-25-lakh-crore-deal-101796961295914.html"
+          },
+          {
+            "source": "ANI News",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcDg3cFZXTHNwdkp1X3NySlc4aENJOTNVclNoZHlTQlJfanIxbWtHVThEWWdxY21TRlB3UFBFQjJmMk5DeFVHTnFrUjJOUzBNZjNJcVVnd1drTXpRUXYwbXVoT1lVT0JoM2ZKNXU0NTh3cFZjUC1kMWgyZndfM0FBQVNpMk00V0JmS1YyTERQdERDYlFUdWNZUkw3M0h0ejdvb2ZQQXdHM3BybDlvMjU2WGZmeUJxSjBtSWVOdE84R3Y5Rmp5bWNsMWZJZ1R2U01VNnJvU0VoTmVrSUNWelBCZVBMa1dBNExBUjg0SmdPc0RkOHRvbkVSX0h2V0twTjFtOXJLOHVudTl6ZW5TTHNFbFlBOA?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "India-Bangladesh Ganga Water Treaty Expires Tomorrow. What's At Stake?",
+        "summary": "While India wishes to take into account its increasing water needs, as well as those of its riverine states, and to adapt to climatic trends, Bangladesh is keen to include a 'guarantee' element so that it is not short of water",
+        "outlets": 2,
+        "published": "2026-12-11T01:59:16+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/india-bangladesh-ganga-water-treaty-expires-tomorrow-whats-at-stake-india-bangladesh-relations-12447940#publisher=newsstand"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Putin warns European allies of wider war during annual news conference",
+        "summary": "Russian President Vladimir Putin flaunted his nation's nuclear capabilities and warned European allies of Ukraine about the escalating risks of wider conflict.",
+        "outlets": 2,
+        "published": "2026-12-10T20:40:48+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+        "summary": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
+        "outlets": 1,
+        "published": "2026-12-10T19:44:30+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html"
+          }
+        ]
+      },
+      {
+        "headline": "Canada to establish first foreign intelligence agency amid souring US ties",
+        "summary": "Canada plans to create its first dedicated foreign spy agency to modernize international intelligence gathering as relations with the United States sour.",
+        "outlets": 5,
+        "published": "2026-12-10T20:36:03+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dYUXk5cC1tWHhJSGpyLVBTM3lXSzhCWHJZQmEzMGNDUzZ2LUdRY3hSVmZ3WnczT2ptcDZ5Z2xFNDJNUmg3U05qaklMOFlPcFhpTGRvN0RuYlNWN1E4QmN1RzhHckdlOVR2MlF5RE01ZGc1dW9jOHZOaW5nWjR6Smx4MU1Ya3N5V3lxV1JJU0Q2RENBckhVcU5ENHp3NHQwS0E?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "UK imposes travel visa ban on Eritrea over deportation standoff",
+        "summary": "The United Kingdom has banned travel visas for citizens of Eritrea after the African government refused to accept deported failed asylum seekers.",
+        "outlets": 2,
+        "published": "2026-12-10T19:29:13+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Nvidia shares sink as CEO Jensen Huang faces grilling in Congress",
+        "summary": "Nvidia stock dropped nearly 6% as CEO Jensen Huang proposed chip-tracking safeguards during a classified House Intelligence Committee hearing on diverted chips to China.",
+        "outlets": 8,
+        "published": "2026-12-11T01:50:51+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+          }
+        ]
+      },
+      {
+        "headline": "Microsoft rushes emergency patch for critical application security flaw",
+        "summary": "Microsoft issued an urgent security fix after discovering that hackers were exploiting a flaw allowing attackers without credentials to bypass application access controls.",
+        "outlets": 2,
+        "published": "2026-12-11T02:14:10+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/microsoft-rushes-emergency-fix-as-hackers-exploit-critical-security-flaw-12447966#publisher=newsstand"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Rahul Gandhi criticizes Tata Sons listing as coerced transfer of control",
+        "summary": "Lok Sabha Leader of Opposition Rahul Gandhi called the forced listing of Tata Sons a coerced transfer of control, criticizing corporate India's silence.",
+        "outlets": 5,
+        "published": "2026-12-11T03:56:12+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/tata-sons-listing-rahul-gandhi-warns-corporate-india-coerced-transfer-3058865-2026-12-11?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/youre-next-guys-rahul-gandhi-warns-india-inc-over-forced-tata-sons-listing/articleshow/136641365.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/tata-sons-forced-listing-a-coerced-transfer-of-control-rahul-gandhi-says-india-inc-watches-like-lambs-to-the-slaughter/articleshow/136640884.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Global tech stocks slide amid rising interest rates and AI financing costs",
+        "summary": "Asian and US stock markets dropped sharply as hawkish Federal Reserve interest rate policy and mounting AI buildout costs weighed heavily on tech firms.",
+        "outlets": 3,
+        "published": "2026-12-11T00:41:05+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/dow-tumbles-as-nvidia-backed-nscale-pauses-work-on-data-center/"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+          }
+        ]
+      }
+    ]
+  }
+}
