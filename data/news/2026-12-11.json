@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T04:13:00+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US finalizes rule raising H-1B minimum wage requirements",
+        "summary": "The US Labor Department finalized a rule increasing H-1B wage requirements by 20% to 33%, with the steepest hikes affecting entry-level positions.",
+        "outlets": 1,
+        "published": "2026-12-12T03:44:13+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/higher-wage-rule-for-h-1bs-what-it-means-for-engineers-and-others-working-or-planning-to-work-or-study-in-us/articleshow/136671669.cms"
+          }
+        ],
+        "why": "Directly impacts Indian professionals and technology workers seeking employment or renewals in the US."
+      },
+      {
+        "headline": "Senate passes funding bill to avert US government shutdown",
+        "summary": "The Senate approved spending legislation already passed by the House and sent it to President Trump to avert a government shutdown.",
+        "outlets": 8,
+        "published": "2026-12-12T03:54:14+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+          }
+        ],
+        "why": "Keeps federal government operations and immigration processing agencies functioning without interruption."
+      },
+      {
+        "headline": "Putin and Zelenskyy back Trump holiday ceasefire proposal",
+        "summary": "Vladimir Putin and Volodymyr Zelenskyy supported a short-term holiday ceasefire proposal and agreed to the war's largest prisoner exchange following calls with Donald Trump.",
+        "outlets": 7,
+        "published": "2026-12-12T01:44:08+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/putin-zelenskyy-back-trump-holiday-ceasefire-plan-after-calls-11797025169203.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/trump-says-putin-agreed-to-2-separate-holiday-ceasefires-with-ukraine-12451973#publisher=newsstand"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+          }
+        ]
+      },
+      {
+        "headline": "Gadi Eisenkot takes office as Israel's prime minister, replacing Netanyahu",
+        "summary": "Former military chief Gadi Eisenkot was sworn in as Israel's new prime minister, ending Benjamin Netanyahu's tenure as world leaders reacted.",
+        "outlets": 6,
+        "published": "2026-12-11T16:17:59+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Represents a major political transition in Israel that could reshape Middle East diplomacy."
+      },
+      {
+        "headline": "PM Modi visits Canada to rebuild ties and discuss trade deal",
+        "summary": "Prime Minister Narendra Modi began his first bilateral visit to Canada in over a decade, addressing rallies and meeting to advance trade discussions.",
+        "outlets": 9,
+        "published": "2026-12-11T20:45:28+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/diaspora-event-in-toronto-trade-deal-in-focus-whats-expected-during-pm-modis-canada-trip-101796988941748.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/when-carney-speaks-the-world-listens-pm-modi-praises-canadian-counterpart-calls-him-visionary/articleshow/136670745.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/pm-modi-praises-mark-carney-during-toronto-address-to-canada-indian-diaspora-3059556-2026-12-12?utm_source=rss"
+          }
+        ],
+        "why": "Signifies a diplomatic reset between New Delhi and Ottawa after years of strained relations."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Gunman kills one in targeted shooting at Milwaukee Islamic center",
+        "summary": "A 19-year-old gunman wearing swastika-adorned gear killed one person and wounded another at a Milwaukee mosque before being fatally shot by an armed bystander.",
+        "outlets": 11,
+        "published": "2026-12-11T21:20:58+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/shooting-at-milwaukee-islamic-centre-suspected-gunman-found-unconscious-in-tactical-gear-2-dead-watch/articleshow/136666876.cms"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+          }
+        ]
+      },
+      {
+        "headline": "Maryland declares state of emergency following widespread government cyberattacks",
+        "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government websites across the United States.",
+        "outlets": 4,
+        "published": "2026-12-12T03:14:14+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court will review Trump administration's US attorney appointments",
+        "summary": "The Supreme Court agreed to decide whether the administration's appointments violate a federal law governing how federal government vacancies must be filled.",
+        "outlets": 4,
+        "published": "2026-12-11T22:44:54+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys-11797024055835.html"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court halts order reinstating deportation protections for Venezuelans",
+        "summary": "The Supreme Court temporarily halted a ruling that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
+        "outlets": 1,
+        "published": "2026-12-12T03:35:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/"
+          }
+        ]
+      },
+      {
+        "headline": "Federal appeals court rules Pentagon efforts to punish Mark Kelly unlawful",
+        "summary": "A three-judge appeals court panel ruled 2-to-1 that the retired Navy captain's message to troops did not order them to disobey lawful commands.",
+        "outlets": 2,
+        "published": "2026-12-11T22:57:00+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147"
+          }
+        ]
+      },
+      {
+        "headline": "House passes farm bill delaying SNAP cuts for two years",
+        "summary": "The House of Representatives approved a farm bill delaying cuts to SNAP benefits for two years, sending the legislation to the Senate.",
+        "outlets": 2,
+        "published": "2026-12-11T23:27:06+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Ganga Water Treaty lapses as India pledges continued water flow",
+        "summary": "India is no longer bound by treaty commitments following the lapse of the Ganga Water Treaty, though water will continue flowing to Bangladesh.",
+        "outlets": 2,
+        "published": "2026-12-12T03:58:07+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/ganga-water-treaty-expires-as-no-consensus-between-india-bangladesh-101797036923421.html"
+          }
+        ]
+      },
+      {
+        "headline": "Haryana issues Nipah virus advisory after suspected deaths in Sirsa",
+        "summary": "Haryana's health department issued an advisory and placed three deaths under scrutiny after suspected Nipah virus cases emerged in Telangana.",
+        "outlets": 2,
+        "published": "2026-12-12T02:11:10+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Reliance Industries agrees to pay ₹16,000 crore to settle dispute",
+        "summary": "Reliance Industries agreed to pay ₹16,000 crore in two installments to settle its longstanding KG Basin dispute with the Indian government.",
+        "outlets": 2,
+        "published": "2026-12-11T22:23:06+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/reliance-industries-to-pay-16k-crore-settle-kg-basin-dispute/articleshow/136669259.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/kg-basin-gas-migration-case-sc-informed-ril-govt-dispute-settled-amicably/article71803091.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Nagaland refers controversial indigenous inhabitants register bill to select committee",
+        "summary": "The Nagaland assembly deferred the Register of Indigenous Inhabitants of Nagaland Bill and sent it to a select committee following advice from the central government.",
+        "outlets": 2,
+        "published": "2026-12-11T21:28:02+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/delhi-4-states-ratify-delimitation-bill-nagaland-opts-for-select-panel/articleshow/136666945.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/nagaland/controversial-nagaland-bill-referred-to-select-committee/article71805035.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Karnataka assembly passes legislation penalizing cow slaughter and vigilantism",
+        "summary": "The Karnataka assembly passed a bill imposing up to seven years' imprisonment for cow slaughter while prohibiting vigilantism carried out in the name of cow protection.",
+        "outlets": 1,
+        "published": "2026-12-12T04:06:03+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.aajtak.in/karnataka/story/karnataka-cow-protection-bill-2026-cattle-slaughter-congress-bjp-ntc-amkr-dskc-2719972-2026-12-12?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket",
+        "summary": "ED has arrested Dr. Amit Bansal, a radiologist by qualification, for his alleged involvement in generating and laundering proceeds of crime through the illegal sale of Buprenorphine-Naloxone (BNX) tablets",
+        "outlets": 1,
+        "published": "2026-12-12T02:56:56+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-crore-drug-racket/article71806787.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Russian strikes kill 20 in Ukraine as car bomb kills general",
+        "summary": "A Russian strike on a bus in southeastern Ukraine killed 20 people, while a car explosion in Kyiv killed a senior Ukrainian military general.",
+        "outlets": 6,
+        "published": "2026-12-11T15:48:47+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/articleshow/136664186.cms"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "IMF approves $1.2 billion funding for Pakistan even as economic risks remain high",
+        "summary": "Following reviews of two lending programmes, the IMF cleared about $1.2 billion in financing for Pakistan. This raises disbursements under the programmes to nearly $6 billion. The Fund said policy measures had bolstered stability despite Middle East conflict disruptions, but…",
+        "outlets": 1,
+        "published": "2026-12-12T03:19:01+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/international-business/imf-approves-1-2-billion-funding-for-pakistan-even-as-economic-risks-remain-high/articleshow/136671393.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Maldives declares national disaster as Cyclone Kaani triggers severe flooding",
+        "summary": "The Maldives declared a state of national disaster as Cyclone Kaani battered the archipelago after causing widespread flooding across Sri Lanka.",
+        "outlets": 1,
+        "published": "2026-12-11T17:03:26+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Iran orders second nationwide shutdown this week to conserve energy",
+        "summary": "Iranian authorities ordered a second nationwide shutdown within a single week to reduce power consumption amid ongoing energy shortages.",
+        "outlets": 1,
+        "published": "2026-12-12T01:27:31+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/iran-orders-second-nationwide-shutdown-this-week-to-conserve-energy/"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "OpenAI launches GPT-6.3 Astra model capable of daylong problem-solving",
+        "summary": "OpenAI released GPT-6.3 Astra, introducing a persistent mode allowing the model to work on single problems for over a day, alongside direct audio-video processing.",
+        "outlets": 2,
+        "published": "2026-12-11T20:00:29+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/openai-launches-new-model-gpt-6-3-astra-amid-growing-calls-to-slow-ai-race-12452350#publisher=newsstand"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          }
+        ]
+      },
+      {
+        "headline": "Global oil prices fall to lowest level in months",
+        "summary": "Oil prices dropped approximately 25 percent since late October amid growing market optimism over easing geopolitical tensions across the Middle East.",
+        "outlets": 1,
+        "published": "2026-12-11T21:17:50+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
+          }
+        ]
+      },
+      {
+        "headline": "Principal Financial shares drop after cyber incident locks 401(k) accounts",
+        "summary": "Shares of Principal Financial tumbled after a cybersecurity incident locked customers out of their retirement accounts for nine consecutive days.",
+        "outlets": 1,
+        "published": "2026-12-11T22:23:00+00:00",
+        "links": [
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+          }
+        ]
+      },
+      {
+        "headline": "Netflix secures US broadcast rights for men's World Cup",
+        "summary": "Netflix agreed to pay between $3.5 billion and $4 billion to secure US broadcasting rights for upcoming men's World Cup tournaments from FIFA.",
+        "outlets": 3,
+        "published": "2026-12-11T20:36:31+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
+          }
+        ]
+      }
+    ]
+  }
+}
