@@ -1,15 +1,11 @@
 {
-  "checked_at": "2026-12-12T06:16:25Z",
+  "checked_at": "2026-12-13T04:58:45Z",
   "weekend_start": "2026-12-18",
   "weekend_end": "2026-12-20",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
-  "status": "ok",
-  "price": 369,
-  "airlines": [
-    "United"
-  ],
-  "outbound_stops": 0,
-  "trend": "up $24 from $345"
+  "status": "error",
+  "error": "AttributeError: 'NoneType' object has no attribute 'text'",
+  "trend": null
 }
