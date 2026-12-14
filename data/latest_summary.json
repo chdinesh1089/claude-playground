@@ -1,11 +1,15 @@
 {
-  "checked_at": "2026-12-13T04:58:45Z",
+  "checked_at": "2026-12-14T04:03:48Z",
   "weekend_start": "2026-12-18",
   "weekend_end": "2026-12-20",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
-  "status": "error",
-  "error": "AttributeError: 'NoneType' object has no attribute 'text'",
-  "trend": null
+  "status": "ok",
+  "price": 348,
+  "airlines": [
+    "Frontier"
+  ],
+  "outbound_stops": 1,
+  "trend": "down $21 from $369"
 }
