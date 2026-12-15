@@ -1196,5 +1196,19 @@
       "Frontier"
     ],
     "outbound_stops": 1
+  },
+  {
+    "checked_at": "2026-12-15T10:26:30Z",
+    "weekend_start": "2026-12-18",
+    "weekend_end": "2026-12-20",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "ok",
+    "price": 336,
+    "airlines": [
+      "Contour Airlines"
+    ],
+    "outbound_stops": 1
   }
 ]
