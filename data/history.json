@@ -1224,5 +1224,15 @@
       "American"
     ],
     "outbound_stops": 0
+  },
+  {
+    "checked_at": "2026-12-16T21:28:07Z",
+    "weekend_start": "2026-12-18",
+    "weekend_end": "2026-12-20",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "error",
+    "error": "IndexError: list index out of range"
   }
 ]
