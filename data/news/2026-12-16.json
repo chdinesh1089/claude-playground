@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T20:18:15+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [
+    {
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/rss/home",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  ],
+  "sections": {
+    "top": [
+      {
+        "headline": "India and European Union sign historic free trade agreement",
+        "summary": "India and the European Union signed a free trade agreement granting duty-free access for 93% of Indian goods to Europe, with implementation expected by mid-2027.",
+        "outlets": 6,
+        "published": "2026-12-16T15:59:18+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/indiaeu-free-trade-agreement-signed-implementation-expected-by-mid2027-11797434444679.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-eu-sign-historic-fta-during-pm-modi-belgium-visit-mother-of-all-deals-free-trade-agreement-101797433928781.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-mother-of-all-trade-deals-explained-in-10-points/articleshow/136795890.cms"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms"
+          }
+        ],
+        "why": "The pact expands European market access for Indian exporters and supports domestic industrial growth."
+      },
+      {
+        "headline": "Russia and Ukraine agree to largest prisoner exchange of the war",
+        "summary": "Overseen by Witkoff and Kushner, Ukraine and Russia agreed to the largest prisoner exchange since the war began.",
+        "outlets": 6,
+        "published": "2026-12-16T18:26:21+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/europe/russia-and-ukraine-exchange-1004-prisoners-in-biggest-swap-of-nearly-five-year-war/articleshow/136796279.cms"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Represents the largest captive swap between Ukraine and Russia since the conflict started."
+      },
+      {
+        "headline": "US Supreme Court agrees to hear Trump's appeal in defamation case",
+        "summary": "The US Supreme Court agreed to hear Trump's appeal of an order to pay $83 million to writer E Jean Carroll for defaming her.",
+        "outlets": 5,
+        "published": "2026-12-16T18:02:00+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/supreme-court-agrees-to-hear-revire-of-e-jean-carroll-defamation-case-against-trump/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
+          }
+        ],
+        "why": "Tests whether a US president can be shielded from liability for actions in office."
+      },
+      {
+        "headline": "Nationwide arrest warrant issued for immigration agent charged with murder in Minnesota",
+        "summary": "Minnesota authorities issued a nationwide arrest warrant for Jesus Ochoa, a Border Patrol agent charged with murder in the fatal shooting of US citizen Alex Pretti.",
+        "outlets": 5,
+        "published": "2026-12-16T19:26:16+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+          }
+        ],
+        "why": "Signals intensifying political and legal battles over federal immigration enforcement actions."
+      },
+      {
+        "headline": "Israeli artillery strike kills UN peacekeepers from Nepal in southern Syria",
+        "summary": "Israel's military inadvertently struck a United Nations facility in southern Syria with artillery fire, killing peacekeepers from Nepal and prompting condemnation from India.",
+        "outlets": 8,
+        "published": "2026-12-16T20:08:52+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/israel-accidently-kills-two-un-peacekeepers-in-south-syria-11797451356319.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+          }
+        ],
+        "why": "Sparks international backlash and calls from India to protect United Nations personnel."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Justice Department sues Houston over limits on ICE cooperation",
+        "summary": "The Justice Department sued Houston over local limits on cooperation with ICE as Democrats take power in Texas.",
+        "outlets": 1,
+        "published": "2026-12-16T18:30:24+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court will review state and local high-capacity magazine bans",
+        "summary": "The Supreme Court agreed to review state and local bans on high-capacity gun magazines.",
+        "outlets": 2,
+        "published": "2026-12-16T18:47:29+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
+          },
+          {
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2JPWDZtZFMwajc5dUQ0Nnp0UkFFZmdBUWlzVFJSb2RRZlhRYldISElXSHQ2SkIySHd5REk5LUN2WURici1HR3kyR0pVbUxGYTkybVJxcURDZEdhNWhwcnJDYjh3NWpzeGJ2S1l6YnhhMkZjRjE0Wk4xSWZ6S25tU2tyRXRLQ25tbmo5X3QzNFBicmJ1SEdEUXRMTGVUM0xUMWlBcnpCZzF5SFdyenlBcXRQLXJ4bV82ZGNsYUJn?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court tosses finding of discrimination in Alabama congressional map",
+        "summary": "The Supreme Court tossed out a lower court ruling that an Alabama congressional map redrawn in 2023 intentionally discriminated against Black voters.",
+        "outlets": 2,
+        "published": "2026-12-16T17:05:29+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/wireStory/supreme-court-tosses-lower-court-finding-alabama-map-138975011"
+          }
+        ]
+      },
+      {
+        "headline": "Justice Department accuses major banks of debanking Trump and allies",
+        "summary": "US prosecutor Jeanine Pirro accused major banks including JPMorgan and BoFA of denying banking services to Trump and aligned businesses over lawful beliefs.",
+        "outlets": 4,
+        "published": "2026-12-16T20:14:20+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/jeanine-pirro-releases-debanking-report-names-jpmorgan-capital-one-bank-of-america-wells-fargo-can-a-bank-close-your-account-over-your-politics-and-what-can-you-do/articleshow/136799197.cms"
+          },
+          {
+            "source": "Politico",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlR2OUdaaUdIVllzaktNS0VyUnZFRXcxRVdFczc3aWFXcVR6T0NCVzdKS3U2aVdTNzVMckZ0Z0tQeEFCdHhxNFNVSGFjVzlrLV9zSFR2V3Q5d2xSX2dEMkxTcUZUTVhNVHM2V3UyVVJRbDg2ZWtlLTBxMDd1eTN2cDRDY3N1VkhOZTMtT21jRFczeDY5SVE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Mike Johnson concludes tumultuous tenure as House speaker",
+        "summary": "Outgoing House Speaker Mike Johnson concluded a tenure marked by division, dysfunction, and legislative chaos.",
+        "outlets": 2,
+        "published": "2026-12-16T19:01:22+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court declines to intervene in transgender athlete policy dispute",
+        "summary": "The Supreme Court decided not to intervene in a legal fight over a transgender athlete policy, with Justices Samuel Alito and Clarence Thomas dissenting.",
+        "outlets": 2,
+        "published": "2026-12-16T17:53:05+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Bengal coal mine explosion kills 18 workers",
+        "summary": "An explosion at an Asansol coal mine in West Bengal killed 18 people, while dozens remained trapped underground as rescuers battled methane gas.",
+        "outlets": 5,
+        "published": "2026-12-16T18:29:08+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/chinakuri-blast-victims-families-to-get-rs-77-lakh-from-coal-india-rs-20-lakh-from-bengal-injured-to-get-rs-5-lakh-from-state-says-suvendu-adhikari/articleshow/136794971.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/west-bengal-chinakuri-coal-mine-blast-live-updates-asansol-explosion-death-toll-army-rescue-operation-suvendu-adhikari-101797393926929.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/bengal-coal-mine-blast-rescue-operations-live-updates-asansol-bengal-mine-blast-tragedy-deaths-chinakuri-coal-mine-eastern-coalfields-suvendu-adhikari-12470550#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "L&T chairman emeritus AM Naik dies at 84 in Mumbai",
+        "summary": "AM Naik, the Padma Vibhushan awardee and chairman emeritus of L&T, died at age 84 in a private hospital in central Mumbai.",
+        "outlets": 4,
+        "published": "2026-12-16T14:33:59+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/lt-chairman-emeritus-am-naik-passes-away-in-mumbai-101797431612933.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/lt-chairman-emeritus-am-naik-dies-at-84-in-mumbai/articleshow/136794244.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/pm-modi-gautam-adani-sajjan-jindal-mourn-am-naiks-death-hail-lt-veteran-as-industry-titan/articleshow/136797893.cms"
+          },
+          {
+            "source": "BusinessLine",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbTVlaFRfVDRqd0ZmdkxlQTBtY01nWmdLal9xOVJzTW9wc040VnAteWNxSTctcDk1VE9jc25hVnpkZUxDcndORFFPMnlVWi16WjdnMmpzUUFyQS04SjdiMDJ4bjBWWktQZ1VhZW8tSkxTWHE2bUZ4a1NoTVpmTV9aX2tvUkl3SGdib29tQThvWHVIdEcwazI5OXhjWlpnb3E4RElGNFprWU90TzJnRjhCUFNqTdIBugFBVV95cUxOMTRwQWJvR2J2TFA0OGJNTTBrV1AxTzJ2VHoycUh5bHY4U1NoRVpRN1hWV1AtTU9aaS04eWtXMjRlZFhtbVowM3dBNUpQcDlyM3ZqWGgzWUNZaEo0emE1ZXVZQVlBaTlVX21WX2FyMkdzRlNDMDBDdG5XVUJZZEluaVU1a0pIa3RYbG9xRVE0RWVBdjRtYlY3QS1Db2diTmxYRmFiNkxjTWpmWU5sZlBmQzZTNHcwV0JodGc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Mohali Congress president Kamal Kishore Sharma shot dead in Chandigarh",
+        "summary": "Punjab Congress leader and Mohali district party president Kamal Kishore Sharma was shot dead by unidentified assailants near the party's headquarters in Chandigarh.",
+        "outlets": 6,
+        "published": "2026-12-16T11:40:31+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/who-was-kamal-kishore-sharma-mohali-congress-president-shot-dead-outside-party-office-in-chandigarh-know-what-happened-11797419797810.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/police-alerted-family-for-4-days-congress-leader-kamal-kishore-shot-dead-near-party-office/articleshow/136788397.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/kamal-kishore-sharma-dies-after-being-shot-at-outside-punjab-congress-office-chandigarh-101797419106640.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Collegium recommends Ashwani Mishra for elevation to Supreme Court",
+        "summary": "The Supreme Court collegium recommended elevating Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra as a Supreme Court judge.",
+        "outlets": 2,
+        "published": "2026-12-16T17:05:12+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/collegium-recommends-justice-ashwani-kumar-mishra-for-supreme-court-101797431507821.html"
+          }
+        ]
+      },
+      {
+        "headline": "Madras High Court scrutinizes expedited approval for Vijay's property",
+        "summary": "The Madras High Court observed that an application seeking an NOC for Chief Minister Vijay's shopping mall appeared to have been expedited after he assumed office.",
+        "outlets": 2,
+        "published": "2026-12-16T18:46:48+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-questions-noc-given-for-construction-on-tamil-nadu-cm-vijay-property/article71821798.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/tvk-ministers-reject-dmk-charge-of-irregularities-in-noc-for-cm-vijays-property-101797417454128.html"
+          }
+        ]
+      },
+      {
+        "headline": "Police seize motorcycle used in shooting outside Ekta Kapoor's Mumbai office",
+        "summary": "Mumbai police seized a motorcycle allegedly used by two unidentified men who fired five rounds outside Ekta Kapoor's Balaji Telefilms office.",
+        "outlets": 2,
+        "published": "2026-12-16T07:40:17+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/ekta-kapoor-office-firing-police-seizes-motorcycle-allegedly-used-bishnoi-gang-claims-responsibility-what-we-know-11797406153544.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bike-used-in-firing-outside-ekta-kapoor-balaji-telefilms-office-found-abandoned-police-mumbai-news-lawrence-bishnoi-gang-101797402810913.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Oil tanker catches fire after projectile strike off Saudi coast",
+        "summary": "An oil tanker caught fire after being struck by an unknown projectile 96 nautical miles east of Ras al-Khafji off the Saudi coast.",
+        "outlets": 2,
+        "published": "2026-12-16T18:19:41+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/oil-tanker-catches-fire-after-being-hit-by-unknown-projectile-off-saudi-coast-12474924#publisher=newsstand"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+          }
+        ]
+      },
+      {
+        "headline": "Cuba announces release of more than 700 prisoners before Christmas",
+        "summary": "Cuba announced the release of over 700 prisoners, including some political detainees, ahead of Christmas.",
+        "outlets": 2,
+        "published": "2026-12-16T17:45:34+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Iran shuts down schools and businesses amid severe energy crisis",
+        "summary": "Severe natural gas shortfalls forced Iran to shut down schools, factories, and businesses as war and policy missteps compounded an energy crisis.",
+        "outlets": 1,
+        "published": "2026-12-16T14:54:06+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+          }
+        ]
+      },
+      {
+        "headline": "Thousands flee Carrefour by sea as Haiti gang offensive unravels",
+        "summary": "Thousands of civilians in Carrefour fled by sea after an anti-gang offensive failed to protect the area's residents.",
+        "outlets": 1,
+        "published": "2026-12-16T20:02:11+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Google agrees to $1 billion FTC settlement over AI search in schools",
+        "summary": "Google agreed to pay $1 billion and allow schools using its search tool to opt out of artificial intelligence features under an FTC settlement.",
+        "outlets": 6,
+        "published": "2026-12-16T19:57:02+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+          }
+        ]
+      },
+      {
+        "headline": "New York attorney general investigates Nvidia CEO Jensen Huang",
+        "summary": "The New York attorney general launched a civil investigation into what Nvidia's board knew regarding CEO Jensen Huang's affairs.",
+        "outlets": 4,
+        "published": "2026-12-16T18:43:43+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Crude oil slides to four-month low despite West Asia tensions",
+        "summary": "Crude oil fell to a four-month low, offering potential relief to India's import bill, inflation, and pressure on the rupee despite regional supply risks.",
+        "outlets": 1,
+        "published": "2026-12-16T18:49:16+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/crude-oil-hits-4-month-low-despite-west-asia-tensions-what-falling-prices-mean-for-india-s-economy-inflation-and-rupee-11797445072890.html"
+          }
+        ]
+      },
+      {
+        "headline": "Four US states sue AI companies to halt high-risk models",
+        "summary": "Four state attorneys general filed a lawsuit against artificial intelligence labs seeking to halt high-risk AI development until safety oversight is established.",
+        "outlets": 4,
+        "published": "2026-12-16T19:23:04+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5"
+          }
+        ]
+      }
+    ]
+  }
+}
