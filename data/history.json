@@ -1210,5 +1210,19 @@
       "Contour Airlines"
     ],
     "outbound_stops": 1
+  },
+  {
+    "checked_at": "2026-12-16T06:13:53Z",
+    "weekend_start": "2026-12-18",
+    "weekend_end": "2026-12-20",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "ok",
+    "price": 439,
+    "airlines": [
+      "American"
+    ],
+    "outbound_stops": 0
   }
 ]
