@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T16:46:55+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US House votes to override Trump veto of Epstein files bill",
+        "summary": "The US House voted 415-5 to override Donald Trump’s veto of the Epstein files disclosure bill, sending the legislation to the Senate.",
+        "outlets": 8,
+        "published": "2026-12-18T00:32:21+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/us-house-defies-trump-with-415-5-vote-to-override-his-epstein-files-bill-veto-what-happens-next-11797531873650.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
+          }
+        ],
+        "why": "A rare bipartisan congressional override rebuking the president over sensitive government disclosure files."
+      },
+      {
+        "headline": "Canada to invest $250 billion in India under trade agreement",
+        "summary": "Commerce minister Piyush Goyal announced Canada's commitment to invest $250 billion in India over 15 years, while working toward a UPI linkage.",
+        "outlets": 3,
+        "published": "2026-12-18T16:28:28+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/india-canada-cepa-usd-250-billion-fdi-commitment-over-15-years-3064487-2026-12-18?utm_source=rss"
+          }
+        ],
+        "why": "Injects major foreign investment into India and promises simpler bilateral digital payments."
+      },
+      {
+        "headline": "Congress approves five-year farm bill, sending legislation to Trump",
+        "summary": "Both chambers of Congress passed a bipartisan five-year farm bill that shores up safety nets for farmers and pauses scheduled food stamp cuts for two years.",
+        "outlets": 6,
+        "published": "2026-12-18T15:48:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html"
+          }
+        ],
+        "why": "Sustains crucial nationwide agricultural programs and secures federal food assistance benefits across the US."
+      },
+      {
+        "headline": "India and United States sign submarine rescue cooperation agreement",
+        "summary": "India and the United States have deepened their bilateral defense ties by signing a Submarine Rescue Cooperation Agreement.",
+        "outlets": 2,
+        "published": "2026-12-18T15:14:02+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/india-us-submarine-rescue-pact-mutual-emergency-assets-3064445-2026-12-18?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine strikes bridge linking Russia to Crimea",
+        "summary": "Ukraine carried out a strike on the 12-mile bridge linking Russia to Crimea, hitting a symbol of Russia's occupation and military logistics route.",
+        "outlets": 4,
+        "published": "2026-12-18T15:16:57+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
+          }
+        ],
+        "why": "A major strike targeting Russia's critical supply route amid the ongoing war."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Luigi Mangione appears in court for federal sentencing",
+        "summary": "Luigi Mangione arrived in Manhattan court for sentencing after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+        "outlets": 4,
+        "published": "2026-12-18T16:32:59+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
+          },
+          {
+            "source": "ABC7 New York",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Congress votes to ban Chinese vehicles for at least 15 years",
+        "summary": "Congress granted final approval to legislation banning Chinese vehicles from the United States for at least 15 years, offering support to American automakers and unions.",
+        "outlets": 2,
+        "published": "2026-12-18T14:40:13+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+          }
+        ]
+      },
+      {
+        "headline": "Indiana appeals court overturns Richard Allen convictions in Delphi murders",
+        "summary": "An Indiana appeals court overturned Richard Allen's convictions and 130-year sentence for the 2017 murders of two teenage girls in Delphi, ordering a new trial.",
+        "outlets": 3,
+        "published": "2026-12-18T16:43:43+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction"
+          }
+        ]
+      },
+      {
+        "headline": "Nationwide rallies held following fatal beating of chef Liang Jiecai",
+        "summary": "Demonstrators held over 100 rallies across the country and mourners gathered in Brooklyn to demand justice following the fatal subway beating of chef Liang Jiecai.",
+        "outlets": 3,
+        "published": "2026-12-18T16:35:37+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station"
+          },
+          {
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Arkansas Supreme Court suspends Chief Justice Karen Baker",
+        "summary": "The Arkansas Supreme Court suspended Chief Justice Karen R. Baker for irreparable harm after her son potentially benefited from a bar exam rigging scheme.",
+        "outlets": 3,
+        "published": "2026-12-18T01:29:00+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal"
+          },
+          {
+            "source": "USA Today",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHFhQUpCR3dDLTVzY2hQeGRIWnZ6WjVQMm5Vcmt0RFJOejR0eDJPbkl4SHBGSTh2RWhNMGh6X1R2b0x1WnZEMFpSYnczOVhuajA3SWEyQ1BzM1Zfc2tZTWhZNmozWEVxenJfbS1QWjN6WUxGeXdVS0k1bHZ5VTFHUFRWUnJ4ZFlLV2lrdHVhS0pfNjNPOXlPS2drN2QwbkJNZVZvZmM3SENjSTh2S2I0SlRaaDFFdUE1NXR5ZTdsT3Mzenk4bkZ0SUhR?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "House Ethics Committee refers Representative Cory Mills to Justice Department",
+        "summary": "The House Ethics Committee referred Representative Cory Mills of Florida to the Department of Justice over an unexplained $450,000 and alleged wide-ranging misconduct.",
+        "outlets": 2,
+        "published": "2026-12-18T16:10:28+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/cory-mills-house-ethics-committee-justice-department-criminal-investigation/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Tejas Mk1A fighter jet cleared for Indian Air Force induction",
+        "summary": "Concessions were granted to Hindustan Aeronautics Limited to facilitate the induction of the Tejas Mk1A, with the first squadron expected by March following delays.",
+        "outlets": 3,
+        "published": "2026-12-18T15:35:14+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/tejas-mk1a-cleared-for-induction-first-squadron-expected-by-march-2027-12484147#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/tejas-mk1a-deliveries-cleared-iaf-hal-acceptance-process-3064435-2026-12-18?utm_source=rss"
+          },
+          {
+            "source": "Firstpost",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZERzRmQxUGtiSDdmNWxxV2tlRlNXcjgtRS0zSG5wdU9hNVIwWVlaZVhzQlc2bVNhWTE5d2R5ZDhvRDNIQTdVcTVKLTlxanUxSG9FWEpaWFA4T3NseFBHbDY2cTQwSkdXZFpab3J2ZVhnRG10SkF5VkpsR0s3dG13UU5LOEJyYTQ5RENPSjB6cUtHdlQyMUlKNTVhSTEzY1RrMmN3WDZqNlN4RHFSN2RvbWRYSC1UVnBCSFhndGhYONIBxAFBVV95cUxObmdqLTN1VDRHSUFYUGRDYWZFaVVuX004YjZsU2VnUFpQVExqX3Rwa0ZVQkFNTXJibVJBNVNObzFZUl9XZFpDOUYxLVp4UE1SVG9Kdm8zdTRYYlp4dDd5Sy14bmpkS0p6a1hUcVllNXF2LXVuSXpHT2JfQ3hTZTQyVEhLbUtxd1NsRHFrZENvTm13SnFULTlJQWZiaHZTeVJkakNJZ2YtNUF5NXc2NHRUTVc4VmdiNVdMWDBXOHNQd3hDd2cz?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "India-EU FTA: What stalled talks for two decades and how the two sides sealed the ‘mother of all deals’",
+        "summary": "India and the EU have signed a landmark FTA after nearly two decades of negotiations. Here's what stalled the talks in 2013, how geopolitical shifts revived them and the compromises that paved the way for the ‘mother of all deals’.",
+        "outlets": 3,
+        "published": "2026-12-17T16:19:25+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/indiaeu-fta-what-stalled-talks-for-two-decades-and-how-the-two-sides-sealed-the-mother-of-all-deals-11797521902610.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/mercedes-benz-cuts-prices-of-imported-cars-by-up-to-65-lakh-after-india-eu-fta/articleshow/136841203.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEtMc2o1dUVFaUZ1QTJuWXhwbk5EVk5PNzhWem9SUW50ZkI0MkNmaW9DQlBJQS1heDFsVWQteEJwVkUyRUlEeDd5SWtPUzZfejB3c0hEYmJmbEF1Zkx5cXVwZ3NuTFdpVHRiWlhmaHpCNk04V1NTcWJjcEZVUEFXUUcySHp2WVZOX2dYTTRyTm4wOWVoRWVZeG9DTDBHUFBReEhUR1REZmZkN01Hd1pjZFhqendiUno5Y09GUFdXV2g0bUFfejZjYUNScGxVVFRJdlJiVkRR0gHcAUFVX3lxTE1WWDBQbk5yVDRJaHlMN3F5RWRxY3VmLXZERTF4bHFsbHM3LURhLVRxWloxNFEzWm14eGFnZFdzUDZyVHJrOFE5Rm1zeDFqZUs4SHc0ZXFEbzZFUkdXUUI5ajA5ZUpzRE5SVS1OOVlUZ1BHbHNqQ01aQjlMeWVSRXY3XzhpOHF6MXdMS096VFFCOUhyTjcxX3hwMVU2S2NPLUlVdl9PUk1BaVlLOUgyclVkamEteUF5Mjh1WFUwZEZYMFBmRnZrU045WjFtZ2VEMU5MQlAxbTlwZFZhcW4?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Death toll rises to 42 in West Bengal coal mine explosion",
+        "summary": "Rescuers recovered six more bodies following a coal mine blast in West Bengal, raising the death toll to 42 as trade unions staged protest marches.",
+        "outlets": 3,
+        "published": "2026-12-18T16:05:00+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/what-is-hampering-india-s-rescue-effort-after-deadly-coal-mine-blast-101797583440789.html"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Government plans bill to raise foreign investment cap in state banks",
+        "summary": "The Indian government plans to introduce legislation during the Winter Session to raise the foreign direct investment limit in public sector banks to 49 percent.",
+        "outlets": 2,
+        "published": "2026-12-18T16:34:32+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.aajtak.in/india/news/story/parliament-winter-session-government-banking-reform-bill-foreign-investment-limit-increase-ntc-acwi-rptc-2725165-2026-12-18?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court urges Bengal to reconsider welfare exclusions for deleted voters",
+        "summary": "The Supreme Court directed West Bengal to revisit policies denying welfare benefits to individuals who have been removed from electoral rolls.",
+        "outlets": 3,
+        "published": "2026-12-18T15:24:39+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/law-news/story/west-bengal-sir-supreme-court-welfare-review-voter-appeal-tribunals-ptag-3064153-2026-12-18?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bengal-must-revisit-policy-denying-welfare-benefits-to-voters-deleted-from-electoral-rolls-supreme-court/articleshow/136852927.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/sc-asks-bengal-govt-to-revisit-orders-denying-welfare-benefits-to-voters-excluded-from-sir-rolls-101797586163631.html"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court Collegium recommends K.M. Nataraj as top court judge",
+        "summary": "The Supreme Court Collegium recommended Additional Solicitor General K.M. Nataraj to become a judge of the Supreme Court of India.",
+        "outlets": 3,
+        "published": "2026-12-18T16:36:38+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/who-is-km-nataraj-sc-collegium-recommends-additional-solicitor-general-for-elevation-as-apex-court-judge-11797606115313.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/additional-solicitor-general-km-nataraj-recommended-as-supreme-court-judge-12484068#publisher=newsstand"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Magnitude 7.2 earthquake strikes off Hokkaido coast in Japan",
+        "summary": "A magnitude 7.2 earthquake struck off the eastern coast of Hokkaido, prompting Japanese authorities to monitor sea levels, though officials noted no danger of a major tsunami.",
+        "outlets": 5,
+        "published": "2026-12-18T14:36:12+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/earthquake-of-magnitude-7-2-strikes-japans-hokkaido-no-danger-of-tsunami-12483655#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/science/story/earthquake-of-magnitude-72-shakes-japan-no-tsunami-warning-issued-3064369-2026-12-18?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/japan-earthquake-magnitude-7-2-earthquake-hits-off-hokkaido-coast-tsunami-alert-issued/articleshow/136856941.cms"
+          }
+        ]
+      },
+      {
+        "headline": "UK Prime Minister Andy Burnham proposes abolishing House of Lords",
+        "summary": "Prime Minister Andy Burnham unveiled a 10-year plan proposing to replace the centuries-old House of Lords with an elected senate of nations.",
+        "outlets": 4,
+        "published": "2026-12-18T09:40:47+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXhBQ0ZoNGlTM0w5c2xmWTJ3V0JoeElMLWF4Q0RKdFN2dWRUWXRBSWdGSEF2ZHpVMnZrTlZLM0h0NGx2VlAxRXpIbG95V1hycG1DbGplenpIbzNTWWgzVlMxcU54d0dyYjZJWkplb3lLdEFWQXgzY01vdy1tMlVlaTgwdVJtODYwbWZMVnNCRVF2dzVpWGtRM3owRXVBWmc3NDVLQXhZTk5HVnNnT2d5S283WlVqak01UEpOenlFMnp6V1JybHFXREFBZ080Yk3SAdYBQVVfeXFMTVFrMjZWNndkTmVhc3lzeG1nQURJZm1SSUIzWXVTdWg5OU01Y2FDb3BKTE5Rc2RuMUFyUXc5dndwX0RkNDlac1paYzZmeHRhdzE1dWQ3aVlzak5oOGhIdThscDFybXNjUkJiS2NZRXMtd09oY1FxMlpYUjkzMnR0V3hxSFNtMnBOTTBSc0pnaUdhYUMxcV9PUkIxOG9qYTJIckN4Z3lTLVFpQlYyQ3JicmY5bFMtc1VqRkxZNjdCRTRSNE1fWVg1RndRNktCak5zbXh2M3pJUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+        "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+        "outlets": 2,
+        "published": "2026-12-18T07:05:36+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+          }
+        ]
+      },
+      {
+        "headline": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants",
+        "summary": "A migrant dinghy carrying 49 people from Libya struck rocks off the Italian island of Lampedusa, leaving at least 15 people dead, including eight children.",
+        "outlets": 3,
+        "published": "2026-12-18T16:35:53+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Senate committees request Nvidia board and executives to testify",
+        "summary": "Senate panels requested Nvidia's board members and general counsel to testify as lawmakers intensify scrutiny into chip smuggling and enforcement under Commerce Secretary Howard Lutnick.",
+        "outlets": 3,
+        "published": "2026-12-17T20:50:30+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/nvidias-chip-exports-to-china-under-scrutiny-us-senate-lawmakers-want-its-board-chair-and-top-lawyer-to-testify-11797529718238.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374"
+          }
+        ]
+      },
+      {
+        "headline": "India to question Meta after WhatsApp blocks rival AI agents",
+        "summary": "Information Technology Minister Ashwini Vaishnaw said the government will summon Meta after WhatsApp cut off rival AI agents following the launch of its own agent, Muse.",
+        "outlets": 1,
+        "published": "2026-12-18T15:49:35+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/centre-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-ashwini-vaishnaw-12484404#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Adani Group explores airline launch with IndiGo co-founder Rakesh Gangwal",
+        "summary": "The Adani Group is exploring entering the airline industry in India and has held discussions regarding a potential partnership with IndiGo co-founder Rakesh Gangwal.",
+        "outlets": 3,
+        "published": "2026-12-18T11:41:41+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/gautam-adani-indigo-rakesh-gangwal-new-airline-adani-takeoff-will-the-tata-rahul-bhatia-indian-aviation-duopoly-finally-meet-its-match/articleshow/136846623.cms"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic co-founder Daniela Amodei becomes richest US self-made woman",
+        "summary": "Anthropic president and co-founder Daniela Amodei's net worth exceeded $33 billion, making her the richest self-made woman in the United States according to Bloomberg.",
+        "outlets": 2,
+        "published": "2026-12-18T15:16:06+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms"
+          }
+        ]
+      }
+    ]
+  }
+}
