@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T15:54:42+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Luigi Mangione sentenced to 35 years in prison",
+        "summary": "Luigi Mangione was sentenced to 35 years and five months in prison for charges related to the killing of UnitedHealthcare CEO Brian Thompson.",
+        "outlets": 6,
+        "published": "2026-12-19T15:23:11+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/unitedhealthcare-ceo-murder-luigi-mangione-gets-more-than-35-years-in-prison-for-killing-brian-thompson-11797643187255.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+          }
+        ],
+        "why": "High-profile criminal sentencing involving a major US corporate leader's death."
+      },
+      {
+        "headline": "Rubio says Somalis without permanent residence can be deported",
+        "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+        "outlets": 5,
+        "published": "2026-12-19T04:29:38+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Significant US immigration policy change affecting foreign nationals."
+      },
+      {
+        "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+        "summary": "The US president told the South Korean president that he will pull troops out unless the two can reach a deal on trade and military costs.",
+        "outlets": 5,
+        "published": "2026-12-19T09:33:27+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+          }
+        ],
+        "why": "Major US foreign policy and defense shift."
+      },
+      {
+        "headline": "FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship",
+        "summary": "Delhi Police files FIR against Sonia Gandhi hours after a court order over alleged voter list inclusion before citizenship.",
+        "outlets": 7,
+        "published": "2026-12-19T13:06:30+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delhi-police-files-fir-against-sonia-gandhi-hours-after-court-order-over-alleged-voter-list-inclusion-before-citizenship-101797685423956.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/voter-list-row-delhi-police-files-fir-against-sonia-gandhi-after-court-order/articleshow/136875462.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/delhi-police-registers-fir-against-congress-mp-sonia-gandhi-in-voter-list-case-after-court-order-3064946-2026-12-19?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/sonia-gandhi-electoral-roll-case-delhi-court-orders-fir-seeks-police-compliance-report-by-dec-22/articleshow/136872446.cms"
+          }
+        ],
+        "why": "Major political controversy in India involving top opposition leadership."
+      },
+      {
+        "headline": "Bengal mine blast death toll rises to 50",
+        "summary": "The death toll in the explosion in West Bengal's Paschim Bardhaman coal mine rose to 50 after rescuers found eight more bodies underwater.",
+        "outlets": 6,
+        "published": "2026-12-19T14:07:17+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/bengal-mine-blast-six-arrested-including-private-firm-md-search-on-for-four-more-accused-says-cm-suvendu-adhikari/articleshow/136878696.cms"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-7-days-on-whats-causing-delays-in-asansol-rescue-operations/articleshow/136876932.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Major industrial disaster in India with a heavy loss of life."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+        "summary": "With override votes in Congress, the bill requiring the release of remaining Justice Department files related to Jeffrey Epstein becomes law despite a presidential veto.",
+        "outlets": 5,
+        "published": "2026-12-19T00:22:47+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+          }
+        ]
+      },
+      {
+        "headline": "NYC community mourns Jacky Liang, man killed in subway attack",
+        "summary": "Funeral attendees and mourners gathered to pay tribute to Jacky Liang, the Chinese immigrant chef who died after being fatally beaten in a New York City subway station.",
+        "outlets": 4,
+        "published": "2026-12-19T15:27:04+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxXTDNkeFAyZHlkdmNpVzFjaUREaEtSSzdkdFBTLXA1YzkxZGg0NmZJVFRkYWJYNzQtOVh4SFVfZDg0V2EwWDdnTU5QLUk4QVNVUlNVbW1jMno0MW84OHRxSHFQa3B6VUhvMXJaRTlvRWN5OF8zVWw1bzFLQ19QWFZpWmRYTzZZNVk1Slg2T2toUk82QUVTQzFWTHIwNXBKWGF2OUIxcS1CVldUV3huTFNxWWZUWkdh?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+        "summary": "The House Ethics Committee has referred Representative Cory Mills for a criminal investigation following a probe of his finances, travel, and conduct.",
+        "outlets": 2,
+        "published": "2026-12-18T23:47:40+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242"
+          }
+        ]
+      },
+      {
+        "headline": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+        "summary": "Gannon Van Dyke was convicted of wire fraud over Polymarket bets related to Nicolas Maduro and faces up to 20 years in prison.",
+        "outlets": 4,
+        "published": "2026-12-19T15:11:18+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-soldier-van-dyke-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-raid-case-details-11797643382394.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+          },
+          {
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
+        "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal.",
+        "outlets": 2,
+        "published": "2026-12-18T22:43:46+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html"
+          }
+        ]
+      },
+      {
+        "headline": "In road rage killing, anger fell on the officer, then came the video",
+        "summary": "Opinions quickly coalesced against a Border Patrol officer in the shooting of Olivia Kim Quinn until stark footage changed some minds.",
+        "outlets": 1,
+        "published": "2026-12-19T12:22:54+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate",
+        "summary": "Rahul Gandhi and Mallikarjun Kharge wrote to PM Modi seeking a detailed parliamentary debate on SIR and alleged massive disenfranchisement in several states.",
+        "outlets": 2,
+        "published": "2026-12-19T07:50:05+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-modi-seek-sir-debate-in-winter-session-101797662871315.html"
+          },
+          {
+            "source": "Deccan Herald",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjBRZzhpVmZ0ZjBLS1pPVWI4all0ZlY2ZUpxUGFxejA0dk9Tbm9pYmQtZ2lwU3hKQS03djZpak90dHBhS0lFTUF4N1VPRS0wa3NWZUFIT2JyaExkVy0wZUN6bDM1VkhvbWE4NG9jYkQyYkNFV2hBaVhHcDBOQVFQRzN0dEdpVlRMMFY3Vm4tVndhQk9NX0paODZ2Tkt1eTlpY255UXhLOFhvNkhEUVJuNWVfR0UxQ1RSYS1zOXY0aXRyOTBFNndVOG92akZWRXlzTlRDVw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Umar Khalid gets 4-day interim bail to attend to his ailing mother",
+        "summary": "Umar Khalid was granted four days of interim bail to attend to his mother, who is scheduled to undergo a heart procedure at a Delhi hospital.",
+        "outlets": 3,
+        "published": "2026-12-19T10:05:45+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/2020-delhi-riots-case-umar-khalid-gets-4-day-interim-bail-to-attend-to-his-ailing-mother-101797672436579.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/2020-delhi-riots-court-grants-umar-khalid-4-day-interim-bail-to-visit-ailing-mother/articleshow/136873149.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0djMFNfOFlVLWxsZFpRTnUxcmNPRkVtVno1N2tIZy1EeEpkMmFIWHUyTThjZkVTM3RKNlkzeVRTWkgzNHBubkdKUW1KSUZ6akZDNUpnelMyMkRQTTJOZGVuSE1aOUdJZFdBTnN5WUZINEllMHRvMU0tZm45bUd5ZEQ3UXlQcHdJa0dLWkRjcDBFa3NQSUtac1l3enZFcjg0VEtCVjR6WmlqVS01WVFRVjdkQkxGdUpYaUhNMXRrNnlSaXZ3bGQwY3UzcDVmNXpmRWRBSU9Ed0I5WWdoVFpzMHozRdIB6gFBVV95cUxPSXVucXBBZWRsbTAxcS04THB3UWRWN3B4YU1XZHBRUVhwSUtUYmZGQnRlcUE5bDZkZmJOT25tTTNkU28wZ05tT194M1pNd0ZUUWZRVk04YWRNNXhMaWpTX3BIbVB2Yk5QLWRTQ0g2Z2xfUGZUdjN4ZGd2VFNQdk1sc01BWWFyYlZpYVBYeXVza1ZnUjdlcm94U3VGcWxEd3lyWjJHcHduTXByWGZRYWRPbjI5S0V3dVNfR3ZLLWNpdUZSWkI3MUlBTVpVbjV4N3I5OHlxSlpteGVJcGQxVC1reUdfUmtVcEhabHc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "UIDAI deactivates over 3 crore Aadhar numbers linked to 'deceased individuals'",
+        "summary": "The UIDAI deactivated over three crore Aadhar numbers linked to deceased individuals using data gathered from multiple government sources to curb identity fraud.",
+        "outlets": 2,
+        "published": "2026-12-19T08:10:35+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-people-to-improve-database-accuracy/articleshow/136871981.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/uidai-deactivates-over-3-crore-aadhar-numbers-linked-to-deceased-individuals-to-curb-identity-fraud-101797654669759.html"
+          }
+        ]
+      },
+      {
+        "headline": "'Everything is for sale': Rahul Gandhi attacks BJP government during Goa visit",
+        "summary": "Rahul Gandhi accused Goa's BJP government of selling land, culture, and traditions, and criticized the state's casinos and corruption.",
+        "outlets": 4,
+        "published": "2026-12-19T14:39:03+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/everything-is-for-sale-rahul-gandhi-attacks-bjp-government-during-goa-visit/articleshow/136879026.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/everything-in-goa-is-for-sale-rahul-gandhi-says-bjps-greed-turning-state-into-drug-and-crime-infested-playground-at-chhatron-ki-goonj/articleshow/136878355.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/bjps-greed-turning-goa-into-drug-and-crime-infested-playground-rahul-gandhi/article71835910.ece"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-slams-goa-cm-pramod-sawant-live-in-relationship-rape-remarks-goa-mapusa-chhatron-ki-goonj-congress-bjp-3065017-2026-12-19?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Day after Amit Shah meets Pawar, Uddhav hints at ending ties with NCP (SP)",
+        "summary": "A day after Amit Shah met Pawar, Uddhav Thackeray hinted at ending political ties with the NCP (SP).",
+        "outlets": 3,
+        "published": "2026-12-19T13:31:49+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/uddhav-thackeray-sharad-pawar-ncp-sp-mva-maharashtra-split-delimitation-bill-3064944-2026-12-19?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/uddhav-thackeray-hints-at-ending-alliance-with-ncp-sp-over-delimitation-bills-101797676485282.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/there-is-a-demand-not-to-have-any-ties-uddhav-thackeray-signals-ncp-sp-exit-from-mva-asks-congress-to-decide-on-alliance/articleshow/136877928.cms"
+          }
+        ]
+      },
+      {
+        "headline": "4 JeM associates arrested in Pulwama; arms, grenades recovered",
+        "summary": "Police arrested four Jaish-e-Mohammad associates in Pulwama on Saturday under a UAPA case, officials said. The suspects included three men and one woman, identified as residents of four Pulwama localities. Police said they contacted Pakistan-based handlers through social media…",
+        "outlets": 2,
+        "published": "2026-12-19T12:01:42+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/we-will-hunt-you-4-jem-associates-arrested-in-pulwama-arms-grenades-recovered/articleshow/136875897.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Sara Duterte, Philippine Vice President, is convicted in impeachment vote",
+        "summary": "Philippine Vice President Sara Duterte was removed from office after senators convicted her of amassing unexplained wealth.",
+        "outlets": 1,
+        "published": "2026-12-19T07:46:10+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+          }
+        ]
+      },
+      {
+        "headline": "'Dune' screening cancellations in China linked to Dalai Lama comments",
+        "summary": "Advance screenings of 'Dune' films in China were cancelled after a costume designer said the Dalai Lama inspired an on-screen robe.",
+        "outlets": 5,
+        "published": "2026-12-19T12:24:57+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/china-cancels-dune-part-three-previews-over-reported-dalai-lama-costume-link/articleshow/136869376.cms"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "France deploys 70,000 police amid new renewed protests over cost of living",
+        "summary": "The French government imposed sweeping restrictions and deployed 70,000 police officers amid renewed protests over the cost of living and budget crisis.",
+        "outlets": 3,
+        "published": "2026-12-19T13:56:34+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+          }
+        ]
+      },
+      {
+        "headline": "Landslide kills 21 in Peru as El Nino causes havoc in Latin America",
+        "summary": "A landslide killed more than 20 people in Peru while severe flooding forced tens of thousands of households to evacuate across the region.",
+        "outlets": 1,
+        "published": "2026-12-19T06:49:56+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Bitcoin loses half its value in 2026: $400 billion in paper losses",
+        "summary": "Bitcoin lost half its value in 2026 amid $400 billion in paper losses driven by investor concerns over quantum computing and unrealised losses.",
+        "outlets": 1,
+        "published": "2026-12-19T14:22:33+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/bitcoin-loses-half-its-value-in-2026-400-billion-in-paper-losses-whats-driving-the-selloff-11797687177995.html"
+          }
+        ]
+      },
+      {
+        "headline": "Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning",
+        "summary": "Neel Nanda, who led Google DeepMind's interpretability team, resigned and warned that AI is moving faster than safety research can keep up.",
+        "outlets": 2,
+        "published": "2026-12-19T06:42:35+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbEtsckdLV2pFLUpjaXJFYkg2VUVuS0liUVNCMUtjSWdUTHVwMWRjNENIZHlDZDA5emR4dU44SUlBNVcwUG8yWjB5bXFaeDBZdEw1N2hzcFRtNFFZX0RraVJyN2dFVmZZXzlPd2ZNYzRKYWZaQThDNldLNGY4cFhFeEtZOXpIY01oeXNjcHlMUE9rUVlJRjVvVVJXNXZXbHMxQzZMMzRnZUF4ZExOczZMeE15b0ExRUxRSGtvMFFCS1FhYk5nUmhENks4TDlSSDQ5Vnc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Bank of Maharashtra reports cybersecurity incident, says assessment underway",
+        "summary": "The state-owned Bank of Maharashtra reported a cybersecurity incident in a regulatory filing and said a detailed assessment is underway.",
+        "outlets": 2,
+        "published": "2026-12-19T14:25:26+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-reports-cybersecurity-incident-says-details-assessment-underway-101797690085610.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Air India changes Mumbai international flight check-in deadline",
+        "summary": "Air India will close check-in counters for international flights departing from Mumbai 75 minutes before take-off starting December 21.",
+        "outlets": 2,
+        "published": "2026-12-19T13:08:10+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/air-india-changes-mumbai-international-flight-check-in-deadline-to-75-minutes-before-departure-from-december-21-11797684626315.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/air-india-revises-international-flight-check-in-counter-closure-time-at-mumbai-airport-from-december-21-101797607616601.html"
+          }
+        ]
+      }
+    ]
+  }
+}
