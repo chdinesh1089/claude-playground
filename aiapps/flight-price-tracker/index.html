@@ -106,7 +106,7 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <p class="sub">Cheapest round-trip economy fare for one adult, flying out Friday and back Sunday. Checked daily on Google Flights.</p>
 
 <section class="card">
-<p class="status status-critical"><span aria-hidden="true">&#9888;</span> Latest check failed (Dec 18, 11:56 AM CT): IndexError: list index out of range</p>
+<p class="status status-critical"><span aria-hidden="true">&#9888;</span> Latest check failed (Dec 19, 11:24 AM CT): IndexError: list index out of range</p>
 <div class="tile">
   <div class="tile-label">Cheapest round trip &middot; Fri Dec 18 → Sun Dec 20</div>
   <div class="tile-value">$439</div>
@@ -117,7 +117,7 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 
 <section class="card">
 <h2>Price trend for the upcoming weekend</h2>
-<p class="chart-sub">Fri Dec 18 → Sun Dec 20 · each dot is one daily check</p>
+<p class="chart-sub">Fri Dec 25 → Sun Dec 27 · each dot is one daily check</p>
 <div class="chart" id="chart">
   <svg id="chart-svg" role="img" aria-label="Round-trip price by check date"></svg>
   <div class="tooltip" id="tooltip"></div>
@@ -130,6 +130,7 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 <table>
 <thead><tr><th>Checked</th><th class="num">Price</th><th>Weekend</th><th>Airline</th><th>Outbound</th></tr></thead>
 <tbody>
+<tr><td>Dec 19, 11:24 AM CT</td><td class="num">—</td><td>Fri Dec 25 → Sun Dec 27</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> IndexError: list index out of range</td></tr>
 <tr><td>Dec 18, 11:56 AM CT</td><td class="num">—</td><td>Fri Dec 18 → Sun Dec 20</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> IndexError: list index out of range</td></tr>
 <tr><td>Dec 17, 12:09 PM CT</td><td class="num">—</td><td>Fri Dec 18 → Sun Dec 20</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> IndexError: list index out of range</td></tr>
 <tr><td>Dec 16, 3:28 PM CT</td><td class="num">—</td><td>Fri Dec 18 → Sun Dec 20</td><td colspan="2" class="wrap"><span class="status-critical"><span aria-hidden="true">&#9888;</span> Failed:</span> IndexError: list index out of range</td></tr>
@@ -228,10 +229,10 @@ footer { font-size: 12px; color: var(--muted); margin-top: 24px; }
 </div>
 </section>
 
-<footer>Last check Dec 18, 11:56 AM CT. Prices are spot checks, not guaranteed fares.</footer>
+<footer>Last check Dec 19, 11:24 AM CT. Prices are spot checks, not guaranteed fares.</footer>
 </main>
 
-<script type="application/json" id="points">[{"t": "2026-12-12T06:16:25Z", "label": "Dec 12, 12:16 AM CT", "price": 369, "airline": "United", "stops": "Nonstop"}, {"t": "2026-12-14T04:03:48Z", "label": "Dec 13, 10:03 PM CT", "price": 348, "airline": "Frontier", "stops": "1 stop"}, {"t": "2026-12-15T10:26:30Z", "label": "Dec 15, 4:26 AM CT", "price": 336, "airline": "Contour Airlines", "stops": "1 stop"}, {"t": "2026-12-16T06:13:53Z", "label": "Dec 16, 12:13 AM CT", "price": 439, "airline": "American", "stops": "Nonstop"}]</script>
+<script type="application/json" id="points">[]</script>
 <script>
 (function () {
   const points = JSON.parse(document.getElementById("points").textContent);
