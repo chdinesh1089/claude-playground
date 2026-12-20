@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T16:09:54+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Trump administration updates green card naturalization application with added vetting",
+        "summary": "The US Citizenship and Immigration Services updated its naturalisation application to collect additional vetting information from Green Card holders seeking US citizenship.",
+        "outlets": 1,
+        "published": "2026-12-20T09:17:24+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/green-card-new-rules-want-us-citizenship-trump-admin-widens-vetting-what-extra-information-you-must-provide-now-11797755090508.html"
+          }
+        ],
+        "why": "Directly impacts Indian green card holders planning to apply for US citizenship."
+      },
+      {
+        "headline": "Senate blocks 1.15 trillion dollar defense bill in late-night session",
+        "summary": "The US Senate failed to pass the National Defense Authorization Act, threatening to end a bipartisan streak spanning more than six decades.",
+        "outlets": 4,
+        "published": "2026-12-20T14:30:56+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/"
+          },
+          {
+            "source": "Politico",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZU1icDVSeFRtcmo1SzlVVDN2ZDQzUmNBeUVrdkFwajhkc2JaOGhNcHFWZzlpdzFJcDh2c0NiajV6YXU0UjhLWFM2Z0dUTTRiMnlPYzVKa2RDdjZiZEpVUnF0emVEUHBnVkFZT2dFbzl4dHI1M0hmQVhYemFYQnZ4RXlRZ3hobmxuX3ZOakV2dmh5Vy1XZUx2NFNyQ1pVMV91clhvc2JtbDhKdw?oc=5"
+          }
+        ],
+        "why": "Halts the primary US defense policy bill after decades of bipartisan passage."
+      },
+      {
+        "headline": "India summons Pakistani diplomat following infiltration incident along Punjab border",
+        "summary": "India summoned a Pakistani diplomat over an infiltration incident along the Punjab frontier, while Pakistan rejected the claims and alleged Indian forces fired on a civilian.",
+        "outlets": 3,
+        "published": "2026-12-20T15:11:30+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/ensure-respect-for-sanctity-of-international-border-mea-summons-pak-hc-diplomat-lodges-demarche-over-infiltration-attempt/articleshow/136892848.cms"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss"
+          }
+        ],
+        "why": "Escalates diplomatic friction and border security tensions between India and Pakistan."
+      },
+      {
+        "headline": "Massive anti-government protests in Israel turn violent with dozens of police injured",
+        "summary": "Thousands of protesters clashed with police in Israel and blocked highways after Benjamin Netanyahu urged supporters to oppose Prime Minister Gadi Eisenkot's government.",
+        "outlets": 8,
+        "published": "2026-12-20T13:17:00+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+          }
+        ],
+        "why": "Highlights deepening political turmoil and street unrest in Israel under its new government."
+      },
+      {
+        "headline": "Deadly Asansol mine explosion kills dozens following unheeded worker warnings",
+        "summary": "Scores of miners were killed or remain missing after an explosion at the Chinakuri mine in Asansol, described as India's deadliest mine disaster in decades.",
+        "outlets": 3,
+        "published": "2026-12-20T14:15:27+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/firm-tasked-with-coal-extraction-at-asansol-mine-west-bengal-got-contract-just-53-days-after-formation-101797727510047.html"
+          }
+        ],
+        "why": "Marks India's worst mining catastrophe in decades, exposing critical safety lapses."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Congress approves sweeping college sports overhaul bill, sending it to Trump",
+        "summary": "Congress approved the Protect College Sports Act, sending a federal overhaul to President Trump following a legal settlement allowing colleges to directly pay athletes.",
+        "outlets": 3,
+        "published": "2026-12-20T15:54:12+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+          }
+        ]
+      },
+      {
+        "headline": "US border security chief vows to ramp up ICE arrests next year",
+        "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
+        "outlets": 1,
+        "published": "2026-12-20T13:35:36+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Trump administration moves to deport more than 4,400 Somali refugees",
+        "summary": "The White House announced moves to deport over 4,400 Somalis who entered the United States as refugees.",
+        "outlets": 2,
+        "published": "2026-12-20T13:13:48+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+          }
+        ]
+      },
+      {
+        "headline": "Severe cross-country storm threatens holiday travel ahead of Christmas",
+        "summary": "Forecasters warned travelers across the United States that a massive storm system could bring disruptive rain and snow ahead of Christmas.",
+        "outlets": 3,
+        "published": "2026-12-20T15:44:20+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "JD Vance heckled and booed at Turning Point USA conference",
+        "summary": "Vice President JD Vance was met with boos and heckling during a speech at Turning Point USA's AmericaFest gathering.",
+        "outlets": 5,
+        "published": "2026-12-20T15:29:13+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+          }
+        ]
+      },
+      {
+        "headline": "Ohio Supreme Court upholds ban on gender-affirming treatments for minors",
+        "summary": "The Ohio Supreme Court upheld a state ban on puberty blockers and hormone therapy for transgender youth, reversing a lower court ruling.",
+        "outlets": 2,
+        "published": "2026-12-19T23:04:51+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Cyberattack hits Bank of Maharashtra routing funds across 11,000 accounts",
+        "summary": "A cyberattack compromised Bank of Maharashtra accounts for over ₹92 crore, affecting state government and BCCI funds before police intervened.",
+        "outlets": 6,
+        "published": "2026-12-20T15:54:24+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/925-crore-siphoned-from-key-bank-of-maharashtra-accounts-in-cyberattack-routed-through-1-100-accounts-bcci-mrrda-mukhyamantri-gram-sadak-yojana-101797727605068.html"
+          }
+        ]
+      },
+      {
+        "headline": "Congress protests FIR registered against Sonia Gandhi in voter list dispute",
+        "summary": "The Congress party accused the BJP of political conspiracy after Delhi police registered an FIR against Sonia Gandhi regarding a 47-year-old voter registration issue.",
+        "outlets": 6,
+        "published": "2026-12-20T15:35:43+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/fir-against-sonia-gandhi-congress-press-conference-voter-list-row-on-december-20-2026/article71837699.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/fir-against-sonia-gandhi-in-voter-roll-case-desperate-attempt-by-bjp-to-divert-attention-from-sir-congress-abhishek-singhvi-101797752033376.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/priyanka-gandhi-questions-fir-against-sonia-gandhi-over-alleged-voter-list-entry-before-citizenship/articleshow/136892054.cms"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/no-notice-to-sonia-gandhi-yet-as-police-seek-legal-advice-in-voter-list-case-12491063#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "India concludes 2026 BRICS chairship and transfers gavel to China",
+        "summary": "India formally concluded its 2026 BRICS chairship during a sherpa conclave in Jaipur, handing leadership of the grouping over to China.",
+        "outlets": 2,
+        "published": "2026-12-20T14:33:49+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/india-hands-over-brics-chairship-to-china-12490583#publisher=newsstand"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/india-hands-over-brics-chairship-to-china-for-2027-after-jaipur-conclave/articleshow/136895968.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Nine killed in warehouse fire at Surat furniture factory",
+        "summary": "A major blaze at a multi-storey furniture building in Ichhapore on the outskirts of Surat claimed the lives of nine workers.",
+        "outlets": 3,
+        "published": "2026-12-20T05:41:46+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/nine-killed-in-fire-at-furniture-warehouse-in-gujarats-surat-died-of-suffocation/articleshow/136890212.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/several-dead-more-casualties-feared-after-fire-breaks-out-at-furniture-warehouse-in-gujarat-report-101797742619976.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "India U-19 women's cricket team refuses trophy from Mohsin Naqvi",
+        "summary": "The Indian Under-19 women's cricket squad declined to accept their Asia Cup trophy from Asian Cricket Council chief and Pakistani minister Mohsin Naqvi.",
+        "outlets": 5,
+        "published": "2026-12-20T15:28:37+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-u19-women-defend-asia-cup-title-refuse-trophy-from-acc-chief-mohsin-naqvi/articleshow/136898626.cms"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/cricket/news/india-u19-women-follow-senior-teams-stand-refuse-trophy-from-mohsin-naqvi-after-asia-cup-victory/articleshow/136896781.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Punjab farmers detained and lathicharged ahead of MSP protest march",
+        "summary": "Opposition leaders reported that several Punjab farmers demanding a legal minimum support price guarantee were detained and lathicharged ahead of their planned march.",
+        "outlets": 1,
+        "published": "2026-12-20T15:20:19+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/punjab/several-punjab-farmers-detained-lathicharged-ahead-of-march-allege-opposition-leaders/article71838497.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Hezbollah stages massive protest in central Beirut amid domestic power struggle",
+        "summary": "Tens of thousands of Hezbollah supporters rallied in central Beirut, marking the group's sharpest confrontation with the Lebanese government in almost two decades.",
+        "outlets": 4,
+        "published": "2026-12-20T15:59:49+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Sheikh Hasina accuses Bangladesh government of massacre following fatal clashes",
+        "summary": "Former leader Sheikh Hasina called for an international investigation after eight people were killed and others suffered gunshot injuries in Bangladesh clashes.",
+        "outlets": 4,
+        "published": "2026-12-20T14:59:53+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-regime-of-massacre-calls-for-international-probe-12491103#publisher=newsstand"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/bangladesh-clashes-sheikh-hasina-alleges-massacre-disputes-death-toll-ptag-3065334-2026-12-20?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Ukrainian strikes hit Kerch bridge in Crimea, halting rail services",
+        "summary": "Ukraine launched fresh attacks damaging the Kerch bridge connecting Russia to occupied Crimea, forcing officials to suspend rail traffic across the structure.",
+        "outlets": 2,
+        "published": "2026-12-20T15:28:15+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Car bomb blast near Tehran kills tech expert in suspected assassination",
+        "summary": "An explosion near Tehran killed a senior tech firm expert and their driver in what Iranian authorities are investigating as a targeted assassination.",
+        "outlets": 3,
+        "published": "2026-12-20T15:51:25+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/iran-car-bomb-blast-kills-tech-firm-expert-driver-in-suspected-targeted-assassination-3065510-2026-12-20?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/middle-east/targeted-assassination-iranian-tech-expert-driver-killed-in-car-blast-near-tehran/articleshow/136897696.cms"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Senate passes chips export controls legislation and sends it to House",
+        "summary": "The US Senate approved a bill establishing export controls on semiconductor chips, forwarding the measure to the House of Representatives for a vote.",
+        "outlets": 1,
+        "published": "2026-12-20T14:43:08+00:00",
+        "links": [
+          {
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Vedanta plans 1 lakh crore rupee investment across Bihar industrial corridor",
+        "summary": "Anil Agarwal announced that Vedanta intends to invest Rs 1 lakh crore in Bihar to build aluminium, copper, zinc, and silver plants.",
+        "outlets": 2,
+        "published": "2026-12-20T12:58:54+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/patna/vedanta-to-invest-rs-1-lakh-crore-in-bihar-anil-agarwal-bats-for-bihars-own-ipl-team/articleshow/136894282.cms"
+          },
+          {
+            "source": "Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzN0UGozbVVrWFJxQ1ZsYTRSeDlpV1ZFQW1OOTV6aEhGNDNEb3VVWjFXS21iZ1BJdjFpNDQzQlZDXzFic1E0a1hVdnpvSmsySlZEdzNqcGp1RTBBaW45TzJhc3NEOWFYc2ZPVE8xa1RMTDBidGE1dUhIbnRzX21DZGh0ODZhbkZZazhzVW9zZ3RkYm1yRHRKOVVvT3pWNUQyQks0MlhTQVJ6QXVLekdkekZ4OFptcmxOOENWWnRlckVOeHZObV9qcUdpNVpqUlJVN3YyZtIB2gFBVV95cUxOYWFicUNtMGlpdVJkYTI3WF9IekxPQmtxaGt2M1NuNlBKWkJ5QXJFNlZscC0wRzNYejdHM3pOS2pZaVp6ZDBsaVNyUlI3dXd6SnRaVG9lOEQ2bklxNlA3TGZONS1NeXV4ZnhNeHE0UHZtQ0NiaXRHeXlPeXkxNl9tdVdMZVR6aFE4VnFTYTdWMVFPWDJramNIS0dzSElLRmZ2TmZXUjFpZFpKNm1zbUh6RTdpZTJfek4ydWNUMWFWcnRLRnBadlN4a1BCRHRxMDBVVGR4amUyQXo5QQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI claims solution to Millennium Prize mathematics problem",
+        "summary": "OpenAI announced that its artificial intelligence systems solved one of mathematics' long-standing Millennium Prize problems that had puzzled researchers for decades.",
+        "outlets": 1,
+        "published": "2026-12-20T11:59:15+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+          }
+        ]
+      },
+      {
+        "headline": "Australian Home Affairs department hit in series of cyberattacks",
+        "summary": "Australia's Department of Home Affairs was targeted in a recent wave of cyberattacks that has disrupted several organizations across the country.",
+        "outlets": 2,
+        "published": "2026-12-20T05:26:43+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+          }
+        ]
+      }
+    ]
+  }
+}
