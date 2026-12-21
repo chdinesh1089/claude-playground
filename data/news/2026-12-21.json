@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T20:14:56+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "China threatens resolute measures over US export controls on advanced chips",
+        "summary": "China has vowed retaliation as the US moves to tighten curbs on advanced AI chips and chipmaking equipment.",
+        "outlets": 3,
+        "published": "2026-12-21T19:43:25+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/china-warns-of-resolute-measures-after-us-senate-clears-bill-to-tighten-export-control-of-advanced-chips-to-beijing-11797844737212.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
+          }
+        ],
+        "why": "Crucial tech trade policy directly impacting global semiconductor supply chains and major tech firms."
+      },
+      {
+        "headline": "Hiring H-1B workers could cost US firms up to $55,000",
+        "summary": "New regulatory costs for hiring H-1B workers could significantly increase expenses for US companies employing foreign nationals.",
+        "outlets": 1,
+        "published": "2026-12-21T18:46:54+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/us-news/story/h1b-visa-news-indian-us-workers-cost-american-companies-50000-dollars-donald-trump-administration-itspc-3065748-2026-12-22?utm_source=rss"
+          }
+        ],
+        "why": "Directly impacts Indian IT professionals and companies relying on H-1B visas in the United States."
+      },
+      {
+        "headline": "Winter storm threatens US holiday travel starting Tuesday",
+        "summary": "A powerful winter storm is forecast to sweep across the central and eastern US, disrupting holiday travel and causing power outages.",
+        "outlets": 4,
+        "published": "2026-12-21T19:36:09+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/winter-storm-threatens-us-holiday-travel-starting-tuesday-11797881769778.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/storm-moves-across-u-s-threatening-holiday-travel/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages"
+          }
+        ],
+        "why": "Major weather disruption affecting millions of travelers during the peak holiday season."
+      },
+      {
+        "headline": "Speeding likely caused Delhi DTC bus crash that killing eight",
+        "summary": "A preliminary probe indicates speeding caused an out-of-control DTC bus to plow into stationary vehicles and pedestrians in Delhi.",
+        "outlets": 3,
+        "published": "2026-12-21T14:36:15+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/cctv-captures-moment-dtc-bus-ploughs-into-vehicles-killing-8-in-delhis-sangam-vihar-101797860906455.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/cctv-captures-the-moment-out-of-control-dtc-bus-crashes-into-vehicles-stopped-at-red-light-crossing-in-sangam-vihar-leaving-8-dead-and-35-injured/articleshow/136924325.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXJ5RWFTTExFVWFyQTYtSmk3TTlfTG94aG9IdlhPRS1hQnd5V043OFRTdjdJeHVGa1dqSHVjQjZzenBxNHZoSlpKTkRCR3MxQUsyMUVIZWtwOUJsS25yWlV3eGFoSnEycmV5S3E1ZlNGQUNPM3M0dWMtQ2NrRHBKQ1JIcFIyU2IyUjFZM1MxNHdsV1U5eC1abkc0bktTS0t0V0x4Wkx0NVBYcE5lWkxuNVdFdkZyY29iYTJIV19DVTd5MC1sa3lvR9IBzwFBVV95cUxPVHQwU3BlbnRNdEpEMElvMmtZeU5hb3h6cldZRG44d3FDa19YT1o1TVl6NE80MzRzS0dsNGxHc0doeFEwc25BdURudXRab1lIRTZTMkRZazlEOU1xVE5GdGdaR0l1d3ZiSF9kQjVtVFpMdkRTSUg4XzNPNDNwS004RUFJNjBxdTlNeXBzZzNXa245bGNDblo0ZUdNTHpTTW5WR3hlQ01OT2o3UTl2ZlNxbTFQaXpoWWcwWnhrMkpXQmVTa0llR3lxemdHc2ZRWm8?oc=5"
+          }
+        ],
+        "why": "Tragic fatal accident in the national capital drawing intense public and regulatory scrutiny."
+      },
+      {
+        "headline": "President appoints J. Mishra and Nataraj as Supreme Court judges",
+        "summary": "The Supreme Court reached its full sanctioned judicial strength of 38 judges following new judicial appointments.",
+        "outlets": 2,
+        "published": "2026-12-21T16:52:25+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/centre-clears-appointment-of-justice-ashwani-mishra-asg-km-nataraj-as-supreme-court-judges-101797856850144.html"
+          }
+        ],
+        "why": "Significant development for the Indian judiciary, bringing the apex court to full capacity."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Amy Klobuchar to appoint Rep. Kelly Morrison to U.S. Senate",
+        "summary": "Rep. Kelly Morrison will fill Amy Klobuchar's U.S. Senate seat until a special election in the fall.",
+        "outlets": 4,
+        "published": "2026-12-21T17:27:31+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/klobuchar-names-her-choice-to-replace-her-in-the-senate/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWQxSW1fcVRkMjBnTzlLTEF6cXM2MEdBeTY0VzV2MW82c2Fta2RnR05aUnZnb01IYXRIRllXakhmUGo3ckxMUVd2QVhkVkpVQUNlOVBhZmxraFdzeUxOTHAtT2plWjhrODM0bDZ6SThaZUhWUGRWWnNodk5FbEppc1g5T21ZclE?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Vance's Turning Point USA speech derailed by boos",
+        "summary": "Vice President JD Vance faced boos and chaos from young conservatives during a speech at a Turning Point USA event.",
+        "outlets": 2,
+        "published": "2026-12-21T17:26:48+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html"
+          }
+        ]
+      },
+      {
+        "headline": "Senate fails to advance defense policy bill",
+        "summary": "The Senate failed to advance a defense bill, breaking a six-decade streak of approving the annual package.",
+        "outlets": 4,
+        "published": "2026-12-21T18:00:35+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/whats-next-after-senate-fails-to-advance-defense-bill/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/us-news/story/trump-fumes-at-democrats-for-giving-iran-hope-certificate-by-blocking-defence-bill-amid-middle-east-conflict-3066309-2026-12-22?utm_source=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+        "summary": "ICE has requested a list of Somali immigrants targeted for arrest and deportation under a new directive.",
+        "outlets": 1,
+        "published": "2026-12-21T17:30:21+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+          }
+        ]
+      },
+      {
+        "headline": "Trump renaming of Lake Ontario to Lake America draws legal challenge",
+        "summary": "The city of Rochester and Monroe County filed a legal challenge against the renaming, citing impacts on Canadian tourism.",
+        "outlets": 2,
+        "published": "2026-12-21T15:23:05+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+          }
+        ]
+      },
+      {
+        "headline": "Musk and SpaceX donate $20 billion to children’s investment accounts",
+        "summary": "Elon Musk made his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+        "outlets": 1,
+        "published": "2026-12-21T20:02:59+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Foreigners barred from participating in protests against government",
+        "summary": "The Centre tweaked immigration rules to bar foreigners and OCI cardholders from participating in anti-government protests.",
+        "outlets": 5,
+        "published": "2026-12-21T17:31:37+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/foreigners-oci-cardholders-barred-from-participating-in-protests-as-centre-tweaks-immigration-rules-101797873706306.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/centre-bars-foreigners-oci-cardholders-from-protests-under-sweeping-new-immigration-rules/articleshow/136928137.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/foreigners-oci-cardholders-barred-from-protests-strikes-as-govt-amends-immigration-rules-3066251-2026-12-21?utm_source=rss"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Woman dies after jumping from high-rise flat as fire engulfs Gurugram tower",
+        "summary": "A 42-year-old woman died after jumping from a balcony during a fire at the ILD Greens Society in Gurugram.",
+        "outlets": 2,
+        "published": "2026-12-21T17:15:43+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/fire-breaks-out-at-gurugram-high-rise-ild-greens-society-sector-37-fire-tenders-rushed-to-spot-haryana-news-101797827699846.html"
+          }
+        ]
+      },
+      {
+        "headline": "BSF hands over intruder's body to Pakistan Rangers",
+        "summary": "The BSF handed over the body of an armed intruder to the Pakistan Rangers after confirming his nationality following a delay.",
+        "outlets": 2,
+        "published": "2026-12-21T17:35:56+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab-border-incident-hands-over-intruder-s-body-to-pak-rangers-101797872192042.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bsf-hands-over-pakistani-intruders-body-shares-photo-proof-of-weapons-id-to-factcheck-islamabads-claims/articleshow/136926611.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Kharge and Akhilesh hold positive meet on U.P. seat-sharing",
+        "summary": "SP chief Akhilesh Yadav and Congress leaders held discussions to resolve seat-sharing talks in Uttar Pradesh.",
+        "outlets": 2,
+        "published": "2026-12-21T16:50:52+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/kharge-akhilesh-hold-positive-meet-to-break-impasse-in-up-seat-sharing-talks/article71841186.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/positive-conversation-akhilesh-yadav-amid-seat-sharing-talks-with-congress-says-sp-is-bigger-in-up-101797839270808.html"
+          }
+        ]
+      },
+      {
+        "headline": "Air India crash report will be made public once probe is complete",
+        "summary": "The civil aviation ministry stated that the Air India crash investigation report will be released after the probe concludes.",
+        "outlets": 2,
+        "published": "2026-12-21T11:41:53+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-101797852506721.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says/articleshow/136920024.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Two tankers attacked near Yemen and Iraq with Indian seafarers safe",
+        "summary": "India’s shipping minister confirmed that all 21 Indian seafarers aboard two attacked tankers are safe and uninjured.",
+        "outlets": 2,
+        "published": "2026-12-21T05:15:17+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/2-tankers-attacked-near-yemen-and-iraq-all-21-indian-seafarers-safe-says-shipping-minister-sonowal-101797829525162.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/sonowal-shares-update-on-indian-seafarers-amid-attacks-says-all-40-aboard-2-vessels-targeted-in-iraq-red-sea-safe-11797826618594.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "China reports first MERS virus cases in over a decade",
+        "summary": "China confirmed three cases of Middle East respiratory syndrome coronavirus in Urumqi, resulting in one death.",
+        "outlets": 5,
+        "published": "2026-12-21T11:48:17+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/health/story/china-informs-who-of-3-cases-of-middle-east-respiratory-syndrome-coronavirus-mers-cov-including-one-death-3065766-2026-12-21?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine launches new strikes on key Crimean bridge",
+        "summary": "Ukraine launched strikes on the Kerch bridge, prompting Russia to suspend rail traffic across the strategic crossing.",
+        "outlets": 3,
+        "published": "2026-12-21T10:14:39+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+          }
+        ]
+      },
+      {
+        "headline": "EU sends experts to Serbia to help investigate factory blasts",
+        "summary": "European investigators arrived in Serbia to assist local authorities in investigating deadly explosions linked by US intelligence to Russia.",
+        "outlets": 2,
+        "published": "2026-12-21T12:49:50+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Flash flood engulfs Ecuadorean coastal town leaving 19 dead",
+        "summary": "Torrential rains associated with El Nino caused rivers to overflow, killing 19 people in San Vicente.",
+        "outlets": 1,
+        "published": "2026-12-21T12:47:35+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Indian-origin entrepreneur's AI startup raises $60 million",
+        "summary": "A 22-year-old entrepreneur who earned a PhD at 20 co-founded Tessera Labs, which successfully raised $60 million.",
+        "outlets": 1,
+        "published": "2026-12-21T19:24:00+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/meet-kabir-nagrecha-the-22-year-old-indian-origin-entrepreneur-who-started-college-at-13-and-earned-a-phd-at-20-his-california-ai-startup-has-raised-60-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/136911789.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Coinbase customers' identity verification data exposed in data breach",
+        "summary": "Hackers accessed personal data stored by a third-party identity verification provider used by Coinbase customers.",
+        "outlets": 1,
+        "published": "2026-12-21T17:22:16+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+          }
+        ]
+      },
+      {
+        "headline": "Canada could be next to adopt India's digital payments system",
+        "summary": "Canada is reportedly exploring the adoption of India's UPI following the conclusion of recent trade negotiations.",
+        "outlets": 1,
+        "published": "2026-12-21T15:33:36+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/upi-expansion-canada-could-be-next-to-adopt-indias-digital-payments-system-what-we-know-11797865618960.html"
+          }
+        ]
+      },
+      {
+        "headline": "China restricts exports of advanced robots amid global rivalry",
+        "summary": "New Chinese export curbs on advanced robots and components threaten to disrupt global supply chains.",
+        "outlets": 1,
+        "published": "2026-12-21T16:22:16+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/why-china-is-restricting-exports-of-advanced-robots-amid-us-rivalry-and-how-india-could-be-affected-explained-11797865978034.html"
+          }
+        ]
+      }
+    ]
+  }
+}
