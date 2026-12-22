@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T17:58:27+00:00",
+  "status": "ok",
+  "model": "gemini-3.8-flash",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Green card applicants face ten-year ban under new US immigration guidelines",
+        "summary": "Green card applicants face a ten-year ban under newly issued United States immigration guidelines.",
+        "outlets": 2,
+        "published": "2026-12-22T17:10:54+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/green-card-uscis-hb1/articleshow/136958614.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/us-news/story/green-card-applicants-stare-at-10-year-ban-under-new-us-immigration-guidelines-3066866-2026-12-22?utm_source=rss"
+          }
+        ],
+        "why": "Directly threatens Indian nationals navigating the long backlog for US permanent residency."
+      },
+      {
+        "headline": "Congress passes legislation tightening export controls on advanced AI chips",
+        "summary": "The House voted 331-0 to pass a bill restricting exports of advanced artificial intelligence chips to foreign adversaries, sparking backlash and retaliation threats from China.",
+        "outlets": 6,
+        "published": "2026-12-22T05:42:29+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/china-threatens-retaliation-after-congress-passes-bill-tightening-ai-chip-export-controls/"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+          }
+        ]
+      },
+      {
+        "headline": "Donald Trump to meet Israeli Prime Minister Gadi Eisenkot in Florida",
+        "summary": "President Donald Trump and Israel's new Prime Minister Gadi Eisenkot will hold face-to-face talks in Florida regarding the Iran war and military assistance.",
+        "outlets": 8,
+        "published": "2026-12-22T16:24:44+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+          }
+        ],
+        "why": "Sets direction for the escalating Middle East conflicts and future American military aid."
+      },
+      {
+        "headline": "Iran vows revenge after US strike kills three Iranians inside Iraq",
+        "summary": "Tehran vowed a painful revenge after an alleged United States strike in Iraq killed three Iranians and an Iraqi.",
+        "outlets": 6,
+        "published": "2026-12-22T13:27:25+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Heightens military confrontation in West Asia, risking broader conflict and energy supply disruptions."
+      },
+      {
+        "headline": "Rescue operations continue after fatal Chinakuri coal mine blast in West Bengal",
+        "summary": "Rescuers worked to pump out floodwater after an explosion at India's Chinakuri mine left 36 confirmed dead and 58 people missing.",
+        "outlets": 5,
+        "published": "2026-12-22T17:13:49+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/no-trace-of-19-trapped-chinakuri-3-miners-as-rescue-ops-enter-10th-day-101797946658462.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-cannot-enter-asansol-mine-accident-site-under-bnss-section-163-says-suvendu-adhikari/articleshow/136957072.cms"
+          }
+        ],
+        "why": "One of India's deadliest recent industrial disasters, sparking major protests and government scrutiny."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Legal immigrants lose Medicare and Medicaid access under narrowed US eligibility rules",
+        "summary": "Thousands of legal immigrants are losing Medicare and Medicaid coverage after the Trump administration and Congress restricted eligibility rules.",
+        "outlets": 1,
+        "published": "2026-12-22T15:28:27+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+          }
+        ]
+      },
+      {
+        "headline": "US House passes bipartisan resolution honouring contributions of Indian Americans",
+        "summary": "The United States House of Representatives passed a bipartisan resolution honouring Indian Americans and backing July as Indian American Heritage Month.",
+        "outlets": 1,
+        "published": "2026-12-22T14:15:38+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-house-passes-resolution-honouring-indian-americans-backs-july-as-indian-american-heritage-month-11797948310560.html"
+          }
+        ]
+      },
+      {
+        "headline": "Trump announces deal to acquire Red Cross building for library foundation",
+        "summary": "Donald Trump announced that his library foundation will acquire the American Red Cross headquarters at a discounted price to expand the White House.",
+        "outlets": 7,
+        "published": "2026-12-22T17:49:16+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+          }
+        ]
+      },
+      {
+        "headline": "Senate committee summons Defense Secretary Pete Hegseth over Iran war handling",
+        "summary": "Senator Jack Reed summoned Defense Secretary Pete Hegseth to testify before a Senate panel in January regarding the conduct of the war with Iran.",
+        "outlets": 4,
+        "published": "2026-12-22T17:11:27+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/us-war-chief-summoned-to-testify-before-us-senate-on-iran-war-next-month-pete-hegseth-12500852#publisher=newsstand"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/"
+          }
+        ]
+      },
+      {
+        "headline": "Elon Musk donates twenty billion dollars in SpaceX shares to child accounts",
+        "summary": "Elon Musk is making a twenty billion dollar charitable donation by contributing SpaceX shares to Trump accounts for children.",
+        "outlets": 3,
+        "published": "2026-12-22T14:40:35+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/money/trump-accounts-for-children-born-before-2025-can-older-kids-still-get-1000-two-spacex-shares-and-michael-dells-250-donation/articleshow/136952381.cms"
+          },
+          {
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHZDQVZQb21La2xfd1RKZXFRcmJvTnBoeUhrallWVTRocmJGMEp5OGJXNXJ3eHhGeVpocnduWTMtVHFLa25HS3kyMVR5aU9nWHg3ZDQyZXowamZ4bnAxQWNERWNZUXlBMEhzUmlxMjM1bTNvY2MyVUN3ckVuMXRuYjQ5N2tJMGlQeURkMzZwUFo3cXRGb3pPX2tMOW4yYzFCQnVkYWwzNXJTRHNwR1NMcUlWWlRUU25kZmcyWmVJV1lUT2ZzNnJFVnh0TG0?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Powerful cross-country storm threatens holiday travel across the United States",
+        "summary": "Forecasters warned that a massive storm system moving across the country could bring rain and snow, disrupting travel ahead of Christmas.",
+        "outlets": 2,
+        "published": "2026-12-22T17:44:36+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/winter-storm-threatens-us-holiday-travel-starting-tuesday-11797881769778.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India bars foreigners from participating in protests deemed against state interests",
+        "summary": "India introduced rules prohibiting foreigners from participating in protests, strikes, and speeches deemed contrary to the interests of the state.",
+        "outlets": 2,
+        "published": "2026-12-22T15:48:40+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/india-bars-foreigners-oci-cardholders-from-joining-protests-and-strikes-against-govt-what-new-immigration-rules-say-11797952322745.html"
+          }
+        ]
+      },
+      {
+        "headline": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia",
+        "summary": "India's Shipping Ministry announced that two commercial ships with Indian crew members were hit by projectiles in West Asia, with no injuries reported.",
+        "outlets": 1,
+        "published": "2026-12-22T17:28:33+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece"
+          }
+        ]
+      },
+      {
+        "headline": "JSW to invest 25,000 crore rupees in Singur electric vehicle plant",
+        "summary": "JSW announced plans to invest 25,000 crore rupees to build an electric vehicle manufacturing plant in Singur, West Bengal.",
+        "outlets": 1,
+        "published": "2026-12-22T16:53:54+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece"
+          }
+        ]
+      },
+      {
+        "headline": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
+        "summary": "The government has placed before the Lok Sabha its first Supplementary Demand for Grants for 2026-27, involving an additional cash outgo of ₹1.1 lakh crore",
+        "outlets": 2,
+        "published": "2026-12-22T17:40:58+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/fm-sitharaman-takes-on-opposition-on-budget-planning-rupee-inflation-and-measures-for-poll-bound-states/article71846402.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/two-supplementary-batches-point-at-budget-discipline-not-bad-planning-fm-nirmala-sitharaman-11797958133714.html"
+          }
+        ]
+      },
+      {
+        "headline": "Cyber attack disables India Meteorological Department website for nearly a week",
+        "summary": "A cyber attack knocked the India Meteorological Department website offline for nearly a week amid repeated targeting of Indian public utilities.",
+        "outlets": 1,
+        "published": "2026-12-22T17:22:21+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Madras High Court strikes down reservation benefits for Christian converts",
+        "summary": "The Madras High Court struck down as unconstitutional a 2016 Tamil Nadu provision granting backward class reservation in state government services to Christian converts.",
+        "outlets": 1,
+        "published": "2026-12-22T17:33:26+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "China investigates three mysterious cases of Middle East respiratory syndrome",
+        "summary": "Authorities in northwestern China are investigating three cases of Middle East Respiratory Syndrome after one person died and two others fell sick.",
+        "outlets": 4,
+        "published": "2026-12-22T14:28:54+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+          },
+          {
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3dJZVBCZXNGRzdXVVl1UGdFdUw3bmRwRkV0dWhUbWctak9rMm9iakRrb0RwajdRMlYxZ2x3VFFBaFd6Yk1EdC1IYVVTTXFjSnc3S0J0ZTgxTW9nTC1Dblo2RE4td2ZVRjNvbDlyS3Y2b25URFY5a2ItNzJNNE9wai14MFJIX2JhWGt4N19GcmpHREE4amVRWGIzel9RUQ?oc=5"
+          },
+          {
+            "source": "Manorama Yearbook",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVpWNDA0NHVZVFloV0FTdzcyLVlFVkNfS0pSMXRPdTd3cW94TEpxRkMzaXdiNXpCOENyNzdHejk5RkwtRkdLcE00aGVqRE1zOW5zc3gyQ0tLZE9mT2NDaUhZdEU1dzdVZ2FfdUtDaFZEakZrR1FoTHhsVDdfTW5OMnU4WmxubHhxRjVteTVIbGNqc3RSX1hESEV4dDkxbnZLOVpYdHhZS2UxNWRnY2c2MHczblk2TWNn?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine strikes Russian military target with domestically manufactured ballistic missile",
+        "summary": "President Volodymyr Zelenskyy announced that Ukraine successfully launched a newly developed domestic ballistic missile at a Russian military target.",
+        "outlets": 2,
+        "published": "2026-12-22T16:42:58+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/ukrainian-ballistic-missile-launched-on-russian-target-zelenskyy-says/"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.aajtak.in/world/story/ukraine-first-ballistic-missile-strike-russia-zelenskyy-claim-ntcppl-dskc-2728454-2026-12-22?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Argentine court convicts six medical team members over Diego Maradona's death",
+        "summary": "Six members of Diego Maradona's medical team were sentenced to up to ten years in prison for contributing to the football legend's 2020 death.",
+        "outlets": 5,
+        "published": "2026-12-22T16:43:33+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/diego-had-been-killed-six-members-of-maradonas-medical-team-convicted-over-his-death-neurosurgeon-sentenced-to-10-years-in-prison/articleshow/136957631.cms"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+          }
+        ]
+      },
+      {
+        "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+        "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+        "outlets": 2,
+        "published": "2026-12-22T13:26:38+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Intel secures 22 billion dollars in Chinese artificial intelligence chip commitments",
+        "summary": "Intel received purchase commitments worth up to 22 billion dollars for AI chips from Chinese tech giants ByteDance, Alibaba, and Tencent.",
+        "outlets": 1,
+        "published": "2026-12-22T17:39:11+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html"
+          }
+        ]
+      },
+      {
+        "headline": "Tech stocks slide as Congress approves strict semiconductor export controls",
+        "summary": "The Nasdaq and S&P 500 tumbled after semiconductor shares plunged following congressional legislation restricting artificial intelligence chip exports.",
+        "outlets": 5,
+        "published": "2026-12-22T16:13:24+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff/articleshow/136955771.cms"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Investopedia",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFURTNVSkx6MzBmTGktNl9wZ2FRc0VGbldBa0hab29aQUlWajRkdl9FVnpFM3hMakMwYXE2Q1hvaFY1cG5nMTNUZlRmM2hVRDIySkJ5NkRtQmhSaVlrck1RdHpMVWNaNzZGNHNXY3g2OEdtYjdMWWV6eTNfNlJVOGdXZ1M5SHc5cU8yUEs3d3ZxM0ZYbGlIaGFB?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share trading",
+        "summary": "Sebi approved SME listing reforms, lowering the minimum IPO application to Rs 1 lakh and allowing single-share trading. It set a 500-allottee minimum and market-capitalisation thresholds for SME and main-board listings. The changes end mandatory market-making and full…",
+        "outlets": 2,
+        "published": "2026-12-22T14:15:00+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-board-meeting-minimum-application-size-for-sme-ipos-cut-to-rs-1-lakh-from-rs-2-lakh/articleshow/136951807.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Indian government summons Meta executives over content takedowns and AI filters",
+        "summary": "India's IT ministry summoned Meta officials over concerns regarding the inadequate performance of automated content filters and post takedowns on Facebook and Instagram.",
+        "outlets": 3,
+        "published": "2026-12-22T16:20:48+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/dissatisfied-over-ai-filtering-meity-summons-meta-to-explain-algo-11797949334085.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/meity-summons-meta-officials-over-takedowns-blocking-of-posts-on-instagram-facebook-101797935451859.html"
+          }
+        ]
+      }
+    ]
+  }
+}
