@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T17:54:37+00:00",
+  "status": "ok",
+  "model": "gemini-3.8-flash",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "H-1B visa uncertainty drives thousands of Indian tech workers to return home",
+        "summary": "Restrictions on H-1B visas and United States tech-sector layoffs have prompted up to 14,000 Indian tech workers to return home in 2026.",
+        "outlets": 1,
+        "published": "2026-12-23T15:54:23+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/h1b-uncertainty-drives-up-to-14-000-indian-techies-back-home-in-2026-here-s-the-pay-cut-they-are-taking-11798039747253.html"
+          }
+        ],
+        "why": "Directly impacts Indian tech professionals navigating United States visa restrictions and career decisions."
+      },
+      {
+        "headline": "Russian strikes kill 19 across Ukraine ahead of scheduled Christmas ceasefire",
+        "summary": "Overnight Russian missile and drone attacks struck Ukraine hours before a planned holiday ceasefire, killing at least 19 people and damaging residential buildings and a school.",
+        "outlets": 6,
+        "published": "2026-12-23T17:21:09+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+          }
+        ],
+        "why": "Marks a deadly escalation hours before a planned holiday ceasefire in the war."
+      },
+      {
+        "headline": "Trump announces no immediate plan for US military action against Iran",
+        "summary": "Following a meeting with Israeli Prime Minister Gadi Eisenkot, President Donald Trump stated he has no immediate plans for further military strikes against Iran.",
+        "outlets": 6,
+        "published": "2026-12-23T15:26:37+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/latest-on-trumps-meeting-with-israels-eisenkot-plan-to-use-red-cross-building/"
+          }
+        ],
+        "why": "Calms tensions in the Middle East and impacts global energy markets and diplomacy."
+      },
+      {
+        "headline": "Dense fog triggers red alert and widespread flight delays across Delhi-NCR",
+        "summary": "The India Meteorological Department issued a red alert for dense fog across Delhi and nearby districts, causing over 140 flight delays and 11 cancellations at Delhi's airport.",
+        "outlets": 5,
+        "published": "2026-12-23T16:29:59+00:00",
+        "links": [
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/delhi-weather-imd-issues-orange-alert-as-dense-fog-returns-visibility-drops-to-150-metres-at-palam/articleshow/136990379.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/cities/delhi/story/imd-issues-red-alert-across-delhi-as-dense-fog-threatens-to-reduce-visibility-sharply-3067713-2026-12-23?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-braces-for-2-days-of-dense-fog-as-imd-issues-orange-alert-visibility-likely-to-drop-over-next-9-hours/articleshow/136988290.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/orange-alert-for-fog-in-delhi-ncr-imd-reduced-visibility-flights-cancelled-delayed-updates-101798035611576.html"
+          }
+        ],
+        "why": "Severely disrupts air and road travel across northern India during peak holiday season."
+      },
+      {
+        "headline": "Sheikh Hasina plans to return to Bangladesh from India by land",
+        "summary": "Former Bangladesh Prime Minister Sheikh Hasina intends to return to Bangladesh from India by land between December 25 and December 27 despite legal challenges.",
+        "outlets": 5,
+        "published": "2026-12-23T16:58:21+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/south-asia/hasina-to-return-to-bangladesh-by-land-on-saturday-after-over-two-years-in-exile-report/articleshow/136991091.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/ousted-bangladesh-pm-sheikh-hasina-to-return-home-by-land-on-saturday-political-aide-claims-afp-3067748-2026-12-23?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-at-a-tipping-point-sheikh-hasinas-return-threat-and-indias-wait-and-watch-policy-101798027555064.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Critical political development affecting India's neighborhood security and bilateral relations with Bangladesh."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage",
+        "summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
+        "outlets": 1,
+        "published": "2026-12-23T17:41:32+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+          }
+        ]
+      },
+      {
+        "headline": "Blizzard conditions and Texas tornado disrupt holiday travel across the country",
+        "summary": "Severe weather including blizzards in the Midwest, a deadly tornado in Texas, and heavy rains along the East Coast disrupted nationwide holiday travel.",
+        "outlets": 3,
+        "published": "2026-12-23T17:19:49+00:00",
+        "links": [
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-disrupt-holiday-travel-in-midwest-while-a-tornado-leaves-1-person-dead-in-texas"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html"
+          }
+        ]
+      },
+      {
+        "headline": "Elon Musk and SpaceX transfer shares to Trump Accounts for children",
+        "summary": "Elon Musk and SpaceX began transferring nearly $2.8 billion worth of shares into investment accounts for American children, though nearly 90 percent currently remain unclaimed.",
+        "outlets": 3,
+        "published": "2026-12-23T03:53:22+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/musk-spacex-begin-transferring-shares-worth-2-8-billion-into-trump-accounts-here-s-how-they-work-and-who-is-eligible-11797997224254.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/money/nearly-9-in-10-trump-accounts-havent-been-claimed-leaving-billions-unmanaged-what-happens-to-your-childs-money-if-you-never-claim-it/articleshow/136982481.cms"
+          }
+        ]
+      },
+      {
+        "headline": "CDC announces plan to regain U.S. measles elimination status",
+        "summary": "The United States lost its measles elimination status in November amid thousands of cases in dozens of states.",
+        "outlets": 2,
+        "published": "2026-12-22T21:39:10+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/"
+          },
+          {
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTREQm1HYldrVzgzS2xfNDlhdDBna2ZKNExnLVNadTlFM1JjNTRzY1dDS1UzdjBuVGJEdDNvdGlQcFA5T192Z0NVVEpXMHlQMWZLYjlaZ0psLUktcGVRcVdBWW1MSnN0RkhUbW5MMHhEb2FRRVZ5UWlKNG5RNVhtQXpWNEFlUVlrcFJ3VW1CR2JtMkRxZ3c1b2pR0gGfAUFVX3lxTE1Lanc2WlZwaTY4emNfQjVNbzVrMmw3S3V1OTJxYjU4SE4wbGpHQ25FMHQ3MTlRMWU2WDYtUFQwYlh2WnBrMmNJOElWUDZ1X1JxT01wSlg2cUU5bnNmUllOQm81R2JSVDh3Z2ttQlZsakI1T21XdjY2TndHbWVZa1UzbENTSExOOHdYd3ZEaERlNFpGQnlseUNKakt1a3lYTQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "ICE fires officer who fatally shot man in Maine",
+        "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
+        "outlets": 2,
+        "published": "2026-12-23T14:13:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html"
+          }
+        ]
+      },
+      {
+        "headline": "Taliban provide DNA confirming death of missing Afghan American contractor",
+        "summary": "The Taliban provided DNA confirming that Mahmood Habibi, an Afghan American contractor missing for more than four years after being detained in 2022, has died.",
+        "outlets": 2,
+        "published": "2026-12-23T17:07:29+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "India condemns Pakistani airstrikes on Afghanistan as persistent acts of aggression",
+        "summary": "The Ministry of External Affairs condemned Pakistan's airstrikes on residential areas in Afghanistan, calling them part of a persistent series of heinous acts of aggression.",
+        "outlets": 4,
+        "published": "2026-12-23T15:32:48+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/india-condemns-pakistan-airstrikes-on-afghanistan-persistent-series-of-heinous-acts-of-aggression-101798039584365.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/persistent-series-of-heinous-acts-of-aggression-india-condemns-pakistan-airstrikes-on-afghan-territory/articleshow/136987924.cms"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458#publisher=newsstand"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/heinous-acts-of-aggression-india-condemns-pakistans-airstrikes-on-afghanistan-calls-for-respect-for-kabuls-sovereignty/articleshow/136987978.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Rajya Sabha passes anti-doping bill with prison terms for smuggling",
+        "summary": "The Rajya Sabha passed an anti-doping bill prescribing five to 10 years in prison for smuggling prohibited substances to minors, while exempting athletes from criminal action.",
+        "outlets": 3,
+        "published": "2026-12-23T17:29:57+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/anti-doping-bill-passed-in-rajya-sabha-union-minister-mansukh-mandaviya-says-no-criminal-action-against-athletes-101798046769708.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/no-criminal-action-against-athletes-anti-doping-bill-passed-as-sports-minister-mansukh-mandaviya-targets-doping-suppliers/articleshow/136990981.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Proposed GST amendments aim to ease business compliance and curtail litigation",
+        "summary": "Finance Minister Nirmala Sitharaman said proposed GST bills will reduce compliance costs, abolish certain tax notices, remove arrest powers of tax officers, and raise the prosecution threshold.",
+        "outlets": 2,
+        "published": "2026-12-23T17:16:07+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/gst-process-reforms-to-lower-compliance-costs-cut-litigation-says-sitharaman-11798035996378.html"
+          }
+        ]
+      },
+      {
+        "headline": "Nirav Modi's sister turns approver in Punjab National Bank fraud case",
+        "summary": "A court granted a pardon to Nirav Modi's sister after she turned approver against him in the Punjab National Bank fraud case.",
+        "outlets": 1,
+        "published": "2026-12-23T17:44:00+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/law-news/story/pnb-fraud-case-purvi-modi-pardon-approver-nirav-modi-cbi-3067761-2026-12-23?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "ED raids singer Gippy Grewal, Punjab CM Bhagwant Mann's in-laws in forex case",
+        "summary": "ED raids singer Gippy Grewal Punjab CM Bhagwant Manns inlaws in forex case",
+        "outlets": 3,
+        "published": "2026-12-23T16:59:03+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/gippy-grewal-ed-search-bhagwant-mann-relative-australia-property-fema-case-3067743-2026-12-23?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/ed-raids-punjab-cm-bhagwant-manns-in-laws-actor-singer-gippy-grewal-in-foreign-exchange-violation-case/articleshow/136976113.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/punjab/ed-conducted-raids-at-premises-of-cm-manns-father-in-law-aap/article71848195.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Income Tax Dept urges taxpayers to disclose foreign assets by 31 December: Here's what FAST-DS 2026 scheme offers",
+        "summary": "The Income Tax Department has urged eligible taxpayers to disclose previously unreported foreign assets and income under FAST-DS 2026 by 31 December. The scheme offers a one-time disclosure window with prescribed reliefs and immunities, subject to conditions.",
+        "outlets": 1,
+        "published": "2026-12-23T15:01:16+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/income-tax-dept-urges-taxpayers-to-disclose-foreign-assets-by-31-december-heres-what-the-fast-ds-2026-scheme-offers-11798035377558.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Hezbollah supporters escalate protests in Beirut over government disarmament push",
+        "summary": "Protests by Hezbollah supporters entered their fourth week, bringing Beirut to a near standstill as the Lebanese government attempts to disarm the group without igniting conflict.",
+        "outlets": 3,
+        "published": "2026-12-23T17:33:34+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+        "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+        "outlets": 3,
+        "published": "2026-12-23T15:52:23+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "China investigates three mysterious MERS cases in northwestern region",
+        "summary": "Health officials in China are investigating three cases of Middle East Respiratory Syndrome in the country's northwest that resulted in one death and two hospitalizations.",
+        "outlets": 2,
+        "published": "2026-12-23T17:41:10+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+          },
+          {
+            "source": "Health Policy Watch",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFNRRWhFOEI2WlBnZnJBYnlyZDNnV2tZN2ZMaTh3SDJ4QkM5R1ZwSExrTkZrWjVDWWIxM0d2bmZWc21pQm5IdVR5QWJ2RU9YeXYwNERQV015aUItblRQNkVpb0RjZ29GSVBSclVmMzR5ODhidkx2WG5DcVdBTDRBWWg1SUlhTGl2a3FyMFNGRzBoZW40Tm5nOTUyVlpyT2MxVldZV1RTZURySzdu?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Finland shoots down unmanned airborne object crossing border from Russia",
+        "summary": "Finnish authorities shot down an unmanned aircraft or missile after it crossed the eastern border, though officials declined to confirm whether it was fired from Russia.",
+        "outlets": 1,
+        "published": "2026-12-23T16:54:36+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "China weighs rare earth export ban following United States chip curbs",
+        "summary": "China is reportedly considering restricting rare earth exports in response to United States congressional legislation tightening export controls on artificial intelligence chips.",
+        "outlets": 6,
+        "published": "2026-12-23T17:14:53+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/international-business/large-scale-trade-war-why-trump-has-warned-us-firms-on-chip-sales-ban-to-china/articleshow/136987342.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Federal Reserve's preferred inflation gauge rose 3.8 percent in November",
+        "summary": "The Personal Consumption Expenditures price index showed consumer prices climbed 3.8 percent from a year earlier, exceeding the Federal Reserve's target and bolstering rate hike expectations.",
+        "outlets": 3,
+        "published": "2026-12-23T15:38:28+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/pce-inflation-measurement-accelerates-likelihood-of-january-rate-hike/"
+          }
+        ]
+      },
+      {
+        "headline": "SpaceX achieves historic double catch of Starship booster and spacecraft",
+        "summary": "SpaceX recovered both the Starship booster and spacecraft for reuse for the first time during a test flight in Texas, achieving a major milestone in rocketry.",
+        "outlets": 3,
+        "published": "2026-12-23T16:38:25+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/video/139144349/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+          }
+        ]
+      },
+      {
+        "headline": "Klarna agrees to pay 16 million dollar settlement to FTC",
+        "summary": "Buy-now-pay-later firm Klarna agreed to pay $16 million to settle Federal Trade Commission claims that its buyer-protection advertising misled consumers regarding purchase exclusions.",
+        "outlets": 1,
+        "published": "2026-12-23T16:51:23+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/us-shoppers-were-told-that-buying-through-klarna-came-with-buyer-protection-but-regulators-say-thousands-could-not-get-refunds-the-company-has-agreed-to-a-16-million-settlement-over-the-claims/articleshow/136988629.cms"
+          }
+        ]
+      }
+    ]
+  }
+}
