@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T17:45:58+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US and China agree to extend trade truce by six months",
+        "summary": "The United States and China agreed to extend their trade truce by six months as Donald Trump considers tighter restrictions on chips.",
+        "outlets": 5,
+        "published": "2026-12-24T17:06:59+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/uschina-trade-truce-what-it-means-for-ai-chip-exports-rare-earth-supplies-and-tariffs-and-why-fresh-tensions-persist-11798077343543.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+          }
+        ],
+        "why": "Eases immediate trade tensions between the world's two largest economies."
+      },
+      {
+        "headline": "Two Indian sailors missing after projectile strikes tanker in Gulf of Oman",
+        "summary": "India expressed grave concern after a projectile struck a tanker off Oman, leaving two Indian crew members missing while eleven others were evacuated or treated.",
+        "outlets": 6,
+        "published": "2026-12-24T16:50:52+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast/article71853757.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/oil-tanker-hit-by-projectile-off-oman-coast-2-indian-seafarers-missing-mea-condemns-attack/articleshow/137016832.cms"
+          }
+        ],
+        "why": "Directly affects safety of Indian seafarers in vital Middle Eastern shipping corridors."
+      },
+      {
+        "headline": "Lok Sabha passes bills curbing GST arrest powers and simplifying rules",
+        "summary": "The Lok Sabha passed three GST Bills removing tax officials' power to arrest, raising the prosecution ceiling, and simplifying compliance.",
+        "outlets": 5,
+        "published": "2026-12-24T17:01:32+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/lok-sabha-passes-3-gst-bills-scraps-tax-officers-arrest-powers-12508399#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/gst-amendments-what-changes-for-businesses-no-arrest-powers-for-tax-officers-to-penalty-cuts-top-10-points/articleshow/137018616.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-101798109925539.html"
+          }
+        ],
+        "why": "Substantially eases tax compliance and eliminates arrest risks for businesses in India."
+      },
+      {
+        "headline": "Ukraine and Russia allege ceasefire violations during two-day holiday truce",
+        "summary": "Ukraine and Russia both alleged ceasefire violations during the first of three 48-hour holiday truces, though the agreement broadly appeared to hold.",
+        "outlets": 9,
+        "published": "2026-12-24T14:02:15+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          }
+        ],
+        "why": "Marks the first temporary pause in fighting despite ongoing accusations from both sides."
+      },
+      {
+        "headline": "Trump signs sweeping farm bill expanding federal ethanol support",
+        "summary": "Donald Trump signed a five-year farm bill aimed at expanding corn-derived ethanol use and bolstering the federal safety net while delaying food assistance cuts.",
+        "outlets": 4,
+        "published": "2026-12-24T13:49:53+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+          }
+        ],
+        "why": "Sets United States agricultural subsidies, bioenergy mandates, and federal nutritional assistance policy."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Judge pauses Trump administration effort to deport Somali refugees",
+        "summary": "Judge Myong J. Joun issued a temporary ruling barring the Trump administration from deporting at least 4,400 Somali refugees pending a legal challenge.",
+        "outlets": 4,
+        "published": "2026-12-24T00:05:57+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/judge-pauses-administrations-efforts-deport-somali-refugees/story?id=139151769"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
+          }
+        ]
+      },
+      {
+        "headline": "US consumer inflation gauge rose 3.8 percent in November",
+        "summary": "The Personal Consumption Expenditures price index rose 3.8 percent from a year earlier in November, maintaining pressure on consumers.",
+        "outlets": 1,
+        "published": "2026-12-24T17:34:55+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+          }
+        ]
+      },
+      {
+        "headline": "Severe winter storm disrupts holiday travel across central and eastern US",
+        "summary": "A powerful winter storm brought snow, rain, and strong winds to central and eastern regions, delaying tens of thousands of holiday flights.",
+        "outlets": 6,
+        "published": "2026-12-24T16:56:34+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/winter-storm-snarls-us-holiday-travel-as-east-braces-for-floods-11798056734750.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+          }
+        ]
+      },
+      {
+        "headline": "Trump administration to scrap rules around preventing methane emissions",
+        "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing…",
+        "outlets": 1,
+        "published": "2026-12-24T13:00:25+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules"
+          }
+        ]
+      },
+      {
+        "headline": "Trump administration sends over 200 deportees to Central African Republic",
+        "summary": "Internal government documents revealed the Trump administration has sent more than 200 deportees to the Central African Republic.",
+        "outlets": 1,
+        "published": "2026-12-24T15:25:00+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
+          }
+        ]
+      },
+      {
+        "headline": "NASA astronauts begin emergency spacewalk to repair space station cooling system",
+        "summary": "Nasa astronauts Anil Menon and Joshua Kutryk began an emergency spacewalk to prepare for a cooling pump replacement on the space station.",
+        "outlets": 4,
+        "published": "2026-12-24T17:27:00+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/science/watch-indian-origin-astronaut-anil-menon-canadian-colleague-begin-emergency-spacewalk-to-repair-iss-cooling-system/articleshow/137022544.cms"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/video/139170557/"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+          },
+          {
+            "source": "Press Trust of India",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeldwZklGYV94eUN6b2M1cWtsekxNd09VM3VNZlFmc1R5ek80QkRscERrQ2E0RTdiUmM4MGp3NWpNT0pmY2p5Nk9EWkFGSHFmajFLU3lyMHl3bHNDMTBKTU5oRTRSZ2Q0a245ck1GdVpPMXc2c1c4T0JDdm4xZzA2b0o5b3V4c1NqUmxTdzdfeTlZMnRUUENIWXRYdXY3SlN4MEFzdjc2ay1NUEs2SlZUNWZZVDVFX2ZOeU1HZlhocVF5d29aNElR?oc=5"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Dense fog triggers red alert and cancels 70 flights in Delhi",
+        "summary": "A red alert was issued in Delhi after dense fog caused zero visibility, disrupting road traffic and forcing at least 70 flight cancellations.",
+        "outlets": 3,
+        "published": "2026-12-24T17:16:52+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/delhi-fog-70-flights-cancelled-16-delayed-at-igi-airport-as-dense-fog-disrupts-operations-11798088914620.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delhi-fog-live-updates-red-alert-orange-imd-ncr-visibility-delhi-fog-flight-delays-today-igi-airport-december-24-101798083132359.html"
+          }
+        ]
+      },
+      {
+        "headline": "India-France Rafale deal: Hyderabad may get final assembly line for 96 Made-in-India fighter jets, report says",
+        "summary": "Under the proposed agreement, the IAF will acquire 114 fighters in an enhanced Rafale F4* configuration.",
+        "outlets": 1,
+        "published": "2026-12-24T17:24:56+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/indiafrance-rafale-deal-hyderabad-may-get-final-assembly-line-for-96-made-in-india-fighter-jets-report-says-11798128043467.html"
+          }
+        ]
+      },
+      {
+        "headline": "Centre raises job guarantee to 175 days in drought-hit areas",
+        "summary": "The Centre raised the annual employment guarantee to 175 days for eligible households in notified drought-affected areas across five states.",
+        "outlets": 2,
+        "published": "2026-12-24T17:32:09+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/droughthit-rural-households-get-50-extra-days-of-work-11798113485339.html"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh heightens security as Sheikh Hasina vows return from India",
+        "summary": "Bangladesh tightened security after exiled former leader Sheikh Hasina vowed to return, though her spokesperson later denied the planned date.",
+        "outlets": 7,
+        "published": "2026-12-24T13:11:49+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-return-spokesperson-disputes-december-26-plan-3068329-2026-12-24?utm_source=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+          }
+        ]
+      },
+      {
+        "headline": "Nirav Modi's sister turns approver in Punjab National Bank fraud cases",
+        "summary": "A Mumbai court granted a pardon to Nirav Modi's sister Purvi Mehta, allowing her to turn approver in two Punjab National Bank fraud cases.",
+        "outlets": 1,
+        "published": "2026-12-24T13:37:16+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/who-is-purvi-modi-nirav-modi-s-sister-gets-pardon-turns-cbi-approver-in-2-pnb-fraud-cases-11798117155526.html"
+          }
+        ]
+      },
+      {
+        "headline": "Cabinet clears 21,500 crore rupee highway and railway projects",
+        "summary": "The Union cabinet cleared railway lines in Odisha and the six-laning of the Hyderabad–Vijayawada highway under a 21,500 crore rupee infrastructure package.",
+        "outlets": 1,
+        "published": "2026-12-24T14:42:05+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/union-cabinet-clears-21-500-crore-rail-highway-projects-11798116786404.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with officials warning the death toll may rise.",
+        "outlets": 8,
+        "published": "2026-12-24T15:31:12+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district/articleshow/137008173.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Turkiye begins transfer of Russian S-400 missile systems",
+        "summary": "Turkiye began transferring its Russian S-400 missile systems as part of efforts to lift United States sanctions and rejoin the F-35 fighter program.",
+        "outlets": 1,
+        "published": "2026-12-24T11:43:44+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Rescuers save 26 trapped miners after flood in Bolivian gold mine",
+        "summary": "Military divers rescued 26 miners trapped for two days after river flooding blocked a gold mine in northern Bolivia, leaving one dead.",
+        "outlets": 2,
+        "published": "2026-12-24T15:23:55+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "European Union and Israel agree to reset diplomatic ties",
+        "summary": "The European Union and Israel agreed to reset bilateral ties that had sharply deteriorated under former prime minister Benjamin Netanyahu.",
+        "outlets": 2,
+        "published": "2026-12-24T13:00:19+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Dutch court orders Meta to halt smart glasses sales over privacy",
+        "summary": "A Dutch court ordered Meta to halt sales of its smart glasses after finding the devices enable covert filming without adequate privacy safeguards.",
+        "outlets": 5,
+        "published": "2026-12-24T17:00:29+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+          }
+        ]
+      },
+      {
+        "headline": "Singapore to charge data center firm Megaspeed over Nvidia chip smuggling",
+        "summary": "Singapore will file criminal charges against data center company Megaspeed amid investigations by American authorities into suspected Nvidia chip smuggling to China.",
+        "outlets": 2,
+        "published": "2026-12-24T16:45:13+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+          }
+        ]
+      },
+      {
+        "headline": "India opens consultation to frame national artificial intelligence regulations",
+        "summary": "India launched a consultation paper on artificial intelligence regulations, proposing an AI Safety Institute and user safety rules with comments open until January 31.",
+        "outlets": 4,
+        "published": "2026-12-24T17:39:06+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india-proposes-oversight-ai-models-safety-framework-agents-meity-11798127579089.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/corporate-policies-not-above-constitution-govt-says-big-tech-must-comply-with-law-of-land-101798131826422.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/citizens-must-get-a-voice-it-minister-ashwini-vaishnaw-on-draft-paper-to-curb-online-harms-12510101#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/government-begins-consultation-to-frame-ai-regulations-in-india-seeks-public-comments-by-january-31/articleshow/137022295.cms"
+          }
+        ]
+      },
+      {
+        "headline": "SpaceX slows Starlink satellite speeds in Ukraine over military drone use",
+        "summary": "SpaceX defended restricting Starlink satellite speeds in Ukraine, stating that extensive unauthorized drone warfare operations breached its peaceful use terms.",
+        "outlets": 5,
+        "published": "2026-12-24T14:36:36+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ]
+  }
+}
