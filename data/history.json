@@ -1334,5 +1334,15 @@
     "currency": "USD",
     "status": "error",
     "error": "IndexError: list index out of range"
+  },
+  {
+    "checked_at": "2026-12-27T18:18:18Z",
+    "weekend_start": "2027-01-01",
+    "weekend_end": "2027-01-03",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "error",
+    "error": "AttributeError: 'NoneType' object has no attribute 'text'"
   }
 ]
