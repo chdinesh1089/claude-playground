@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T17:23:17+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+        "outlets": 8,
+        "published": "2026-12-27T16:27:08+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+          }
+        ],
+        "why": "Major escalation in Middle East conflict affecting global security and energy markets."
+      },
+      {
+        "headline": "Ousted Bangladesh PM Sheikh Hasina faces immediate arrest upon return",
+        "summary": "Bangladesh's chief prosecutor warned that ousted prime minister Sheikh Hasina would be arrested immediately if she crosses the border from India on Monday.",
+        "outlets": 9,
+        "published": "2026-12-27T07:15:17+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/world/video/sheikh-hasinas-planned-return-to-bangladesh-via-petrapole-benapole-border-crossing-ytvd-3069699-2026-12-27?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bangladesh-sends-fresh-request-to-india-for-sheikh-hasinas-extradition-amid-return-row/articleshow/137087285.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/truck-movement-at-india-bangladesh-border-in-petrapole-halted-day-before-sheikh-hasina-proposed-return-101798377224169.html"
+          }
+        ]
+      },
+      {
+        "headline": "At least 21 killed in stadium crush before French rapper's Cameroon show",
+        "summary": "At least 21 people were killed and 31 others injured in a crush at a stadium in Cameroon as fans queued to enter a concert venue.",
+        "outlets": 8,
+        "published": "2026-12-27T16:48:23+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Major international tragedy involving significant loss of life at a public event."
+      },
+      {
+        "headline": "Srinagar sees heaviest single-day snowfall in over a decade",
+        "summary": "All flights to and from Srinagar International Airport were cancelled and highway traffic halted after Kashmir recorded its heaviest single-day snowfall in ten years.",
+        "outlets": 2,
+        "published": "2026-12-27T10:29:33+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/video-roads-shut-flights-cancelled-but-a-kashmiri-wedding-goes-on-in-snow-12518866#publisher=newsstand"
+          }
+        ],
+        "why": "Severe weather disruption affecting transport and daily life in Kashmir."
+      },
+      {
+        "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+        "summary": "Demonstrations against Prime Minister Gadi Eisenkot's government turned violent as right-wing protesters clashed with police and chanted anti-Arab slogans.",
+        "outlets": 7,
+        "published": "2026-12-27T07:17:21+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+          }
+        ],
+        "why": "Highlights severe domestic political instability in Israel under new leadership."
+      }
+    ],
+    "us": [
+      {
+        "headline": "US lawmakers warn Trump against military action in Cuba",
+        "summary": "Lawmakers from both parties cautioned the Trump administration against conducting a potential military operation targeting Cuba without congressional approval.",
+        "outlets": 5,
+        "published": "2026-12-27T17:15:22+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "US Navy warship spotted near Cuba",
+        "summary": "The Pentagon stated that the U.S. is conducting training events in the area as tensions with Cuba escalate.",
+        "outlets": 3,
+        "published": "2026-12-27T17:02:31+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/warship-spotted-off-cuba-tanker-planes-land-in-florida-is-us-preparing-for-military-action-against-the-island-nation-11798335016933.html"
+          }
+        ]
+      },
+      {
+        "headline": "Potential nor'easter could cause holiday travel headaches",
+        "summary": "A powerful nor'easter threatens to bring heavy rain and flooding to the East Coast, while the West Coast faces rain and snow.",
+        "outlets": 3,
+        "published": "2026-12-27T16:17:37+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/noreaster-on-the-east-coast-series-of-pacific-storms-on-the-west-force-americans-to-gear-up-for-holiday-travel-chaos-11798334531918.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html"
+          }
+        ]
+      },
+      {
+        "headline": "US midterm results trigger gun-buying spree and sales jump",
+        "summary": "Firearm and ammunition demand rose sharply following the 2026 midterm elections amid concerns over potential gun-control measures.",
+        "outlets": 1,
+        "published": "2026-12-27T10:54:02+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-midterm-results-trigger-gun-buying-spree-why-americans-are-stocking-up-on-firearms-ammunition-as-sales-jump-29-11798366362231.html"
+          }
+        ]
+      },
+      {
+        "headline": "Maryland lost thousands of residents to Pennsylvania in migration shift",
+        "summary": "Maryland recorded a net migration loss of approximately 5,600 people to Pennsylvania in 2024 as families sought affordable housing.",
+        "outlets": 1,
+        "published": "2026-12-27T16:39:42+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/more-marylanders-are-moving-to-pennsylvania-for-cheaper-homes-lower-taxes-and-more-space-the-state-lost-5600-residents-to-its-neighbour-in-2024-raising-concerns-over-tax-revenue-and-local-businesses/articleshow/137086635.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Outgoing Michigan governor reflects on 2020 kidnap plot",
+        "summary": "Outgoing Michigan Governor Gretchen Whitmer stated in an interview that she would like to meet the men who plotted to kidnap her.",
+        "outlets": 1,
+        "published": "2026-12-27T16:55:38+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Cricketer Mohammed Shami gets general secretary post in RLD",
+        "summary": "Cricketer Mohammed Shami joined the Rashtriya Lok Dal and received a general secretary position ahead of the Uttar Pradesh assembly polls.",
+        "outlets": 6,
+        "published": "2026-12-27T09:54:22+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/mohammed-shami-joins-rashtriya-lok-dal-after-retirement-from-test-cricket-time-for-a-fresh-start-watch-11798364731562.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/mohammed-shami-appointed-rld-national-general-secretary-by-party-chief-jayant-chaudhary-ahead-of-2027-up-assembly-polls/articleshow/137081841.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/rld-appoints-mohammad-shami-national-general-secretary-hours-after-joining-party-ahead-of-2027-up-polls/articleshow/137081682.cms"
+          }
+        ]
+      },
+      {
+        "headline": "10 killed after Tirupati pilgrims’ SUV crashes into divider on Bengaluru–Mysuru highway",
+        "summary": "Eight-year-old Parikshit is now the sole survivor and continues to battle for his life",
+        "outlets": 2,
+        "published": "2026-12-27T16:07:15+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/9-pilgrims-including-2-children-killed-in-suv-crash-on-bengaluru-mysuru-highway-101798337931074.html"
+          }
+        ]
+      },
+      {
+        "headline": "RTI activist shot dead while returning from gym in Delhi",
+        "summary": "RTI activist Shambhu Jha was shot dead by three bike-borne men while returning home from the gym in Delhi.",
+        "outlets": 3,
+        "published": "2026-12-27T15:03:55+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/rti-activist-shot-dead-while-returning-from-gym-by-bike-borne-men-in-delhi-12517864#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/cities/delhi/story/delhi-dwarka-shooting-three-gunmen-kill-shambhu-jha-after-gym-visit-3069555-2026-12-27?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-rti-activist-shot-dead-by-3-assailants-while-returning-from-gym-in-dwarka-police-link-construction-dispute-angle/articleshow/137081366.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Indian Railways proposes fine for blanket theft after linen loss",
+        "summary": "Proposed amendments to the Railways Act introduced a penalty for blanket theft and property damage following the disappearance of millions of linen items.",
+        "outlets": 2,
+        "published": "2026-12-27T14:48:26+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/indian-railways-new-bill-proposes-2-000-fine-for-blanket-theft-after-1-27-cr-linen-items-go-missing-what-it-proposes-11798377567885.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-101798289431468.html"
+          }
+        ]
+      },
+      {
+        "headline": "Meghalaya CM demands identification of those responsible for coal mine blast",
+        "summary": "The Meghalaya Chief Minister called for accountability after a blast in an illegal coal mine claimed at least 12 lives.",
+        "outlets": 2,
+        "published": "2026-12-27T17:12:04+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/meghalaya-coal-mine-blast-ndrf-warns-of-possible-toxic-gases-inside-rat-hole-mine-says-rescue-teams-exercising-extreme-caution-101798364689430.html"
+          }
+        ]
+      },
+      {
+        "headline": "Scene cut from Bollywood blockbuster King after nationalist protests",
+        "summary": "A fight sequence featuring women dressed as Goddess Durga was removed from the Shah Rukh Khan film King following protests from Hindu groups.",
+        "outlets": 2,
+        "published": "2026-12-27T14:46:18+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/shoes-thrown-shows-halted-as-hindu-group-protests-king-screening-in-assam-12518771#publisher=newsstand"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Russian attacks kill 12 in Ukraine amid drone incursions",
+        "summary": "Russian aerial strikes killed 12 people in Ukraine while European nations reported various drone crashes and border incursions.",
+        "outlets": 4,
+        "published": "2026-12-27T16:42:46+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
+          },
+          {
+            "source": "The Hill",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+        "summary": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
+        "outlets": 3,
+        "published": "2026-12-26T16:15:23+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanBfWWlKT0hqWkNQRXpsaEZCSmZSbUlGQnVsWUdJRlU4WUpEOGZiWmx1U1JXanhHVDA3OU40bUwxYjN0QXZHWTVBQUx1SU96anlPVlZ5QlhqSl9QZDRnM0lZVllBN2ptOEdzZ0t3eVZ1NjV3WVBEOUlTUUpLZEFFN2t2RG1OdnlkdDU1aE5uLS0yVUVtNUpUSVZfV2FDOWpSOFY0SlgzZmhuYnVZ0gGyAUFVX3lxTE15SWYxS1Q4TTZnYl80Qzd6YUhfSFltWDdoVUlrQ0VTU2VJSXpiZmNtbzNIUjFUTlc2MjBGaWUwZGJGNTBFbTlySV84YjRiX25uakFyWDNlYVRVZTJzR0pEN25WZ1BCeklCOWtsZl9fbE9zb0xBVlJGMmRNLVVKeW1xLW5GbHlLdVVEMXR1RW1ERDhMdzZqOTRRcm5ZUnVXQmJhNEwwQzFXcFkwUlVUTXd3aHc?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Boko Haram kills 56 Chad soldiers near Niger border",
+        "summary": "Boko Haram fighters killed 56 Chad soldiers in an attack in the Lake Chad region amid a resurgence of jihadist violence.",
+        "outlets": 2,
+        "published": "2026-12-26T15:19:58+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          }
+        ]
+      },
+      {
+        "headline": "Serbia votes in presidential election amid student-led reforms",
+        "summary": "Voters in Serbia cast ballots in a presidential election as student movements sought to alter the country's political power structure.",
+        "outlets": 2,
+        "published": "2026-12-27T16:10:01+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "UK telecom giant Vodafone hit by cyberattack affecting customers",
+        "summary": "Vodafone confirmed a cyberattack that compromised limited information belonging to fewer than 25,000 customers.",
+        "outlets": 3,
+        "published": "2026-12-27T15:47:55+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/uks-biggest-telecom-company-vodafone-hit-by-cyberattack-around-25000-people-affected-company-says-our-investigation-confirmed-that-an-/articleshow/137085835.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/articleshow/137085562.cms"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+          }
+        ]
+      },
+      {
+        "headline": "Mumbai-based Saraswat Bank suspends digital services after cyber incident",
+        "summary": "Saraswat Bank temporarily put its digital channels, internet banking, and website on hold following a cyber security scare.",
+        "outlets": 3,
+        "published": "2026-12-27T12:09:10+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/mumbai-based-saraswat-bank-temporarily-suspends-banking-services-after-cyber-incident-101798361927568.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms"
+          },
+          {
+            "source": "Inshorts",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFZlY2VuLVh0SVBRTnh2WXpLN2FtaGtTeUZiTUhFVkNCSkVQOHItLWpaakxmSE41YUhuZU9JYXlkakdkeHFFQXZMSExiTnUta3VDUnVoaVhiWFFHcWM0YWg4dHU4NlBRYlZzSzlQSWVKV052bFE0cFhBemtwUXJxdjR2VWtlZXgtTmg1OUdNUnc3MFg5bENEamFBVHF6SXPSAaQBQVVfeXFMTkpyQVBNanhjSmFQMm53N1RncUJQRVFablVlbnk5UWhlMndEZGdCQ3dUTWd6OWZYcVRaeWFYY1laaUwyZDVFUk05dGo0V25GWDY5dGJzMVNHM2tZZURxYXlMNmZPYVVrbzk2VVo5cGp1UUQyTTdGbmdEajE4QW5vR2ZxQkRGZUotZUcwOV9QZnY3RUlnSkppVXBVenRVUXJhRVhpenY?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Pune couple arrested in multi-crore bank cyber fraud case",
+        "summary": "A Pune couple was arrested in connection with a 93-crore cyber fraud case involving the Bank of Maharashtra.",
+        "outlets": 3,
+        "published": "2026-12-27T09:26:43+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-pune-couple-arrested-rs-92-54-crore-case-3069434-2026-12-27?utm_source=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/first-arrest-in-bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-couple-held-cash-bank-cards-seized-11798350011715.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-101798348960810.html"
+          }
+        ]
+      },
+      {
+        "headline": "Over 50 Chinese Payment Companies Targeted By AI-Driven Cyber Attacks: Report",
+        "summary": "The attackers exploited weaknesses in companies' internal management systems, changed the codes and sent transfer orders to banks, the outlet said.",
+        "outlets": 1,
+        "published": "2026-12-27T16:38:59+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/over-50-chinese-payment-companies-targeted-by-ai-driven-cyber-attacks-12518848#publisher=newsstand"
+          }
+        ]
+      }
+    ]
+  }
+}
