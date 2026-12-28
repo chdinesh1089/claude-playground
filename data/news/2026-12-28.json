@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T21:30:49+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US launches military strikes on Cuban shipyard as tensions escalate",
+        "summary": "President Donald Trump justified US airstrikes on a Cuban naval shipyard, prompting Cuba to sever diplomatic ties, condemn the attack, and vow to respond forcefully to further strikes.",
+        "outlets": 9,
+        "published": "2026-12-28T21:26:21+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+          }
+        ],
+        "why": "Major US military escalation in the Western Hemisphere sparking global tensions and controversy."
+      },
+      {
+        "headline": "Six injured in targeted shooting at Sikh temple in California",
+        "summary": "Authorities in French Camp, California, reported six people were injured in an isolated, targeted attack at a Sikh temple, with no ongoing threat to public safety.",
+        "outlets": 3,
+        "published": "2026-12-28T20:28:00+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Deposed leader Sheikh Hasina denied entry into Bangladesh from India",
+        "summary": "Deposed prime minister Sheikh Hasina was turned back at the border while attempting to return from India to Bangladesh, vowing to try again despite facing a death sentence.",
+        "outlets": 8,
+        "published": "2026-12-28T17:47:38+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-return-bangladesh-india-latest-news-petrapolebenapole-101798442198464.html"
+          }
+        ],
+        "why": "Critical regional crisis directly affecting India's border security and diplomatic relations with Bangladesh."
+      },
+      {
+        "headline": "Trump allows bill restricting advanced AI chip exports to become law",
+        "summary": "President Donald Trump announced he will not sign legislation limiting China's access to advanced AI chips, but will allow the measure to become law without his signature.",
+        "outlets": 7,
+        "published": "2026-12-28T16:41:14+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+          }
+        ],
+        "why": "Major shift in US technology policy impacting global semiconductor trade and China relations."
+      },
+      {
+        "headline": "Putin confirms Russian missile crossed into Finland, blaming technical fault",
+        "summary": "Russian President Vladimir Putin confirmed a Russian missile entered Finnish airspace before being shot down by Finnish fighter jets, attributing the incursion to a technical fault.",
+        "outlets": 6,
+        "published": "2026-12-28T20:20:33+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-12523825#publisher=newsstand"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/europe/putin-admits-russian-missile-entered-finlands-airspace-blames-technical-fault-in-call-with-stubb/articleshow/137118407.cms"
+          }
+        ],
+        "why": "Rare military airspace violation into a NATO member state deepening European security anxieties."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Deadly bomb cyclone nor'easter batters East Coast, knocking out power",
+        "summary": "A powerful nor'easter storm battered the East Coast with heavy rain, snow, and winds, leaving multiple people dead and cutting electricity to over half a million customers.",
+        "outlets": 5,
+        "published": "2026-12-28T20:31:36+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/storm-slamming-us-northeast-upends-travel-knocks-out-power-11798490121535.html"
+          }
+        ]
+      },
+      {
+        "headline": "Trump suggests Taiwan is part of China, hinting at policy shift",
+        "summary": "President Donald Trump stated twice that Taiwan is a part of China, challenging decades of established United States policy regarding the democratic island.",
+        "outlets": 1,
+        "published": "2026-12-28T21:29:53+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+          }
+        ]
+      },
+      {
+        "headline": "Trump plans executive order banning money transfers to Somalia",
+        "summary": "Donald Trump announced plans to ban remittances from the United States to Somalia through an executive order, alleging the funds could reach criminals and terrorist organizations.",
+        "outlets": 1,
+        "published": "2026-12-28T17:19:25+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/trump-plans-to-ban-money-transfers-from-us-to-somalia-says-cash-is-reaching-terrorists-and-criminals-11798477444082.html"
+          }
+        ]
+      },
+      {
+        "headline": "Texas Senate Republicans debate strategy ahead of Democratic takeover",
+        "summary": "Republicans in the Texas Senate are debating whether to pursue bipartisanship or legislative blockades before Democrats assume power in the state legislature next month.",
+        "outlets": 1,
+        "published": "2026-12-28T20:14:31+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html"
+          }
+        ]
+      },
+      {
+        "headline": "Trump labels Federal Reserve America's biggest enemy over rate hikes",
+        "summary": "President Donald Trump claimed the Federal Reserve is the biggest danger to the United States, as Wall Street largely ignored his attacks and Democrats vowed opposition.",
+        "outlets": 2,
+        "published": "2026-12-28T20:59:00+00:00",
+        "links": [
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+          },
+          {
+            "source": "The Hill",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Trump signs law increasing benefits for medically retired combat veterans",
+        "summary": "President Donald Trump signed legislation boosting compensation, mental health services, and caregiver programs for medically retired military veterans with combat-related injuries.",
+        "outlets": 1,
+        "published": "2026-12-28T18:50:40+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Kashmir avalanche death toll rises to 16 after extreme snowfall",
+        "summary": "Extreme snowfall triggering avalanches and rockfalls in Kashmir killed at least 16 people, including four confirmed dead soldiers.",
+        "outlets": 4,
+        "published": "2026-12-28T21:21:15+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/kashmir-avalanches-death-toll-four-indian-army-soldiers-killed-in-kupwara-3070506-2026-12-29?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bodies-of-4-soldiers-killed-in-avalanche-found-kashmir-death-toll-rises-to-18/articleshow/137120796.cms"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+          }
+        ]
+      },
+      {
+        "headline": "Seven Naga civil society members killed in Manipur ambush",
+        "summary": "Seven representatives from Tangkhul Naga civil society groups were killed and two injured in an ambush in Manipur's Kamjong district.",
+        "outlets": 3,
+        "published": "2026-12-28T17:52:23+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/7-from-naga-community-killed-in-ambush-in-manipurs-kamjong-2-injured-12523578#publisher=newsstand"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/manipur-violence-7-naga-people-killed-1-injured-in-suspected-militant-attack-in-kamjong/articleshow/137117761.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/7-killed-in-gunfire-in-manipur-s-kamjong-district-says-police-official-101798471194134.html"
+          }
+        ]
+      },
+      {
+        "headline": "Pranav V wins World Rapid Championship, dethroning Magnus Carlsen",
+        "summary": "Indian Grandmaster Pranav V scored 10 points across 13 rounds to dethrone Magnus Carlsen and become the first Indian since Viswanathan Anand to win the title.",
+        "outlets": 3,
+        "published": "2026-12-28T16:47:51+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/sports/other-sports/story/chess-world-rapid-championship-pranav-v-title-pragg-magnus-carlsen-3070420-2026-12-28?utm_source=rss"
+          },
+          {
+            "source": "Chess.com",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXU3ZHlYZWdUa3A0RXRkZ2ZiZUVSdGxzNFJ0eE9mSDlnd1A1THhQRjNsTDlEbEVTZFZXXzdOcWg4cUZwZ3NvdzBraTUtcnFSejBpZ1dfWlJxNzEyUWpSSS1FcEZlc1M2NVNncXMxMExrMWc1YTlfRFl2cFRIUE5fT0MwTVNEX1pjeHF2UVJxcDJTbzZZU1o2TmVtMkY?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Rajya Sabha passes Railways Amendment Bill for passenger safety",
+        "summary": "Railway Minister Ashwini Vaishnaw said the legislation aims to finance new transportation systems, such as high-speed railways, and enhance passenger and property safety.",
+        "outlets": 4,
+        "published": "2026-12-28T17:35:06+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/rajya-sabha-passes-railways-amendment-bill-11798476115898.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/transportation/railways/rajya-sabha-passes-railways-amendment-bill-to-strengthen-passenger-safety-enable-high-speed-trains/articleshow/137114353.cms"
+          },
+          {
+            "source": "ANI News",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanpkTGxrSlhyZDVTS0dpQkV5LW5zMFRIVzZTaEJoMTZKTEd3QU54MzBIMXROOHpwRi1CVkYybmQtZnhEMjBrWTUzLVZ3d2ppaGVQN0k0cXp2UFNyTVZGN0lkSU9zM0VydzNEOXltZUgxMDlXY1VqTFFrMm1PbkdSQTBpT2lzbXFUUEhKd3lCSGMtcFJ1V0E?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Supreme Court restricts withdrawal of criminal cases on government orders",
+        "summary": "The Supreme Court ruled that public prosecutors cannot withdraw criminal cases merely on government instructions without obtaining independent judicial consent under Section 321.",
+        "outlets": 2,
+        "published": "2026-12-28T18:35:51+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/cant-withdraw-criminal-cases-merely-on-governments-instructions-supreme-court-12523176#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/government-diktat-no-ground-to-drop-criminal-prosecution-supreme-court-bins-allahabad-hc-order-101798426390461.html"
+          }
+        ]
+      },
+      {
+        "headline": "Centre rules out restoring Old Pension Scheme for government staff",
+        "summary": "The central government ruled out restoring the Old Pension Scheme for federal employees due to long-term financial burdens and refused to transfer accumulated NPS funds to states.",
+        "outlets": 1,
+        "published": "2026-12-28T14:54:27+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/old-pension-scheme-wont-return-for-central-staff-says-govt-what-happens-to-nps-corpus-of-states-that-reverted-11798466503873.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Student movement candidate Radomir Saicic wins Serbian presidential election",
+        "summary": "Chemistry academic Radomir Saicic secured a sweeping victory in Serbia's presidential election, with early official tallies confirming a major win for the student-led movement.",
+        "outlets": 3,
+        "published": "2026-12-28T20:36:21+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+          }
+        ]
+      },
+      {
+        "headline": "Thailand's Supreme Court suspends 25 senators in vote-rigging case",
+        "summary": "Thailand's Supreme Court suspended 25 senators after the Election Commission accused 77 people of colluding to buy and rig votes during the 2024 Senate election.",
+        "outlets": 1,
+        "published": "2026-12-28T18:41:07+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Russian strikes kill four in Ukraine ahead of planned ceasefire",
+        "summary": "Russian strikes killed four people and caused new blackouts across Ukraine just days before a second temporary ceasefire for the holiday season was scheduled to begin.",
+        "outlets": 1,
+        "published": "2026-12-28T18:30:25+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "At least 21 killed in crowd crush at Cameroon stadium",
+        "summary": "At least 21 people were killed in a crush outside a stadium in Yaoundé, Cameroon, as fans queued for a concert by French rapper Tiakola.",
+        "outlets": 2,
+        "published": "2026-12-27T21:06:46+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Singapore charges firm Megaspeed over diversion of Nvidia chips",
+        "summary": "Singapore authorities charged Megaspeed amid international pressure to prove the country is not acting as a conduit for advanced American technology to China.",
+        "outlets": 3,
+        "published": "2026-12-28T19:03:14+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Parliament passes GST bills, increasing prosecution threshold fivefold",
+        "summary": "Parliament approved amendments easing compliance and raising the tax prosecution threshold fivefold, with Finance Minister Nirmala Sitharaman praising the GST Council's cooperative federalism.",
+        "outlets": 1,
+        "published": "2026-12-28T15:57:59+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/parliament-clears-gst-bills-raises-prosecution-threshold-fivefold-gst-council-working-model-cooperative-federalism-11798470159382.html"
+          }
+        ]
+      },
+      {
+        "headline": "Springer Nature websites remain offline following major cyberattack",
+        "summary": "Key scientific publishing websites including Nature and BioMed Central remained offline for days after publisher Springer Nature detected a cyberattack.",
+        "outlets": 2,
+        "published": "2026-12-28T15:46:39+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+          },
+          {
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+          }
+        ]
+      },
+      {
+        "headline": "Weak yen complicates Bank of Japan's inflation fight",
+        "summary": "Japan's central bank raised interest rates to a 31-year high of 1.5 percent, but the persistent weakness of the yen continues to drive import-led inflation.",
+        "outlets": 1,
+        "published": "2026-12-28T15:31:50+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/weak-yen-complicates-japan-s-inflation-fight-despite-31-year-high-rates-are-more-boj-hikes-coming-11798469564152.html"
+          }
+        ]
+      }
+    ]
+  }
+}
