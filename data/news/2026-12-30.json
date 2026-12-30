@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:14:56+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Trump defends Cuba strikes as world leaders condemn attack on Havana",
+        "summary": "President Trump said Cuban weapons presented a new threat and strikes targeted a drone facility, while Cuban leaders and world leaders condemned the attacks.",
+        "outlets": 6,
+        "published": "2026-12-30T22:31:45+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html"
+          }
+        ],
+        "why": "Major U.S. military action in the Americas altering regional diplomacy and security."
+      },
+      {
+        "headline": "Russia and Ukraine swap prisoners as New Year ceasefire takes effect",
+        "summary": "Russia and Ukraine exchanged 350 prisoners of war each and began a 48-hour holiday ceasefire following heavy missile and drone bombardments.",
+        "outlets": 9,
+        "published": "2026-12-30T22:35:02+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-begins-12532622#publisher=newsstand"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/where-the-russia-ukraine-war-stands-as-trump-holds-call-with-putin-amid-prisoner-exchange/"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/world/russia-touts-new-peace-talks-with-ukraine-after-trump-call-11798662120450.html"
+          }
+        ],
+        "why": "A notable diplomatic breakthrough and pause in the ongoing war in Eastern Europe."
+      },
+      {
+        "headline": "US chief executive pleads guilty to visa fraud linked to Odisha hub",
+        "summary": "A United States chief executive pleaded guilty to a 48.74 crore rupee visa fraud, with her company holding a major stake in an Odisha tech park.",
+        "outlets": 1,
+        "published": "2026-12-30T18:14:08+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-ceo-pleads-guilty-to-48-74-crore-visa-fraud-her-company-holds-99-83-stake-in-odisha-it-hub-11798653395615.html"
+          }
+        ],
+        "why": "Directly concerns US visa fraud and its legal fallout in India."
+      },
+      {
+        "headline": "India forms Delimitation Commission to redraw parliamentary and assembly constituencies",
+        "summary": "Retired Supreme Court judge Satish Chandra Sharma was appointed chairperson of a newly formed commission to redraw Lok Sabha and assembly constituencies.",
+        "outlets": 3,
+        "published": "2026-12-30T19:16:46+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/centre-forms-delimitation-commission-to-redraw-lok-sabha-assembly-seats-3072286-2026-12-31?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms"
+          }
+        ],
+        "why": "Directly affects electoral representation and the political balance across Indian states."
+      },
+      {
+        "headline": "Massive winter storm slams California with catastrophic rain, flooding and snow",
+        "summary": "A powerful storm brought flash flooding, blizzard conditions and road closures across northern and central California ahead of New Year's Day.",
+        "outlets": 6,
+        "published": "2026-12-30T20:10:28+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain"
+          }
+        ]
+      }
+    ],
+    "us": [
+      {
+        "headline": "Trump signs bill naming Tulsa Race Massacre site a national monument",
+        "summary": "President Trump signed legislation designating the site of the 1921 Tulsa Race Massacre as a national monument.",
+        "outlets": 3,
+        "published": "2026-12-30T20:59:28+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument"
+          }
+        ]
+      },
+      {
+        "headline": "Trump announces plans to ban US remittances to Somalia",
+        "summary": "President Trump announced plans to ban money transfers from the United States to Somalia, alleging without evidence that funds support terrorists.",
+        "outlets": 2,
+        "published": "2026-12-30T21:42:08+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "South Asian lawmakers prepare to assume elected offices across the US",
+        "summary": "South Asian politicians are set to take elected offices across the United States in the new year, marking historical firsts in several state legislatures.",
+        "outlets": 2,
+        "published": "2026-12-30T20:33:39+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168"
+          }
+        ]
+      },
+      {
+        "headline": "Trump signs legislation banning prediction market gambling on war and death",
+        "summary": "President Trump signed legislation broadening restrictions on prediction market contracts related to war and death registered with the Commodity Futures Trading Commission.",
+        "outlets": 1,
+        "published": "2026-12-30T18:25:25+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+          }
+        ]
+      },
+      {
+        "headline": "Hospitals brace for confusion as states enforce new Medicaid work rules",
+        "summary": "Hospitals and nonprofits are preparing for disruption as a wave of states begins enforcing new Medicaid work mandates on Friday.",
+        "outlets": 1,
+        "published": "2026-12-30T21:04:44+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html"
+          }
+        ]
+      },
+      {
+        "headline": "Federal judge orders release of California nurse from ICE detention",
+        "summary": "A judge ordered the release of nursing instructor Ann Lawani from immigration detention, clearing her to return home and teach university students in California.",
+        "outlets": 1,
+        "published": "2026-12-30T21:43:31+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Pavan Kapoor takes charge as India's foreign secretary",
+        "summary": "Indian Foreign Service officer Pavan Kapoor assumed charge as foreign secretary as India faces evolving diplomatic and trade challenges.",
+        "outlets": 2,
+        "published": "2026-12-30T14:57:35+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/pavan-kapoor-takes-over-as-foreign-secretary-as-india-navigates-geopolitical-and-trade-challenges-11798635540600.html"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html"
+          }
+        ]
+      },
+      {
+        "headline": "Deadly avalanches across Jammu, Kashmir and Ladakh leave 23 dead",
+        "summary": "Avalanches in Jammu, Kashmir and Ladakh killed 23 people and left three missing, triggering extensive rescue and road-restoration operations.",
+        "outlets": 3,
+        "published": "2026-12-30T20:28:20+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/avalanche-threat-looms-over-uttarakhand-orange-alert-in-5-districts-12532325#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/avalanche-alert-in-5-uttarakhand-districts-imd-warns-of-dense-fog-in-plains-101798633924975.html"
+          }
+        ]
+      },
+      {
+        "headline": "Parliament adjourns following one of its shortest winter sessions",
+        "summary": "India's Parliament concluded its brief winter session after the Lok Sabha passed seven bills and the Rajya Sabha approved eight.",
+        "outlets": 1,
+        "published": "2026-12-30T17:04:14+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Government extends deadline for foreign asset disclosure scheme to January 31",
+        "summary": "The Centre extended the declaration deadline under the foreign asset disclosure scheme after more than 36,000 taxpayers disclosed assets worth over 22,000 crore rupees.",
+        "outlets": 1,
+        "published": "2026-12-30T15:56:17+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/govt-extends-deadline-for-foreign-asset-disclosure-scheme-to-31-january-11798643553748.html"
+          }
+        ]
+      },
+      {
+        "headline": "Odisha cabinet approves Mahanadi water sharing agreement with Chhattisgarh",
+        "summary": "The Odisha cabinet approved an agreement on sharing Mahanadi river waters, authorizing the chief secretary to submit an affidavit to the dispute tribunal.",
+        "outlets": 1,
+        "published": "2026-12-30T22:18:48+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/odisha/odisha-cabinet-approves-agreement-reached-between-odisha-chhattisgarh-cms-on-mahanadi-water-sharing/article71873993.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Sunil Kumar Singh appointed chairman of Central Board of Direct Taxes",
+        "summary": "The Centre named 1991-batch IRS officer Sunil Kumar Singh as CBDT chairman, succeeding Ravi Agrawal.",
+        "outlets": 1,
+        "published": "2026-12-30T13:12:30+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/who-is-sunil-kumar-singh-1991-batch-irs-officer-appointed-as-cbdt-chairman-succeeds-ravi-agrawal-11798633017321.html"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Greece implements nationwide social media ban for children under 15",
+        "summary": "Greece became the first European Union member to prohibit children under 15 from holding social media accounts, effective on New Year's Day.",
+        "outlets": 2,
+        "published": "2026-12-30T20:48:30+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+        "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+        "outlets": 1,
+        "published": "2026-12-30T19:59:42+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+          }
+        ]
+      },
+      {
+        "headline": "United Nations enters new year led by caretaker secretary-general",
+        "summary": "Major power deadlock has left the United Nations led by a caretaker secretary-general entering 2027, the first such instance in 65 years.",
+        "outlets": 1,
+        "published": "2026-12-30T19:40:00+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had…",
+        "outlets": 3,
+        "published": "2026-12-30T22:30:00+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy-101798650329370.html"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Japan's SMBC to take control of Yes Bank in major deal",
+        "summary": "Japan's SMBC agreed to acquire control of Yes Bank in a transaction valued at 70,000 crore rupees.",
+        "outlets": 3,
+        "published": "2026-12-30T20:59:35+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/japans-smbc-to-take-control-of-yes-bank-in-rs-70000-crore-deal/articleshow/137182283.cms"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-69928-crore-deal-smbc-to-take-control-of-yes-bank-proposes-open-offer-at-rs-22-1/share/articleshow/137166237.cms"
+          },
+          {
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Snap agrees to 500 million dollar settlement over teen safety",
+        "summary": "Snap agreed to pay up to 500 million dollars and implement daily usage limits and teen protections in a settlement with dozens of states.",
+        "outlets": 6,
+        "published": "2026-12-30T19:20:41+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "FBI investigates theft of code from Google's advanced AI models",
+        "summary": "The FBI launched an investigation after hackers breached Google systems and stole software code from two of its advanced Gemini AI models.",
+        "outlets": 3,
+        "published": "2026-12-30T22:20:24+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/video/hackers-steal-code-from-googles-most-advanced-ai-models/"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Federal Reserve minutes show progress on inflation stalled in December",
+        "summary": "Minutes from the Federal Reserve's December meeting revealed that policymakers viewed progress on inflation as stalled, with some supporting higher interest rates.",
+        "outlets": 2,
+        "published": "2026-12-30T19:49:34+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+          },
+          {
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+          }
+        ]
+      }
+    ]
+  }
+}
