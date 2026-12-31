@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T18:46:56+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "Deadly avalanche strikes Kashmir village, leaving dozens dead and missing",
+        "summary": "At least 31 people were killed and dozens remain missing after a massive avalanche smothered a village in Kashmir's Gurez region.",
+        "outlets": 10,
+        "published": "2026-12-31T18:01:58+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+          }
+        ],
+        "why": "Severe disaster in Jammu and Kashmir with dozens dead and massive rescue operations underway."
+      },
+      {
+        "headline": "Iran warns it is ready for war as Trump weighs strikes",
+        "summary": "Global oil prices jumped over six percent following reports that President Trump met aides to consider resuming major military strikes against Iran.",
+        "outlets": 6,
+        "published": "2026-12-31T13:32:48+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Cuban president vows defiance after United States strikes naval shipyard",
+        "summary": "Cuba deployed military vehicles in Havana as President Miguel Díaz-Canel rejected surrender following a United States strike on a naval shipyard.",
+        "outlets": 7,
+        "published": "2026-12-31T12:59:00+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "Direct US military strikes on Havana trigger a severe regional crisis."
+      },
+      {
+        "headline": "Russia and Ukraine swap 700 prisoners amid New Year ceasefire",
+        "summary": "Russia and Ukraine exchanged 700 prisoners as a two-day holiday truce took effect, though both sides accused each other of ceasefire breaches.",
+        "outlets": 8,
+        "published": "2026-12-31T16:05:31+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/russia-ukraine-swap-350-prisoners-of-war-each-in-latest-exchange-12535811#publisher=newsstand"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "why": "A rare holiday breakthrough in Europe's largest conflict despite stalled peace efforts."
+      },
+      {
+        "headline": "Trump signs bill banning Chinese autos from United States",
+        "summary": "President Trump signed the Connected Vehicle Security Act, a bipartisan measure barring Chinese automobiles from the American market for at least 15 years.",
+        "outlets": 9,
+        "published": "2026-12-31T17:46:35+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+          }
+        ],
+        "why": "A major US trade and security shift affecting global automotive supply chains."
+      }
+    ],
+    "us": [
+      {
+        "headline": "Relentless winter storm batters California, forcing evacuations and cancellations",
+        "summary": "A powerful atmospheric river storm drenched California, forcing the Rose Parade to be postponed and prompting evacuations across Los Angeles County.",
+        "outlets": 5,
+        "published": "2026-12-31T14:48:18+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/rose-parade-postponed-for-first-time-here-s-why-new-year-s-day-tradition-has-been-delayed-when-was-it-last-cancelled-11798709872557.html"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+          }
+        ]
+      },
+      {
+        "headline": "Trump signs aviation safety bill after 2025 midair collision",
+        "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act mandates pilot assistance systems on aircraft operating in crowded airspace around airports.",
+        "outlets": 4,
+        "published": "2026-12-31T17:55:31+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/trump-signs-aviation-safety-bill-after-2025-midair-collision-that-killed-67-near-washington/articleshow/137206418.cms"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Sports/wireStory/trump-signs-aviation-safety-bill-based-lessons-2025-139281984"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision/articleshow/137199675.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Trump designates 1921 Tulsa Race Massacre site as national monument",
+        "summary": "President Trump signed legislation designating the site of the 1921 Tulsa Race Massacre as a national monument.",
+        "outlets": 2,
+        "published": "2026-12-30T20:59:29+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/wireStory/trump-signs-bill-designating-1921-tulsa-race-massacre-139262956"
+          }
+        ]
+      },
+      {
+        "headline": "Trump issues executive order banning money transfers to Somalia",
+        "summary": "President Trump signed an executive order prohibiting money transfers from the United States to Somalia.",
+        "outlets": 1,
+        "published": "2026-12-31T18:29:32+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+          }
+        ]
+      },
+      {
+        "headline": "Federal board meets on New Year's Eve to rush Trump projects",
+        "summary": "The National Capital Planning Commission convened an unusual session to approve construction projects favored by President Trump before Democrats assume congressional control.",
+        "outlets": 4,
+        "published": "2026-12-31T16:10:28+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
+          },
+          {
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Three states urge Supreme Court review of abortion pill mailings",
+        "summary": "Three states have asked the Supreme Court to consider an unusual case regarding legal protections for doctors who mail abortion pills.",
+        "outlets": 1,
+        "published": "2026-12-31T17:10:42+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Retired judge Satish Chandra Sharma heads Delimitation Commission amid political debate",
+        "summary": "Retired Supreme Court Justice Satish Chandra Sharma took charge of the Delimitation Commission as the Congress party alleged the exercise was pre-cooked.",
+        "outlets": 4,
+        "published": "2026-12-31T16:07:24+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/justice-retired-sharma-takes-charge-as-delimitation-commission-chairman-amid-opposition-criticism-101798716077574.html"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/who-is-former-sc-judge-satish-chandra-sharma-meet-the-delimitation-commission-chairperson-and-its-members-11798683510624.html"
+          },
+          {
+            "source": "Live Law",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVE56M0hUUnY1QmlDYk1lS3VJY1RGRWVnYUoybmRCeUo1SFJlWFJpdnlwRGEzNGJiNU53M0lNRzQ2VjRYUkdkZlN4S3owdU9pcFhjRDk2dVd2YmJSVG9QaVQzUlZERUFZemFGNXAyV1hFdkk3X2YwbXZWclcweUs1ak5xcGdUSHV6SlFLWTJXOFVGWW9pM2NJeF9GM05ldXlBUlhlMXF0QTJlSEtFUU9wZm1vbElEaEpnYXpTbGRxSWNWbjVKSjIxb0RKNERVd9IB0wFBVV95cUxNRHdsQWM5RWR0UTlRQkVMLWpZTFREdWtrOWlwYnp6ZFRTeS1EN2RmNnQ1Q3oxWTVDUndINHRIdnBQMGhrUXZTZjZxZjhCSE5LbXE1eFJWREdIdjJXV2kzNXNRWUhWRkNTbFZOUEdlRVhmS3ZnSmoySE0wU1NJT196T2VpNjZYTUxuZGoxdFM3NDh1ZEN2NEJ6MlFsODktU1poWmhlTDhBRGdqUUFaTGpsWkZaUVRpOUUyMzhUM1JUUXVUQWt2akJuaFJBdld4NHFKRTB3?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Toll rises to 13 in Meghalaya coal mine explosion",
+        "summary": "Authorities recovered three more bodies from a blast-hit coal mine in Meghalaya, while five people have been arrested in connection with the explosion.",
+        "outlets": 3,
+        "published": "2026-12-31T17:05:42+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/3-more-bodies-recovered-from-blast-hit-illegal-coal-mine-in-meghalaya-toll-rises-to-13-101798726006162.html"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-death-count-now-13-12535231#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Centre appoints new Chief Justices to five High Courts",
+        "summary": "The central government appointed Chief Justices to five High Courts following recommendations submitted by the Supreme Court Collegium.",
+        "outlets": 1,
+        "published": "2026-12-31T16:42:10+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Health ministry extends IVF reimbursement to unmarried, widowed and divorced women",
+        "summary": "The Union health ministry eliminated marital status restrictions for IVF reimbursement under revised government health scheme rules.",
+        "outlets": 1,
+        "published": "2026-12-31T12:00:34+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/centre-extends-ivf-reimbursement-to-unmarried-widowed-and-divorced-women-11798713663100.html"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh police halt march toward Indian High Commission in Dhaka",
+        "summary": "Police in Bangladesh stopped protesters marching toward the Indian High Commission following former Prime Minister Sheikh Hasina's attempted return.",
+        "outlets": 2,
+        "published": "2026-12-31T15:11:44+00:00",
+        "links": [
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-police-stop-march-to-indian-high-commission-over-sheikh-hasina-in-dhaka-101798728856573.html"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/bangladesh-hundreds-march-towards-indian-high-commission-in-dhaka-police-deployed-to-stop-protesters/articleshow/137195775.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Trade deals bring import duty cuts on consumer goods",
+        "summary": "Trade agreements taking effect January 1 will reduce import duties in India on cars, scotch, chocolates, electronics, and household appliances.",
+        "outlets": 1,
+        "published": "2026-12-31T13:28:12+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Clashes in Pakistan leave 45 militants and 23 soldiers dead",
+        "summary": "Heavy fighting in Balochistan and Khyber Pakhtunkhwa left 23 Pakistani soldiers and 45 militants dead during multiple security operations.",
+        "outlets": 1,
+        "published": "2026-12-31T16:33:16+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Al Jazeera cameraman killed in drone strike on Sudan hotel",
+        "summary": "Cameraman Eltayib Hassan and two other civilians died in drone strikes in Sudan as clashes with Ethiopia risk broadening the conflict.",
+        "outlets": 3,
+        "published": "2026-12-31T18:17:37+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Netanyahu refuses to leave official Israeli residence for successor Eisenkot",
+        "summary": "Benjamin Netanyahu has refused to vacate the prime minister's residence, forcing incoming leader Gadi Eisenkot to stay at a hotel.",
+        "outlets": 1,
+        "published": "2026-12-31T18:14:49+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+        "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+        "outlets": 1,
+        "published": "2026-12-31T16:58:52+00:00",
+        "links": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Trump hits refined copper imports with 15 percent tariff",
+        "summary": "The Trump administration announced a 15 percent tariff on refined copper imports effective January 1, driving up global metal prices.",
+        "outlets": 2,
+        "published": "2026-12-31T18:05:07+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
+          },
+          {
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "ICICI Bank mobile app and internet banking suffer service outage",
+        "summary": "ICICI Bank attributed an outage affecting its mobile app and net banking to internal technical issues, confirming no cyber breach occurred.",
+        "outlets": 5,
+        "published": "2026-12-31T13:53:38+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302#publisher=newsstand"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/icici-bank-customers-report-app-outage-login-issues-on-new-years-eve-101798716144877.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/technology/story/icici-bank-suffers-major-outage-mobile-app-online-services-down-for-users-3072512-2026-12-31?utm_source=rss"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Snapchat owner agrees to 500 million dollar child safety settlement",
+        "summary": "The owner of Snapchat agreed to a settlement of up to $500 million and will introduce teen screen-time limits in several states.",
+        "outlets": 2,
+        "published": "2026-12-30T18:02:06+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+          }
+        ]
+      },
+      {
+        "headline": "United States weekly jobless claims edge up to 188,000",
+        "summary": "Applications for US unemployment benefits rose by 6,000 to 188,000, remaining near historic lows alongside an overall unemployment rate of 4%.",
+        "outlets": 3,
+        "published": "2026-12-31T18:39:13+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows"
+          },
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Business/wireStory/unemployment-benefit-applications-rise-slightly-remain-historic-lows-139281208"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+          }
+        ]
+      }
+    ]
+  }
+}
