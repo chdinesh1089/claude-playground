@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-31T20:20:24Z",
+  "checked_at": "2027-01-01T20:37:35Z",
   "weekend_start": "2027-01-01",
   "weekend_end": "2027-01-03",
   "from_airport": "DFW",
   "to_airport": "ORD",
   "currency": "USD",
   "status": "error",
-  "error": "FlightsNotFound: no flights found; received error",
+  "error": "IndexError: list index out of range",
   "trend": null
 }
