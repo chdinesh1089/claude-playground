@@ -1,0 +1,527 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:52:13+00:00",
+  "status": "ok",
+  "model": "gemini-flash-latest",
+  "error": null,
+  "feeds_ok": [
+    "ABC News",
+    "Al Jazeera",
+    "Ars Technica",
+    "BBC News",
+    "CBS News",
+    "Economic Times",
+    "Google News India",
+    "Google News US",
+    "Hindustan Times",
+    "India Today",
+    "MarketWatch",
+    "Mint",
+    "NDTV",
+    "NPR",
+    "New York Times",
+    "PBS NewsHour",
+    "The Guardian",
+    "The Hindu",
+    "The Verge",
+    "Times of India"
+  ],
+  "feeds_failed": [],
+  "sections": {
+    "top": [
+      {
+        "headline": "US changes immigration rules including higher EB-5 thresholds and new forms",
+        "summary": "New US immigration rules for 2027 include higher EB-5 Green Card investment thresholds, revised application forms, five-year social media disclosures for citizenship applicants, and higher prevailing wages.",
+        "outlets": 3,
+        "published": "2027-01-01T18:33:08+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/us-news/us-immigration-rules-from-january-2027-higher-green-card-investment-social-media-checks-new-forms-among-key-chan-11798826441983.html"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/new-laws-2027-what-to-know/"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/wealth/save/important-banking-changes-from-january-2027-new-rules-for-sbi-canara-bank-axis-bank-and-other-bank-customers/articleshow/137215329.cms"
+          }
+        ],
+        "why": "Directly impacts Indians in the US navigating green cards, citizenship filings, and visa rules."
+      },
+      {
+        "headline": "Death toll reaches 72 after massive avalanches hit Jammu and Kashmir",
+        "summary": "Multiple avalanches in Gurez and Tulail killed at least 72 people, while the Jammu and Kashmir chief minister ordered an inquiry into delays in safety mitigation works.",
+        "outlets": 10,
+        "published": "2027-01-01T18:01:08+00:00",
+        "links": [
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-gurez-avalanche-live-j-k-weather-today-avalanche-death-toll-army-rescue-operation-latest-updates-101798773949733.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/programme/5ive-live/video/over-70-dead-as-avalanches-hit-gurez-valley-fresh-snowfall-threatens-rescue-ops-3073439-2027-01-01?utm_source=rss"
+          }
+        ],
+        "why": "A major disaster in India causing heavy casualties and extensive emergency rescue operations."
+      },
+      {
+        "headline": "Trump raises tariffs on Canadian cars and auto parts to 35 percent",
+        "summary": "President Donald Trump increased tariffs on Canadian vehicles and automotive parts to 35%, citing a need to counter Canadian levies on the American car industry.",
+        "outlets": 6,
+        "published": "2027-01-01T13:59:28+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+          }
+        ],
+        "why": "Signals a major escalation in trade policy that could disrupt North American manufacturing."
+      },
+      {
+        "headline": "Trump says no imminent strikes on Iran as regional tensions escalate",
+        "summary": "President Trump said no strikes against Iran were imminent despite expressing frustration over Tehran's actions, while Iran warned it was prepared and announced talks with regional powers.",
+        "outlets": 7,
+        "published": "2027-01-01T18:16:15+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+          }
+        ],
+        "why": "Geopolitical escalation in the Middle East impacts global security and international oil markets."
+      },
+      {
+        "headline": "Powerful winter storm batters California with heavy flooding and tornado threats",
+        "summary": "A severe winter storm drenched California on New Year's Day, bringing mudslides, blizzards in mountain areas, and tornado alerts across Los Angeles.",
+        "outlets": 9,
+        "published": "2027-01-01T18:12:38+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/california-braces-for-severe-winter-storm-as-floods-and-heavy-snowfall-disrupt-new-year-celebrations/articleshow/137228279.cms"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+          }
+        ],
+        "why": "Severe weather poses significant disruption and safety threats to millions across the West Coast."
+      }
+    ],
+    "us": [
+      {
+        "headline": "California Supreme Court rejects Newsom request to commute death sentences",
+        "summary": "The California Supreme Court rejected Governor Gavin Newsom's request to commute hundreds of death sentences to life in prison without parole.",
+        "outlets": 5,
+        "published": "2027-01-01T17:48:25+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/US/california-supreme-court-rejects-newsoms-request-commute-death/story?id=139298472"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+          },
+          {
+            "source": "NPR",
+            "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+          }
+        ]
+      },
+      {
+        "headline": "Outcry after Trump seeks use of cold war-era anti-communist law",
+        "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback…",
+        "outlets": 3,
+        "published": "2027-01-01T16:36:22+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction"
+          },
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/us/return-of-the-red-scare-trump-takes-aim-at-american-socialists/articleshow/137227910.cms"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEV2b1RYaFRLcWxBZHlfR2VScjBJZUF3Tml5VGp3WXNMU3B1RmxsY2l4TWR0ZXlsY1BDZVVEbTBhMFJvdU9LNmwxd19zTjVIb0hfd3d4aEFKSFNTeGRwako0el9TY2NaeG9oODJhRG1xamdRY3dpdno0TXFRTW1SM3lydjVzNy1rSlFVdWE5TktWU1MtUlFpVTJUY0JXWklqRmhHeVA1S2piY3BPcTN0YklZa9IBuAFBVV95cUxQNXhHMUVrQVZpNW54ak9WRVN5U2pXRm4yaE5qbVUxeTU1QVp1OGsxUFV0OTdXdkFISEdaY3NGUlpYTXl5d0ZKZmNDUm5xcml0RGZERGJNSmh2c0cyMnM3bnV1VFpNQW1Dd0txNHdJanljUVFqZXZmQzFMaEhoRnJTbmpHWUZOclF3U2FiZ3htVHhCa19VcWNKLUI3MWVldFYybFF6aG9Nb2w1eHRjRmdEM0ZnZzhKX2V0?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Virginia governor declares state of emergency to tackle cyber threats",
+        "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat…",
+        "outlets": 2,
+        "published": "2027-01-01T17:41:06+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats"
+          },
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/how-does-india-plan-to-tackle-cyber-threats-and-digital-fraud-rbi-governor-says-we-have-put-in-11798808220101.html"
+          }
+        ]
+      },
+      {
+        "headline": "Texas Attorney General Nathan Johnson moves against state Republican policies",
+        "summary": "Democratic Texas Attorney General Nathan Johnson announced he will not enforce a classroom Ten Commandments mandate and will move against abortion travel restrictions.",
+        "outlets": 1,
+        "published": "2027-01-01T18:15:09+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
+          }
+        ]
+      },
+      {
+        "headline": "Chief Justice John Roberts warns of rising threats to judges",
+        "summary": "US Supreme Court Chief Justice John Roberts warned about political influence and increasing threats against judges in his year-end report.",
+        "outlets": 1,
+        "published": "2027-01-01T15:01:16+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats"
+          }
+        ]
+      },
+      {
+        "headline": "Box truck explosion injures eight people in New York City",
+        "summary": "An apparently accidental box truck explosion on East 10th Street in New York City injured eight people and damaged several nearby buildings.",
+        "outlets": 2,
+        "published": "2027-01-01T18:50:04+00:00",
+        "links": [
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/"
+          },
+          {
+            "source": "ABC7 New York",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVVNM1ZYNnNXUldaeG0wYVU4UGNsaWdNUjBDeDRxY1VrZGwzcmF4bU9qeFlIcnpVQ3N0Y2k1MWI4ZDBZVW1ZRDRQeXdMOXVIV09vNmVrcGR0R1BvMHY2azRHdGRvSXdRMGZGWVdQSEZaR1hoVEdmUi1JT2lRQTZCVVNaTXZoY0Q5alBFekUyc3l2UdIBlwFBVV95cUxQWnBiZkc1TlppQXhXUHk0el8ySXhpLTljODdKVXpOcXc5aDBlWUZOdENEWnBNNTJuYnpqbHpWZjlUTUdNZEVyb0drRzVrc05DVDlfdXFBMTBDV1h4Q3QyWUoxa1FpdXloLTE0aWstdlVqZlU1UlJoY19LbkZqcE1yRExzY1lUazZSb2w1dm1kX3NGdkVSSWln?oc=5"
+          }
+        ]
+      }
+    ],
+    "india": [
+      {
+        "headline": "Bangladesh leader seeks reset in bilateral ties as Modi responds",
+        "summary": "Prime Minister Narendra Modi reciprocated New Year greetings from Tarique Rahman after the Bangladeshi leader called for a reset in bilateral relations.",
+        "outlets": 4,
+        "published": "2027-01-01T13:18:14+00:00",
+        "links": [
+          {
+            "source": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/pm-modi-responds-to-tarique-rahmans-new-year-greetings-calls-for-stronger-india-bangladesh-ties-amid-hasina-return-row/articleshow/137224864.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/close-neighbours-bound-by-deep-rooted-ties-pm-modi-replies-to-tarique-rahmans-new-year-message-3073321-2027-01-01?utm_source=rss"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSlZMdkdpYnRzNFhMczVtTjUwbGJaU3ZkSl93Zjl0Zk5JMW5YUG1zanUzb2tnSm9hQUlzWHNKY2d3Sk9pLTVhMWxKZVVMeEhzU3lSOFl5SE5NT2YweHhmU3d6dVJUTWNXNDRudmJHblpCS0RneVlmZmtMZkFyd1pwTTlsZ3p0QUl0ZXhKbFNjNlF3bjE4RUlFMkVsUEwxTkRkc2kzQllqM1NUOTdCTkR2cUhtWHZSOVYtaXQ3WnJ4TGV3VXZqU1BtY2tWcU1Ma1ZaTGpvci1qb2pkZk9CUHNiVGI2RzNWZHpGRVFLV2xFYkNzT3RzT1paeGprVELSAYMCQVVfeXFMT0NjeFE1STdGeUo5WkI5RWRpVVN1ZGNnX3p0YkUwZXVwdjJGUmIzV3pfVm5YWnpobkRNZFVDeUZmMlBueFFoek04LThGazFrbTE2cGFEU1hScy1iRTlkRGNtNjR3dlBpWXFXQ1l5QWNHSThGc1JrNDdFS1VFLUxSbWp2ZmNqUW1GVTdFaWYwVmlmanV4bElnemdJVGdnT1ZDZGYxLXlTQ18zclA4VGpXblNSTHNBaExxMVAzd2RweFBxQUJxMTk5d3lkY05kZGJMN0FXdkd3SGVKWUVGY25rQkY5VHdRdHhVSk12UzBwbXgyT2huNW1rR3JaMzZUS19lMU5RYw?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "India discontinues boarding pass stamping at airport immigration counters",
+        "summary": "The Bureau of Immigration announced that India has ended the requirement of stamping boarding passes at immigration counters for passengers traveling abroad.",
+        "outlets": 1,
+        "published": "2027-01-01T18:21:54+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/india/new-foreign-trip-rules-2027-travelling-abroad-good-news-as-india-ends-boarding-pass-stamping-at-immigration-counters-11798827112089.html"
+          }
+        ]
+      },
+      {
+        "headline": "Seven Sabarimala pilgrims die in Andhra Pradesh highway accident",
+        "summary": "Seven pilgrims returning from Sabarimala were killed when a container truck collided with two cars on a highway in Andhra Pradesh.",
+        "outlets": 3,
+        "published": "2027-01-01T17:38:22+00:00",
+        "links": [
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/india-news/8-burnt-alive-as-cars-ram-into-truck-on-highway-in-andhra-blow-up-in-flames-hyderabad-bengaluru-telangana-karimnagar-12539280#publisher=newsstand"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/andhra-pradesh/story/andhra-pradesh-road-accident-seven-sabarimala-pilgrims-killed-vehicle-fire-3073488-2027-01-01?utm_source=rss"
+          },
+          {
+            "source": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece"
+          }
+        ]
+      },
+      {
+        "headline": "Indian government cuts windfall tax on diesel exports to zero",
+        "summary": "The Indian government reduced the special additional excise duty on diesel exports to zero with immediate effect as global oil prices eased.",
+        "outlets": 2,
+        "published": "2027-01-01T14:41:17+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-11798811071979.html"
+          },
+          {
+            "source": "Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmJZRXM2d1pSMzBkdUg0ZklSZ21zZms4RXVNd3NzbVVFTFR6YmhYaU41T254a0FQY050Yzl3S2tMc2dQQm9rQjVyTFdyVURHMWN0WUw4N25KRUpYYjAteWdTemVSRDJLOTlDYWtrQndpMVFadE1IUXBUZURtQ2V1djQtY1JHMm1JNm5nUjdZbXNhaDdGaE1UVk5ZQWRZb0J3QXVwZS00M29HbnR2NjdDM1A2OHNCUUpiV0ZPQnNNR1ZIMVQ5QVVKSURKeU9nRzUwX1JweVMxUm7SAd4BQVVfeXFMUDZSZDU3UTRWX0xTYlYtWjRXZVh6ZEEwM2dwNExldUV4RmxTMHl2ZldHc1lwbTF3TklTNnpOamxHRWJ1RFVqLUNKZFlCZU1hcjNjUHM2ei1UWTNHdzNZbnVtXzlCV2xZclYySjVBVl92ZXd6eXBtclBJOVBUcVBxU3paWWRobEhnVUxZbEVoNEM5YU1ITmo5SWhsdjlDeDFZb0U2c3VCczNHbTBvQkhNZkRRcU9XVHotUEtYZDJMVXI2TnZ5VjNuQmViRXVXM1BCeV9WTmJXdUxaYzFwUzFB?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "Trial of Hafiz Saeed begins in Pahalgam terror attack case",
+        "summary": "The National Investigation Agency stated that the trial of Hafiz Saeed in the Pahalgam terror attack case has commenced.",
+        "outlets": 2,
+        "published": "2027-01-01T10:30:26+00:00",
+        "links": [
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/india/story/hafiz-saeed-terrorist-pakistan-trial-begins-2025-pahalgam-terror-attack-case-nia-trf-lashkar-e-taiba-itspc-3073133-2027-01-01?utm_source=rss"
+          },
+          {
+            "source": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/india-news/pahalgam-terror-attack-trial-in-absentia-begins-against-hafiz-saeed-other-pakistan-based-handlers-101798778909390.html"
+          }
+        ]
+      },
+      {
+        "headline": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
+        "summary": "Singh takes charge a month before the FY28 Union budget, with implementing the new Income Tax Act, advancing direct tax reforms, and strengthening technology-led tax administration among the department’s key priorities.",
+        "outlets": 2,
+        "published": "2027-01-01T14:03:55+00:00",
+        "links": [
+          {
+            "source": "Mint",
+            "url": "https://www.livemint.com/news/sunil-kumar-singh-takes-charge-as-cbdt-chairman-ahead-of-union-budget-11798804358626.html"
+          },
+          {
+            "source": "Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/sunil-kumar-singh-takes-charge-as-cbdt-chairman-succeeds-agrawal/articleshow/137222941.cms"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "headline": "Ukraine accuses Russia of violating ceasefire and killing six people",
+        "summary": "Ukraine's military reported that Russian attacks killed six people and wounded 15 across the frontline, violating a holiday ceasefire.",
+        "outlets": 4,
+        "published": "2027-01-01T13:26:36+00:00",
+        "links": [
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+        "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+        "outlets": 5,
+        "published": "2027-01-01T18:04:27+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+          },
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cuba states drones hit in US strikes were strictly defensive",
+        "summary": "Cuban officials stated that drones targeted in recent US strikes were intended solely for defensive purposes, rejecting claims of offensive capabilities.",
+        "outlets": 6,
+        "published": "2027-01-01T18:18:02+00:00",
+        "links": [
+          {
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CBS News",
+            "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+          },
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+          },
+          {
+            "source": "NDTV",
+            "url": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon reports 24 security personnel injured during Hezbollah protests",
+        "summary": "The Lebanese Army reported that 24 soldiers and police officers were injured during protests in Beirut amid an ongoing standoff with Hezbollah.",
+        "outlets": 2,
+        "published": "2027-01-01T18:40:55+00:00",
+        "links": [
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "business_tech": [
+      {
+        "headline": "Trump signs law banning Chinese vehicles from US for 15 years",
+        "summary": "President Donald Trump signed legislation prohibiting Chinese automobiles from entering the United States market for at least 15 years.",
+        "outlets": 3,
+        "published": "2026-12-31T15:03:07+00:00",
+        "links": [
+          {
+            "source": "ABC News",
+            "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+          },
+          {
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic discloses unintentional sharing of user data with fraud platform",
+        "summary": "Anthropic revealed it unintentionally sent Claude chat titles and location data to third-party fraud prevention platform Sift over a two-year period.",
+        "outlets": 2,
+        "published": "2027-01-01T16:56:47+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          },
+          {
+            "source": "India Today",
+            "url": "https://www.indiatoday.in/technology/news/story/anthropic-says-sorry-after-unintentionally-sending-25-years-of-claude-user-data-to-third-party-3073032-2027-01-01?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "China proposes draft legislation to control extreme risks in artificial intelligence",
+        "summary": "A draft Chinese law proposes strict rules requiring companies to manage artificial intelligence systems and giving authorities powers to halt runaway models.",
+        "outlets": 2,
+        "published": "2027-01-01T15:22:52+00:00",
+        "links": [
+          {
+            "source": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+          }
+        ]
+      },
+      {
+        "headline": "Google increases prices across Pixel 11 smartphone lineup",
+        "summary": "Google raised prices across its Pixel 11 models, including a hike from $1,019 to $1,099 on the 512GB version and increases on the Pro model.",
+        "outlets": 3,
+        "published": "2027-01-01T18:03:32+00:00",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+          },
+          {
+            "source": "9to5Google",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWR3TlNCRmNWc0VlX21rcldVdzROXzU1V29NaDh5T19fSXAzWnFNMV9fTkhSMGFPOG80c3hfMEg3THV0RDNlT0xSNW83VlhfRmVGcmU0SWozLU52QWpBTGVDWEl1Y3E3T0ViR0V1OFl1N2hMLUItaTJMWkE0bFN3Z29CWWM?oc=5"
+          },
+          {
+            "source": "Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX25EVEpTcFpMYnVxTTVpZ2R6SmstTTlGODZlUWZZd1M3dFJlNENnX2I2RG9COWJtWE1UWXRiSmlJMlpvNWhocjV0cHhjOGFoYllIM0V0elZYUVhEVkMwUWhlNFdhOHhQRXlMM1NlY0cwOG5qOWpVT3BOMFpqTVdqUFlLZnB2akUtd280UzdMV3ZGOXhaMjlCbzV5Tzg0elZGVkVSdDd6bU1mMTV2N1BGQU5DNkFpelg4X01xVWZMdUk5djQ3VkxjUGVHRXIwenRKNEV6NFZiczJlQQ?oc=5"
+          }
+        ]
+      }
+    ]
+  }
+}
