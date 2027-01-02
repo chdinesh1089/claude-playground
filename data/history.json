@@ -1394,5 +1394,15 @@
     "currency": "USD",
     "status": "error",
     "error": "IndexError: list index out of range"
+  },
+  {
+    "checked_at": "2027-01-02T18:48:38Z",
+    "weekend_start": "2027-01-08",
+    "weekend_end": "2027-01-10",
+    "from_airport": "DFW",
+    "to_airport": "ORD",
+    "currency": "USD",
+    "status": "error",
+    "error": "IndexError: list index out of range"
   }
 ]
